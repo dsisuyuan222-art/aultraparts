@@ -1677,3 +1677,10 @@ html.no-gl .hslide[data-hs="0"] .hs-art{display:block}
 .hs-veil{background:
   linear-gradient(90deg,rgba(3,9,22,.96) 0%,rgba(3,9,22,.87) 38%,rgba(3,9,22,.56) 66%,rgba(3,9,22,.18) 100%),
   linear-gradient(180deg,rgba(3,9,22,.34) 0%,rgba(3,9,22,.06) 30%,rgba(3,9,22,.5) 100%)}
+
+/* ===== v16 修复 mega 长类目名溢出（英/俄等长单词） ===== */
+.mega-line{overflow:hidden}
+.mega-line .mn b{font-size:15px;line-height:1.2;white-space:normal;overflow-wrap:anywhere;hyphens:auto}
+.mega-line .mn span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ms-head{min-width:0;gap:12px}
+.ms-head em{min-width:0;white-space:normal;overflow-wrap:anywhere}
