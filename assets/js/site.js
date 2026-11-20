@@ -1331,7 +1331,7 @@ function pageProduct(sku){
   if(p.uni) status = `<div class="status ok">✓ ${t('prod.uni')}</div>`;
   else if(fit === true) status = `<div class="status ok">✓ ${t('prod.ok')}</div>`;
   else if(fit === false) status = `<div class="status no">✕ ${t('prod.no')}</div>`;
-  else status = `<div class="fit-pick"><p class="fp-t">${t('prod.q')}</p>${vehPicker('pdp', state.veh || {})}</div>`;
+  else status = '';
 
   const copyIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12"/><path d="M5 15V5h10"/></svg>`;
   const chip = (o, alt) => `<button class="copychip${alt?' alt':''}" data-copy="${esc(o)}" title="${t('prod.oe.copy')}">${esc(o)}${copyIcon}</button><a class="oego" href="#/catalogo?oe=${encodeURIComponent(o)}" title="${t('prod.oe.same')}" aria-label="${t('prod.oe.same')}">→</a>`;
