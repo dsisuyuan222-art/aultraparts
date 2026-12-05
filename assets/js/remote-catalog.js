@@ -14,7 +14,7 @@
  * ============================================================ */
 (function () {
   var REMOTE_URL = 'https://aultracrm.cn/api/public/products';
-  var ENABLED = true; // 已启用：优先读 CRM 公开目录，失败回退本地
+  var ENABLED = false; // 已撤回：官网保持本地目录，改为 CRM 侧对齐官网
 
   // CRM 类目关键词 → 官网六大分类 id（按顺序命中优先）
   var CAT_MAP = [
