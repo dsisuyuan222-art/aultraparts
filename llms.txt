@@ -24,3 +24,8 @@
 - Pago: T/T 30 % de anticipo y 70 % contra copia de BL.
 - Garantía: 12 meses contra defecto de fabricación.
 - Calidad: proveedores IATF 16949 e ISO 9001; E-Mark / CE y REACH según destino.
+
+## Fichas de producto
+- Cada referencia tiene ficha estática en /productos/{línea}/{SKU}/ con número OE, aplicación, MOQ, caja, HS y peso.
+- Ejemplo: https://aultraparts.com/productos/frenos/btc-br-1042/
+- Buscar por OE en el catálogo interactivo: https://aultraparts.com/#/catalogo
