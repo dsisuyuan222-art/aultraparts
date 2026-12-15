@@ -1,0 +1,17 @@
+# AULTRA Auto Parts · aultraparts.com
+User-agent: *
+Allow: /
+
+# Motores de búsqueda con IA (contenido público del catálogo)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://aultraparts.com/sitemap.xml
