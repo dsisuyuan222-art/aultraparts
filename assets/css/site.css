@@ -1561,8 +1561,8 @@ html,body{max-width:100%;overflow-x:hidden}
 .hs-copy .wrap{width:100%;opacity:0;transform:translateY(18px);transition:opacity .6s ease .18s,transform .7s cubic-bezier(.22,.61,.36,1) .18s}
 .hslide.on .hs-copy .wrap{opacity:1;transform:none}
 .hs-copy a,.hs-copy button{pointer-events:auto}
-.hs-copy h1{color:#F6F9FE;font-size:clamp(30px,3.6vw,46px);line-height:1.14;max-width:20ch;margin:0 0 14px;text-shadow:0 2px 30px rgba(0,0,0,.45)}
-.hs-copy h1 em{font-style:normal;color:#FF6A13}
+.hs-copy h1,.hs-copy h2{color:#F6F9FE;font-size:clamp(30px,3.6vw,46px);line-height:1.14;max-width:20ch;margin:0 0 14px;text-shadow:0 2px 30px rgba(0,0,0,.45)}
+.hs-copy h1 em,.hs-copy h2 em{font-style:normal;color:#FF6A13}
 .hs-copy .kicker{color:rgba(226,238,255,.72);margin-bottom:14px}
 .hs-copy .lede{color:rgba(226,238,255,.82);max-width:46ch;font-size:15.5px;line-height:1.66;text-shadow:0 1px 14px rgba(0,0,0,.4)}
 .hs-copy .btns{margin-top:26px}
@@ -1610,7 +1610,7 @@ html,body{max-width:100%;overflow-x:hidden}
   .hs-veil{background:linear-gradient(180deg,rgba(3,9,22,.9) 0%,rgba(3,9,22,.74) 60%,rgba(3,9,22,.9) 100%)}
   .hs-copy{position:absolute;inset:0;padding:84px 0 96px;display:flex;align-items:center}
   .hslide{position:absolute!important}
-  .hs-copy h1{font-size:clamp(26px,7.4vw,34px);line-height:1.22;max-width:none;text-wrap:balance}
+  .hs-copy h1,.hs-copy h2{font-size:clamp(26px,7.4vw,34px);line-height:1.22;max-width:none;text-wrap:balance}
   .hs-copy .lede{font-size:14px;max-width:none}
   .hcap{display:none}
   .hero-dots{bottom:18px}
@@ -1665,15 +1665,15 @@ html.no-gl .hslide[data-hs="0"] .hs-art{display:block}
 }
 
 /* v14 文案加长后的排版与可读性修正 */
-.hs-copy h1{max-width:min(880px,64vw);text-wrap:balance}
+.hs-copy h1,.hs-copy h2{max-width:min(880px,64vw);text-wrap:balance}
 .hs-copy .lede{max-width:44ch}
 .hs-veil{background:
   linear-gradient(90deg,rgba(3,9,22,.94) 0%,rgba(3,9,22,.82) 34%,rgba(3,9,22,.48) 62%,rgba(3,9,22,.14) 100%),
   linear-gradient(180deg,rgba(3,9,22,.34) 0%,rgba(3,9,22,.06) 30%,rgba(3,9,22,.5) 100%)}
 @media (max-width:900px){
-  .hs-copy h1{max-width:none}
+  .hs-copy h1,.hs-copy h2{max-width:none}
 }
-.hs-copy h1 em{white-space:nowrap}
+.hs-copy h1 em,.hs-copy h2 em{white-space:nowrap}
 .hs-veil{background:
   linear-gradient(90deg,rgba(3,9,22,.96) 0%,rgba(3,9,22,.87) 38%,rgba(3,9,22,.56) 66%,rgba(3,9,22,.18) 100%),
   linear-gradient(180deg,rgba(3,9,22,.34) 0%,rgba(3,9,22,.06) 30%,rgba(3,9,22,.5) 100%)}
