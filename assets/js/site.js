@@ -977,10 +977,10 @@ try{ const __c=document.createElement('canvas'); const __gl=__c.getContext('webg
 function pageHome(){
   const stIc = ['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h7v7H3zM14 10h7v7h-7z"/><path d="M10 10.5h4"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 4 5.4 4 8.5s-1.4 6.1-4 8.5c-2.6-2.4-4-5.4-4-8.5s1.4-6.1 4-8.5z"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3.5 8 12 4l8.5 4v8L12 20 3.5 16z"/><path d="M3.5 8 12 12l8.5-4M12 12v8"/></svg>'];
   const stat = (n,k,i) => `<div class="stat"><b>${n}</b><span>${t(k)}</span></div>`;
-  const hsCopy = (k,a,em,b,sub,c1,c2,href1,href2) => `
+  const hsCopy = (k,a,em,b,sub,c1,c2,href1,href2, tag='h1') => `
     <div class="hs-copy"><div class="wrap">
       <p class="kicker">${t(k)}</p>
-      <h1>${t(a)}<em>${t(em)}</em>${t(b)}</h1>
+      <${tag}>${t(a)}<em>${t(em)}</em>${t(b)}</${tag}>
       <p class="lede">${t(sub)}</p>
       <div class="btns">
         <a class="btn-primary" href="${href1}">${t(c1)} <span aria-hidden="true">→</span></a>
@@ -998,12 +998,12 @@ function pageHome(){
       <div class="hslide" data-hs="1">
         <img class="hs-img" src="assets/images/banner/b2.jpg" alt="" loading="lazy">
         <div class="hs-veil" aria-hidden="true"></div>
-        ${hsCopy('h2.kicker','h2.h1a','h2.h1em','h2.h1b','h2.sub','h2.cta1','h2.cta2','#/vehiculo','#/catalogo')}
+        ${hsCopy('h2.kicker','h2.h1a','h2.h1em','h2.h1b','h2.sub','h2.cta1','h2.cta2','#/vehiculo','#/catalogo','h2')}
       </div>
       <div class="hslide" data-hs="2">
         <img class="hs-img" src="assets/images/banner/b3.jpg" alt="" loading="lazy">
         <div class="hs-veil" aria-hidden="true"></div>
-        ${hsCopy('h3.kicker','h3.h1a','h3.h1em','h3.h1b','h3.sub','h3.cta1','h3.cta2','#/lista','#/contacto')}
+        ${hsCopy('h3.kicker','h3.h1a','h3.h1em','h3.h1b','h3.sub','h3.cta1','h3.cta2','#/lista','#/contacto','h2')}
       </div>
     </div>
     <div class="hero-dots">
