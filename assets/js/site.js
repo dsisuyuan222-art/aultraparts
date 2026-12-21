@@ -1103,7 +1103,7 @@ function pageHome(){
     <div class="wrap">
       <div class="sec-head"><div><h2 class="sec-title">${t('qx.title')}</h2><p class="sec-sub">${t('qx.sub')}</p></div></div>
       <div class="qx-grid">
-        <figure><img src="assets/images/44dc5e4d55dbce3b3f3a.jpg" alt="Carga consolidada por referencia"></figure>
+        <figure><img src="assets/images/container-consolidation-20261221.jpg" alt="Pallets consolidated by reference at the AULTRA Guangzhou warehouse" loading="lazy"></figure>
         <div class="qx-points">
           ${[['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>'],['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>'],['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v2.4M12 18.6V21M3 12h2.4M18.6 12H21M5.6 5.6l1.7 1.7M16.7 16.7l1.7 1.7M18.4 5.6l-1.7 1.7M7.3 16.7l-1.7 1.7"/></svg>'],['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 16h16l-2 4H6z"/><path d="M6 16V8h12v8M9 8V5h6v3"/></svg>']].map((ic,i)=>`<div class="qx-p"><span class="qx-ic" aria-hidden="true">${ic[0]}</span><h4>${t('qx'+(i+1)+'t')}</h4><b>${t('qx'+(i+1)+'v')}</b><p>${t('qx'+(i+1)+'d')}</p></div>`).join('')}
         </div>
