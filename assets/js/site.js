@@ -10,13 +10,13 @@ const I18N = {
     'veh.search':'Buscar','veh.oe_ph':'Nº OE / código de pieza',
     'hero.kicker':'Catálogo técnico · Temporada 2026',
     'hero.h1a':'Repuestos que llegan con la ','hero.h1em':'ficha correcta','hero.h1b':'.',
-    'hero.sub':'Seis líneas de producto, exportadas a 80 países. Cada referencia sale con número OE cruzado, tabla de aplicación y control dimensional por lote.',
+    'hero.sub':'Diez líneas de producto, exportadas a 80 países. Cada referencia sale con número OE cruzado, tabla de aplicación y control dimensional por lote.',
     'hero.cta1':'Ver catálogo','hero.cta2':'Solicitar cotización',
     'hero.cap':'Consolidación de carga · Guangzhou → Manzanillo / Callao / San Antonio',
     'hero.drag':'Arrastra para girar','hero.cap1':'Almacén Guangzhou · 6 líneas en stock','hero.cap2':'Carga consolidada · Guangzhou → Manzanillo / Callao','hero.cap3':'Control de referencias · OE y códigos cruzados',
     'home.feat':'Referencias destacadas',
-    'stat.1':'Líneas de producto','path.veh':'Por vehículo','path.veh.sub':'Marca, modelo y año: solo piezas que montan.','path.cat':'Por sistema','path.cat.sub':'Seis líneas, 1.834 referencias con ficha técnica.','path.list':'Tengo una lista','path.list.sub':'Sube Excel o pega números OE y recibe precio FOB.','path.go':'Entrar','q.steps.title':'Cómo funciona','q.steps.1':'Revisamos referencias y cantidades.','q.steps.2':'Confirmamos ajuste, MOQ y precio FOB.','q.steps.3':'Recibes PI y fecha de salida.','q.steps.list':'¿Tienes una lista? Súbela aquí','stat.2':'Referencias cruzadas','stat.3':'Países atendidos','stat.4':'MOQ desde (pzs)',
-    'cat.title':'Líneas de producto','cat.sub':'Seis familias, una sola ficha técnica y un solo interlocutor comercial.','cat.count':'referencias','cat.explore':'Ver categoría',
+    'stat.1':'Líneas de producto','path.veh':'Por vehículo','path.veh.sub':'Marca, modelo y año: solo piezas que montan.','path.cat':'Por sistema','path.cat.sub':'Diez líneas, 3.859 referencias con ficha técnica.','path.list':'Tengo una lista','path.list.sub':'Sube Excel o pega números OE y recibe precio FOB.','path.go':'Entrar','q.steps.title':'Cómo funciona','q.steps.1':'Revisamos referencias y cantidades.','q.steps.2':'Confirmamos ajuste, MOQ y precio FOB.','q.steps.3':'Recibes PI y fecha de salida.','q.steps.list':'¿Tienes una lista? Súbela aquí','stat.2':'Referencias cruzadas','stat.3':'Países atendidos','stat.4':'MOQ desde (pzs)',
+    'cat.title':'Líneas de producto','cat.sub':'Diez familias, una sola ficha técnica y un solo interlocutor comercial.','cat.count':'referencias','cat.explore':'Ver categoría',
     'cat.all':'Todas las líneas',
     'proc.title':'Cómo trabajamos','proc.sub':'De la lista de referencias al contenedor, con cuatro puntos de control.','proc.more':'',
     'p1t':'Consulta','p1d':'Recibimos tu lista de referencias o números OE y la cruzamos contra nuestra base de aplicaciones.',
@@ -24,8 +24,8 @@ const I18N = {
     'p3t':'Producción','p3d':'Lote con inspección por muestreo AQL y reporte fotográfico por caja.',
     'p4t':'Embarque','p4d':'Consolidamos tu carga con otros compradores y despachamos desde Guangzhou.',
     'trust.title':'Calidad documentada','trust.sub':'La ficha que acompaña cada lote, no el logo en la caja.',
-    'wy.title.a':'¿POR QUÉ','wy.title.b':'AULTRA?','wy.sub':'Seis líneas, fichas completas y salida consolidada desde Guangzhou.',
-    'wy1t':'Surtido completo','wy1d':'Seis líneas y más de 8.400 referencias cruzadas: frenos, encendido, sensores, motor, suspensión y dirección con un solo proveedor.',
+    'wy.title.a':'¿POR QUÉ','wy.title.b':'AULTRA?','wy.sub':'Diez líneas, fichas completas y salida consolidada desde Guangzhou.',
+    'wy1t':'Surtido completo','wy1d':'Diez líneas y más de 8.400 referencias cruzadas: frenos, encendido, sensores, motor, suspensión y dirección con un solo proveedor.',
     'wy2t':'Amplia cobertura de vehículos','wy2d':'Tablas de aplicación para Toyota, Ford, Chevrolet, Nissan, Hyundai y las marcas líderes del mercado latinoamericano, verificadas por año y modelo.',
     'wy3t':'Aplicación completa','wy3d':'Equivalencia OE, versión performance y piezas de seguridad: la misma tabla confirma el ajuste antes de embarcar.',
     'wy4t':'Calidad documentada','wy4d':'Ficha técnica y registro de inspección por lote, fabricado bajo IATF 16949 e ISO 9001.',
@@ -40,12 +40,12 @@ const I18N = {
     't3t':'E-Mark / CE','t3d':'Documentación de homologación para mercados regulados.',
     't4t':'REACH','t4d':'Declaración de sustancias y fichas de seguridad.',
     'split.title':'Tu contenedor, armado por referencias y no por pallets completos.',
-    'split.body':'Combinamos las seis líneas en un mismo despacho: LCL desde 8 m³, FCL 20′/40′ completo.',
+    'split.body':'Combinamos las diez líneas en un mismo despacho: LCL desde 8 m³, FCL 20′/40′ completo.',
     'split.b1':'Mezcla de referencias por caja y etiquetado con código de barras del cliente.',
     'split.b2':'Documentación: factura, packing list, certificado de origen y BL.',
     'split.b3':'Salida Guangzhou / Shenzhen; destino Manzanillo, Callao, San Antonio, Santos, Buenaventura.',
     'cta.title':'¿Tienes una lista de referencias?','cta.sub':'Súbela en Excel o foto. Respondemos con cruce OE, precio FOB y plazo en 6 horas laborables.','cta.btn':'Subir lista',
-    'foot.blurb':'Mayorista de autopartes con base en Guangzhou. Seis líneas de producto, ficha técnica verificable y consolidación de contenedor hacia 80 países.',
+    'foot.blurb':'Mayorista de autopartes con base en Guangzhou. Diez líneas de producto, ficha técnica verificable y consolidación de contenedor hacia 80 países.',
     'foot.lines':'Líneas','foot.company':'Empresa','foot.contact':'Contacto','foot.addr':'Guangzhou, Guangdong · China',
     'foot.legal':'Prototipo de demostración · datos de producto ilustrativos',
     'catalog.title':'Catálogo','catalog.sub':'Filtra por línea, busca por número OE o limita el resultado a tu vehículo.','catalog.onlyfit':'Solo compatibles con mi vehículo','catalog.strict':'Solo ficha confirmada','catalog.fitn':'compatibles','catalog.oecheckn':'por verificar OE','catalog.oecheck':'VERIFICAR OE','catalog.oematch':'COINCIDENCIA OE',
@@ -86,7 +86,7 @@ const I18N = {
     'odm.s3':'Producción','odm.s3d':'Lote con inspección AQL, reporte fotográfico y control dimensional.',
     'odm.s4':'Marca y entrega','odm.s4d':'Etiqueta, código de barras, manual de instalación y documentación de origen.',
     'odm.cap':'Capacidades','odm.c1':'Impresión de caja y etiqueta en cuatro colores','odm.c2':'Código de barras GS1 y número interno del cliente','odm.c3':'Manual de instalación en español y portugués','odm.c4':'Certificado de origen y documentación de homologación',
-    'ab.title':'Nosotros','ab.sub':'Un solo equipo comercial atiende las seis líneas, con control de calidad en planta y despacho consolidado desde Guangdong.',
+    'ab.title':'Nosotros','ab.sub':'Un solo equipo comercial atiende las diez líneas, con control de calidad en planta y despacho consolidado desde Guangdong.',
     'ab.stat1':'Años operando','ab.stat2':'Referencias cruzadas','ab.stat3':'Contenedores al año','ab.stat4':'Países',
     'ab.team':'Equipo','ab.team.d':'Un ejecutivo por cuenta, con soporte técnico para aplicación y reclamos.',
     'ab.qc':'Control de calidad','ab.qc.d':'Medición dimensional por muestreo, prueba funcional y reporte fotográfico por caja.',
@@ -123,13 +123,13 @@ const I18N = {
     'veh.search':'Search','veh.oe_ph':'OE number / part code',
     'hero.kicker':'Technical catalogue · 2026 season',
     'hero.h1a':'Parts that arrive with the ','hero.h1em':'right data sheet','hero.h1b':'.',
-    'hero.sub':'Six product lines, shipped to 80 countries. Every reference leaves with its OE cross number, application table and dimensional check per lot.',
+    'hero.sub':'Ten product lines, shipped to 80 countries. Every reference leaves with its OE cross number, application table and dimensional check per lot.',
     'hero.cta1':'Browse catalogue','hero.cta2':'Request a quote',
     'hero.cap':'Consolidated loading · Guangzhou → Manzanillo / Callao / San Antonio',
     'hero.drag':'Drag to rotate','hero.cap1':'Guangzhou warehouse · 6 lines in stock','hero.cap2':'Consolidated loading · Guangzhou → Manzanillo / Callao','hero.cap3':'Reference control · OE and cross codes verified',
     'home.feat':'Featured references',
-    'stat.1':'Product lines','path.veh':'By vehicle','path.veh.sub':'Make, model, year — only parts that fit.','path.cat':'By system','path.cat.sub':'Six lines, 1,834 references with data sheets.','path.list':'I have a list','path.list.sub':'Upload Excel or paste OE numbers, get FOB price.','path.go':'Open','q.steps.title':'How it works','q.steps.1':'We review references and quantities.','q.steps.2':'We confirm fitment, MOQ and FOB price.','q.steps.3':'You receive PI and shipping date.','q.steps.list':'Have a list? Upload it here','stat.2':'Cross references','stat.3':'Countries served','stat.4':'MOQ from (pcs)',
-    'cat.title':'Product lines','cat.sub':'Six families, one data sheet and one commercial contact.','cat.count':'references','cat.explore':'Explore now',
+    'stat.1':'Product lines','path.veh':'By vehicle','path.veh.sub':'Make, model, year — only parts that fit.','path.cat':'By system','path.cat.sub':'Ten lines, 3,859 references with data sheets.','path.list':'I have a list','path.list.sub':'Upload Excel or paste OE numbers, get FOB price.','path.go':'Open','q.steps.title':'How it works','q.steps.1':'We review references and quantities.','q.steps.2':'We confirm fitment, MOQ and FOB price.','q.steps.3':'You receive PI and shipping date.','q.steps.list':'Have a list? Upload it here','stat.2':'Cross references','stat.3':'Countries served','stat.4':'MOQ from (pcs)',
+    'cat.title':'Product lines','cat.sub':'Ten families, one data sheet and one commercial contact.','cat.count':'references','cat.explore':'Explore now',
     'cat.all':'All lines',
     'proc.title':'How we work','proc.sub':'From reference list to container, with four control points.','proc.more':'',
     'p1t':'Enquiry','p1d':'We take your reference list or OE numbers and match them against our application database.',
@@ -137,8 +137,8 @@ const I18N = {
     'p3t':'Production','p3d':'AQL sampling inspection per lot and a photo report for every carton.',
     'p4t':'Shipping','p4d':'Your cargo is consolidated with other buyers and dispatched from Guangzhou.',
     'trust.title':'Documented quality','trust.sub':'The data sheet that travels with each lot, not the logo on the box.',
-    'wy.title.a':'WHY CHOOSE','wy.title.b':'AULTRA','wy.sub':'Six lines, complete data sheets and consolidated shipping out of Guangzhou.',
-    'wy1t':'Abundant products','wy1d':'Six lines and more than 8,400 cross references: brakes, ignition, sensors, engine, suspension and steering from one supplier.',
+    'wy.title.a':'WHY CHOOSE','wy.title.b':'AULTRA','wy.sub':'Ten lines, complete data sheets and consolidated shipping out of Guangzhou.',
+    'wy1t':'Abundant products','wy1d':'Ten lines and more than 8,400 cross references: brakes, ignition, sensors, engine, suspension and steering from one supplier.',
     'wy2t':'Wide vehicle coverage','wy2d':'Application tables for Toyota, Ford, Chevrolet, Nissan, Hyundai and the leading global models, checked by year and model.',
     'wy3t':'Full applications','wy3d':'OE equivalents, performance versions and safety parts: the same table confirms the fit before shipment.',
     'wy4t':'Documented quality','wy4d':'Data sheet and inspection record for every lot, produced under IATF 16949 and ISO 9001.',
@@ -153,14 +153,14 @@ const I18N = {
     't3t':'E-Mark / CE','t3d':'Homologation documents for regulated markets.',
     't4t':'REACH','t4d':'Substance declarations and safety data sheets.',
     'split.title':'Your container built by reference, not by full pallets.',
-    'split.body':'We mix all six lines in one shipment: LCL from 8 m³, full 20′/40′ FCL.',
+    'split.body':'We mix all ten lines in one shipment: LCL from 8 m³, full 20′/40′ FCL.',
     'split.b1':'Mixed references per carton and barcoded with the buyer’s own code.',
     'split.b2':'Documents: invoice, packing list, certificate of origin and B/L.',
     'split.b3':'Load from Guangzhou / Shenzhen; discharge at Manzanillo, Callao, San Antonio, Santos, Buenaventura.',
     'cta.title':'Do you have a reference list?','cta.sub':'Upload it as Excel or a photo and we come back with OE cross-reference, FOB price and lead time within 6 working hours.','cta.btn':'Upload the list',
-    'foot.blurb':'Auto parts wholesaler based in Guangzhou. Six product lines, verifiable data sheets and container consolidation to 80 countries.',
+    'foot.blurb':'Auto parts wholesaler based in Guangzhou. Ten product lines, verifiable data sheets and container consolidation to 80 countries.',
     'foot.lines':'Lines','foot.company':'Company','foot.contact':'Contact','foot.addr':'Guangzhou, Guangdong · China',
-    'foot.legal':'Demo prototype · illustrative product data',
+    'foot.legal':'Product catalogue synchronized with AULTRA CRM',
     'catalog.title':'Catalogue','catalog.sub':'Filter by line, search by OE number or narrow the result to your vehicle.','catalog.onlyfit':'Only parts that fit my vehicle','catalog.strict':'Confirmed fitment only','catalog.fitn':'confirmed','catalog.oecheckn':'OE check','catalog.oecheck':'CHECK OE','catalog.oematch':'OE MATCH',
     'catalog.prev':'Previous','catalog.next':'Next','catalog.result':'references found','catalog.empty':'No reference matches this filter. Try another OE number or clear the vehicle filter.',
     'catalog.search_ph':'Search by OE number, code or name',
@@ -199,7 +199,7 @@ const I18N = {
     'odm.s3':'Production','odm.s3d':'AQL inspection, photo report and dimensional control per lot.',
     'odm.s4':'Branding & delivery','odm.s4d':'Label, barcode, installation manual and origin documents.',
     'odm.cap':'Capabilities','odm.c1':'Four-colour carton and label printing','odm.c2':'GS1 barcode and customer internal number','odm.c3':'Installation manual in Spanish and Portuguese','odm.c4':'Certificate of origin and homologation documents',
-    'ab.title':'Company','ab.sub':'One commercial team serves all six lines, with in-plant quality control and consolidated dispatch from Guangdong.',
+    'ab.title':'Company','ab.sub':'One commercial team serves all ten lines, with in-plant quality control and consolidated dispatch from Guangdong.',
     'ab.stat1':'Years operating','ab.stat2':'Cross references','ab.stat3':'Containers per year','ab.stat4':'Countries',
     'ab.team':'Team','ab.team.d':'One executive per account, with technical support for fitment and claims.',
     'ab.qc':'Quality control','ab.qc.d':'Sampling dimensional measurement, functional test and photo report per carton.',
@@ -236,13 +236,13 @@ const I18N = {
     'veh.search':'搜索','veh.oe_ph':'OE 号 / 零件编码',
     'hero.kicker':'技术目录 · 2026 季',
     'hero.h1a':'到货时，','hero.h1em':'技术参数全对','hero.h1b':'。',
-    'hero.sub':'六大产品线，出口全球 80 个国家。每个型号都带 OE 交叉号、适配表和逐批尺寸检验。',
+    'hero.sub':'十大产品线，出口全球 80 个国家。每个型号都带 OE 交叉号、适配表和逐批尺寸检验。',
     'hero.cta1':'浏览产品目录','hero.cta2':'获取报价',
     'hero.cap':'拼柜出运 · 广州 → 曼萨尼约 / 卡亚俄 / 圣安东尼奥',
-    'hero.drag':'拖拽旋转','hero.cap1':'广州仓 · 六条产品线常备库存','hero.cap2':'拼柜出运 · 广州 → 曼萨尼约 / 卡亚俄','hero.cap3':'型号核对 · OE 号与交叉号逐条比对',
+    'hero.drag':'拖拽旋转','hero.cap1':'广州仓 · 十大产品线常备库存','hero.cap2':'拼柜出运 · 广州 → 曼萨尼约 / 卡亚俄','hero.cap3':'型号核对 · OE 号与交叉号逐条比对',
     'home.feat':'精选型号',
-    'stat.1':'产品线','path.veh':'按车型选件','path.veh.sub':'品牌、车型、年款，只显示装得上的。','path.cat':'按系统浏览','path.cat.sub':'六大产品线，1,834 个型号带技术参数。','path.list':'我有清单','path.list.sub':'上传 Excel 或粘贴 OE 号，直接拿 FOB 价。','path.go':'进入','q.steps.title':'流程','q.steps.1':'核对型号与数量。','q.steps.2':'确认适配、起订量与 FOB 价。','q.steps.3':'收到 PI 与船期。','q.steps.list':'已有清单？直接上传','stat.2':'交叉参考号','stat.3':'服务国家','stat.4':'起订量（件）',
-    'cat.title':'产品线','cat.sub':'六条产品线，一份技术参数表，一个对接人。','cat.count':'个型号','cat.explore':'查看类目',
+    'stat.1':'产品线','path.veh':'按车型选件','path.veh.sub':'品牌、车型、年款，只显示装得上的。','path.cat':'按系统浏览','path.cat.sub':'十大产品线，3,859 个型号带技术参数。','path.list':'我有清单','path.list.sub':'上传 Excel 或粘贴 OE 号，直接拿 FOB 价。','path.go':'进入','q.steps.title':'流程','q.steps.1':'核对型号与数量。','q.steps.2':'确认适配、起订量与 FOB 价。','q.steps.3':'收到 PI 与船期。','q.steps.list':'已有清单？直接上传','stat.2':'交叉参考号','stat.3':'服务国家','stat.4':'起订量（件）',
+    'cat.title':'产品线','cat.sub':'十大产品线，一份技术参数表，一个对接人。','cat.count':'个型号','cat.explore':'查看类目',
     'cat.all':'全部类目',
     'proc.title':'我们怎么做','proc.sub':'从参考号清单到装柜，四个控制节点。','proc.more':'',
     'p1t':'询价','p1d':'收到你的参考号清单或 OE 号，比对我们的适配数据库。',
@@ -250,8 +250,8 @@ const I18N = {
     'p3t':'生产','p3d':'按 AQL 抽检，逐箱留影存档。',
     'p4t':'出运','p4d':'与区域内其他客户拼柜，从广州统一发运。',
     'trust.title':'质量有据可查','trust.sub':'随货的是技术参数表，不是印在箱子上的 logo。',
-    'wy.title.a':'为什么选择','wy.title.b':'AULTRA','wy.sub':'六条产品线、完整参数表，广州统一拼柜出运。',
-    'wy1t':'品类齐全','wy1d':'六条产品线、8,400 多个交叉号：制动、点火、传感器、发动机、悬挂、转向，一家供应商配齐。',
+    'wy.title.a':'为什么选择','wy.title.b':'AULTRA','wy.sub':'十大产品线、完整参数表，广州统一拼柜出运。',
+    'wy1t':'品类齐全','wy1d':'十大产品线、8,400 多个交叉号：制动、点火、传感器、发动机、悬挂、转向，一家供应商配齐。',
     'wy2t':'车型覆盖广','wy2d':'适配表覆盖 Toyota、Ford、Chevrolet、Nissan、Hyundai 等全球主力车型，按年款与车型逐年核对。',
     'wy3t':'适配完整','wy3d':'原厂替换、性能版与安全件都可用同一份适配表确认，出运前就把错配挡掉。',
     'wy4t':'质量有据可查','wy4d':'每批附技术参数表与检验记录，在 IATF 16949 与 ISO 9001 体系下生产。',
@@ -266,12 +266,12 @@ const I18N = {
     't3t':'E-Mark / CE','t3d':'面向法规市场的认证文件。',
     't4t':'REACH','t4d':'物质声明与安全数据表。',
     'split.title':'你的柜子按型号拼，而不是整托硬塞。',
-    'split.body':'六条产品线可同柜出运：8 立方米起拼 LCL，也可整柜 20 尺 / 40 尺。',
+    'split.body':'十大产品线可同柜出运：8 立方米起拼 LCL，也可整柜 20 尺 / 40 尺。',
     'split.b1':'按型号混装，贴客户自己的条码。',
     'split.b2':'单证：发票、装箱单、原产地证、提单。',
     'split.b3':'起运广州 / 深圳；目的港曼萨尼约、卡亚俄、圣安东尼奥、桑托斯、布埃纳文图拉。',
     'cta.title':'有参考号清单吗？','cta.sub':'上传 Excel 或照片，6 个工作小时内回复 OE 交叉号、FOB 价格和交期。','cta.btn':'上传清单',
-    'foot.blurb':'总部位于广州的汽配批发商。六大产品线、可验证的技术参数，面向全球 80 国的拼柜出运。',
+    'foot.blurb':'总部位于广州的汽配批发商。十大产品线、可验证的技术参数，面向全球 80 国的拼柜出运。',
     'foot.lines':'产品线','foot.company':'公司','foot.contact':'联系方式','foot.addr':'中国 · 广东广州',
     'foot.legal':'原型演示页 · 产品数据为示例',
     'catalog.title':'产品目录','catalog.sub':'按类目筛选、按 OE 号搜索，或只看适配你的车型。','catalog.onlyfit':'仅看适配我的车型','catalog.strict':'仅看已确认适配','catalog.fitn':'款已适配','catalog.oecheckn':'款待核对','catalog.oecheck':'按OE核对','catalog.oematch':'OE匹配',
@@ -312,7 +312,7 @@ const I18N = {
     'odm.s3':'量产','odm.s3d':'按 AQL 抽检，逐批留影并做尺寸控制。',
     'odm.s4':'贴标与交付','odm.s4d':'标签、条码、安装说明书与原产地文件。',
     'odm.cap':'可做能力','odm.c1':'纸箱与标签四色印刷','odm.c2':'GS1 条码与客户内部编码','odm.c3':'西班牙语、葡萄牙语安装说明书','odm.c4':'原产地证与认证文件',
-    'ab.title':'关于我们','ab.sub':'一个业务团队对接六条产品线，工厂端质控，广东统一拼柜出运。',
+    'ab.title':'关于我们','ab.sub':'一个业务团队对接十大产品线，工厂端质控，广东统一拼柜出运。',
     'ab.stat1':'经营年限','ab.stat2':'交叉参考号','ab.stat3':'年出货柜量','ab.stat4':'服务国家',
     'ab.team':'团队','ab.team.d':'一客一业务，配技术支持处理适配问题与索赔。',
     'ab.qc':'质量控制','ab.qc.d':'抽检尺寸、功能测试，逐箱拍照存档。',
@@ -385,8 +385,8 @@ I18N.ru = Object.assign({}, I18N.en, {
   'hero.cap':'Консолидация груза · Гуанчжоу → Мансанильо / Кальяо / Сан-Антонио',
   'hero.drag':'Потяните, чтобы повернуть','hero.cap1':'Склад Гуанчжоу · 6 линеек в наличии','hero.cap2':'Консолидированный груз · Гуанчжоу → Мансанильо / Кальяо','hero.cap3':'Контроль позиций · OE и кросс-коды проверены',
   'home.feat':'Избранные позиции',
-  'stat.1':'Товарные линейки','path.veh':'По автомобилю','path.veh.sub':'Марка, модель, год — только то, что подходит.','path.cat':'По системе','path.cat.sub':'Шесть линеек, 1 834 позиции с техлистом.','path.list':'У меня есть список','path.list.sub':'Загрузите Excel или вставьте номера OE — получите цену FOB.','path.go':'Перейти','q.steps.title':'Как это работает','q.steps.1':'Проверяем позиции и количества.','q.steps.2':'Подтверждаем применяемость, MOQ и цену FOB.','q.steps.3':'Вы получаете PI и дату отгрузки.','q.steps.list':'Есть список? Загрузите здесь','stat.2':'Кросс-номеров','stat.3':'Стран поставок','stat.4':'MOQ от (шт)',
-  'cat.title':'Товарные линейки','cat.sub':'Шесть семейств, один техлист и один коммерческий контакт.','cat.count':'позиций','cat.explore':'Перейти в раздел',
+  'stat.1':'Товарные линейки','path.veh':'По автомобилю','path.veh.sub':'Марка, модель, год — только то, что подходит.','path.cat':'По системе','path.cat.sub':'Десять линеек, 3 859 позиции с техлистом.','path.list':'У меня есть список','path.list.sub':'Загрузите Excel или вставьте номера OE — получите цену FOB.','path.go':'Перейти','q.steps.title':'Как это работает','q.steps.1':'Проверяем позиции и количества.','q.steps.2':'Подтверждаем применяемость, MOQ и цену FOB.','q.steps.3':'Вы получаете PI и дату отгрузки.','q.steps.list':'Есть список? Загрузите здесь','stat.2':'Кросс-номеров','stat.3':'Стран поставок','stat.4':'MOQ от (шт)',
+  'cat.title':'Товарные линейки','cat.sub':'Десять семейств, один техлист и один коммерческий контакт.','cat.count':'позиций','cat.explore':'Перейти в раздел',
   'cat.all':'Все линейки',
   'proc.title':'Как мы работаем','proc.sub':'От списка позиций до контейнера — четыре контрольные точки.','proc.more':'',
   'p1t':'Запрос','p1d':'Принимаем ваш список позиций или номера OE и сверяем с базой применяемости.',
@@ -394,8 +394,8 @@ I18N.ru = Object.assign({}, I18N.en, {
   'p3t':'Производство','p3d':'Выборочный контроль AQL по партии и фотоотчёт по каждой коробке.',
   'p4t':'Отгрузка','p4d':'Консолидируем груз с другими покупателями и отправляем из Гуанчжоу.',
   'trust.title':'Документированное качество','trust.sub':'Техлист, который идёт с каждой партией, а не логотип на коробке.',
-  'wy.title.a':'ПОЧЕМУ','wy.title.b':'AULTRA','wy.sub':'Шесть линеек, полные техлисты и консолидированная отправка из Гуанчжоу.',
-  'wy1t':'Широкий ассортимент','wy1d':'Шесть линеек и более 8 400 кросс-позиций: тормоза, зажигание, датчики, двигатель, подвеска и рулевое — от одного поставщика.',
+  'wy.title.a':'ПОЧЕМУ','wy.title.b':'AULTRA','wy.sub':'Десять линеек, полные техлисты и консолидированная отправка из Гуанчжоу.',
+  'wy1t':'Широкий ассортимент','wy1d':'Десять линеек и более 8 400 кросс-позиций: тормоза, зажигание, датчики, двигатель, подвеска и рулевое — от одного поставщика.',
   'wy2t':'Широкий охват автомобилей','wy2d':'Таблицы применяемости для Toyota, Ford, Chevrolet, Nissan, Hyundai и ведущих моделей мирового рынка, проверка по году и модели.',
   'wy3t':'Полная применяемость','wy3d':'OE-эквиваленты, performance-версии и детали безопасности: та же таблица подтверждает посадку до отгрузки.',
   'wy4t':'Документированное качество','wy4d':'Техлист и протокол контроля на каждую партию, производство по IATF 16949 и ISO 9001.',
@@ -586,7 +586,7 @@ I18N.ru = Object.assign({}, I18N.en, {
     es:{
       'hero.kicker':'Catálogo técnico · temporada 2026',
       'hero.h1a':'Cada pieza ','hero.h1em':'encaja con el coche','hero.h1b':' que pides.',
-      'hero.sub':'Seis líneas, presentes en 80 países. Antes de salir, cada referencia pasa por sus cruces OE, su tabla de aplicación y un control dimensional por lote: no tienes que apostar en el taller.',
+      'hero.sub':'Diez líneas, presentes en 80 países. Antes de salir, cada referencia pasa por sus cruces OE, su tabla de aplicación y un control dimensional por lote: no tienes que apostar en el taller.',
       'hero.cta1':'Ver el catálogo','hero.cta2':'Hablemos de tu pedido',
       'h2.kicker':'Selección · primero que monte',
       'h2.h1a':'Dinos el coche — ','h2.h1em':'nosotros comprobamos','h2.h1b':' el resto.',
@@ -600,7 +600,7 @@ I18N.ru = Object.assign({}, I18N.en, {
     en:{
       'hero.kicker':'Technical catalogue · 2026 season',
       'hero.h1a':'Every part ','hero.h1em':'matches the car','hero.h1b':' it is ordered for.',
-      'hero.sub':'Six product lines, in use across 80 countries. Before shipping, every reference goes through its OE cross numbers, application table and a dimensional check per batch — so nobody is gambling at the bench.',
+      'hero.sub':'Ten product lines, in use across 80 countries. Before shipping, every reference goes through its OE cross numbers, application table and a dimensional check per batch — so nobody is gambling at the bench.',
       'hero.cta1':'Browse the catalogue','hero.cta2':'Tell us what you need',
       'h2.kicker':'Fitment · fit comes first',
       'h2.h1a':'Tell us the car — ','h2.h1em':'we check','h2.h1b':' the rest.',
@@ -614,7 +614,7 @@ I18N.ru = Object.assign({}, I18N.en, {
     zh:{
       'hero.kicker':'技术目录 · 2026 季',
       'hero.h1a':'每一件，','hero.h1em':'都对得上车','hero.h1b':'。',
-      'hero.sub':'六大产品线，80 个国家的老客户在用。出厂前每个型号都过一遍 OE 交叉号、适配表和逐批尺寸——装车时不用再赌一次。',
+      'hero.sub':'十大产品线，80 个国家的老客户在用。出厂前每个型号都过一遍 OE 交叉号、适配表和逐批尺寸——装车时不用再赌一次。',
       'hero.cta1':'看看产品目录','hero.cta2':'先聊聊你的需求',
       'h2.kicker':'选型 · 先确认装得上',
       'h2.h1a':'车选好，','h2.h1em':'剩下的我们来核','h2.h1b':'。',
@@ -656,7 +656,7 @@ I18N.ru = Object.assign({}, I18N.en, {
     ru:{
       'hero.kicker':'Технический каталог · сезон 2026',
       'hero.h1a':'Каждая деталь ','hero.h1em':'подходит к своей машине','hero.h1b':'.',
-      'hero.sub':'Шесть линеек, которые работают в 80 странах. Перед отгрузкой каждая позиция проходит кросс-номера OE, таблицу применяемости и контроль размеров по партии — на подъёмнике уже не приходится рисковать.',
+      'hero.sub':'Десять линеек, которые работают в 80 странах. Перед отгрузкой каждая позиция проходит кросс-номера OE, таблицу применяемости и контроль размеров по партии — на подъёмнике уже не приходится рисковать.',
       'hero.cta1':'Смотреть каталог','hero.cta2':'Расскажите о задаче',
       'h2.kicker':'Подбор · сначала совместимость',
       'h2.h1a':'Скажите автомобиль — ','h2.h1em':'остальное проверим','h2.h1b':' мы.',
@@ -675,7 +675,7 @@ I18N.ru = Object.assign({}, I18N.en, {
 const RU_EN = {
   "Company · Guangzhou, China · since 2015":"Компания · Гуанчжоу, Китай · с 2015 года",
   "We do not sell boxes. We deliver the reference that fits.":"Мы не продаём коробки. Мы поставляем ту позицию, которая подходит.",
-  "AULTRA started in 2015 as an export desk in Guangzhou. Today we run six product lines, 1,834 references with cross-referenced OE numbers and a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.":"AULTRA началась в 2015 году как экспортный офис в Гуанчжоу. Сегодня это шесть товарных линеек, 1 834 позиции с кросс-номерами OE и участок прессования с пооперационным контролем размеров, поставки дистрибьюторам в 80 странах.",
+  "AULTRA started in 2015 as an export desk in Guangzhou. Today we run six product lines, 3,859 references with cross-referenced OE numbers and a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.":"AULTRA началась в 2015 году как экспортный офис в Гуанчжоу. Сегодня это шесть товарных линеек, 3 859 позиции с кросс-номерами OE и участок прессования с пооперационным контролем размеров, поставки дистрибьюторам в 80 странах.",
   "Talk to sales":"Связаться с продажами",
   "Where we come from":"Откуда мы",
   "What we do for you":"Что мы делаем для вас",
@@ -759,7 +759,7 @@ const RU_EN = {
   "Factory price":"Заводская цена",
   "From Guangdong, no middle layer in the chain.":"Из Гуандуна, без посредников в цепочке.",
   "We started with two lines and a notebook of OE numbers. Our first customers were workshops that needed one specific brake pad, not a 4,000-page catalogue. That habit stayed: the number first, the product second.":"Начали с двух линеек и блокнота с номерами OE. Первыми клиентами были мастерские, которым нужна была конкретная тормозная колодка, а не каталог на 4 000 страниц. Привычка осталась: сначала номер, потом товар.",
-  "Today it is six lines and 1,834 references, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.":"Сегодня это шесть линеек и 1 834 позиции, но логика та же. У каждого товара на сайте — оригинальный OE, эквиваленты и таблица применяемости. Если не можем доказать посадку, не публикуем.",
+  "Today it is ten lines and 3,859 references, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.":"Сегодня это шесть линеек и 3 859 позиции, но логика та же. У каждого товара на сайте — оригинальный OE, эквиваленты и таблица применяемости. Если не можем доказать посадку, не публикуем.",
   "What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell — the one on the homepage — where every suspension mount batch is measured before shipping.":"Отличие от «каталога с фото»: выборочный размерный контроль, функциональные испытания на стенде и участок прессования — тот, что на главной, — где каждая партия опор подвески измеряется перед отгрузкой.",
 };
 
@@ -794,7 +794,7 @@ const pname = p => p.name[li()] || p.name[1];
 const pspec = p => p.spec[li()] || p.spec[1];
 const catOf = id => CATS.find(c => c.id === id);
 const cname = c => c[state.lang] || c.en;
-const subOf = p => SUBMAP[p.sku] || '';
+const subOf = p => p.sub || SUBMAP[p.sku] || '';
 const subName = (catId, sid) => { const s = (SUBCATS[catId] || []).find(x => x.id === sid); return s ? (s[state.lang] || s.en) : ''; };
 const catSubs = catId => SUBCATS[catId] || [];
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
@@ -827,6 +827,8 @@ const INLINE={  'assets/loading.jpg': 'assets/images/44dc5e4d55dbce3b3f3a.jpg',
   'assets/cats/sen.jpg': 'assets/images/a8d94813d81c5948cece.jpg',
   'assets/cats/ste.jpg': 'assets/images/4abf1de728b5835d3215.jpg',
   'assets/cats/sus.jpg': 'assets/images/a0ed60094b3f24766bd2.jpg',
+  'assets/cats/elec.jpg': 'https://aultracrm.cn/product-images/m-ff0c6903a4e588ce157e.jpg',
+  'assets/cats/cool.jpg': 'https://aultracrm.cn/product-images/m-36a54aaf392eeabf3db5.jpg',
   'assets/hero/b1-warehouse.jpg': 'assets/images/fa1a2af75d54bacce52b.jpg',
   'assets/hero/b2-port.jpg': 'assets/images/055a75225a5aa88e0dbe.jpg',
   'assets/hero/b3-parts.jpg': 'assets/images/f551983e42fbffa59088.jpg',
@@ -841,6 +843,11 @@ function imgAttrs(base, alt, lazy){
   const u = inlineUrl(base);
   if(u) return `src="${u}" alt="${esc(alt||'')}"${lazy?' loading="lazy"':''}`;
   return `src="${base}.jpg" data-base="${base}" data-i="0" alt="${esc(alt||'')}"${lazy?' loading="lazy"':''} onerror="imgFallback(this)"`;
+}
+function productImgAttrs(p, lazy){
+  const alt = pname(p);
+  if(p.ph) return `src="${esc(p.ph)}" alt="${esc(alt)}"${lazy?' loading="lazy"':''} onerror="this.onerror=null;this.remove()"`;
+  return imgAttrs('assets/products/' + p.sku + '-1', alt, lazy);
 }
 
 function fitMatch(p, veh){
@@ -1147,13 +1154,13 @@ function pCard(p){
               : (state.onlyFit && state.veh ? `<span class="fit-tag chk">${t('catalog.oecheck')}</span>` : '');
   const dispName = (x) => pname(x).replace(/([A-Za-z])-([A-Za-z])/g, '$1\u2011$2');
   return `<article class="pcard ${fit===false?'no':''}" data-sku="${p.sku}">
-    <a class="pcard-media" href="#/producto/${p.sku}"><div class="cplate" aria-hidden="true"><b>${(CATS.find(c=>c.id===p.cat)||{code:''}).code}</b><p>${p.sku}</p></div><img ${imgAttrs(p.ph || ('assets/products/'+p.sku+'-1'), pname(p), true)}></a>
+    <a class="pcard-media" href="#/producto/${p.sku}"><div class="cplate" aria-hidden="true"><b>${(CATS.find(c=>c.id===p.cat)||{code:''}).code}</b><p>${p.sku}</p></div><img ${productImgAttrs(p, true)}></a>
     <div class="pcard-top">
       <span class="pcode">${catOf(p.cat).code} · ${p.sku}</span>${badge}
     </div>
     <a href="#/producto/${p.sku}"><h3 class="pcard-name" title="${pname(p)}">${dispName(p)}</h3></a>
     <p class="pcard-spec">${pspec(p)}</p>
-    <p class="oe-line" title="${esc(p.oe.join(' · '))}"><b>OE</b> ${p.oe.join(' · ')}</p>
+    ${p.oe.length ? `<p class="oe-line" title="${esc(p.oe.join(' · '))}"><b>OE</b> ${p.oe.join(' · ')}</p>` : ''}
     <div class="pcard-foot">
       <button class="btn-add" data-add="${p.sku}">${inCart(p.sku)?'✓ '+t('prod.add'):t('prod.add')}</button>
     </div>
@@ -1326,6 +1333,22 @@ function pageProduct(sku){
   const fit = fitMatch(p, state.veh);
   const xref = (typeof XREF !== 'undefined' && XREF[p.sku]) ? XREF[p.sku] : [];
   const base = `assets/products/${p.sku}-`;
+  const gallery = Array.isArray(p.gallery) && p.gallery.length ? p.gallery : (p.ph ? [p.ph] : []);
+  const miniItems = [
+    [t('prod.moq'), `${p.moq} ${state.lang === 'ru' ? 'шт' : 'pcs'}`]
+  ];
+  if(p.carton) miniItems.push([t('prod.carton'), p.carton]);
+  if(Number(p.w) > 0) miniItems.push([t('prod.weight'), `${p.w} kg`]);
+  if(p.hs) miniItems.push([t('prod.hs'), p.hs]);
+  if(p.ori) miniItems.push([t('prod.origin'), p.ori]);
+  const specRows = [
+    [t('prod.desc'), pspec(p)],
+    [t('prod.moq'), `${p.moq} ${state.lang === 'ru' ? 'шт' : 'pcs'}`]
+  ];
+  if(p.carton) specRows.push([t('prod.carton'), p.carton]);
+  if(Number(p.w) > 0) specRows.push([t('prod.weight'), `${p.w} kg`]);
+  if(p.hs) specRows.push([t('prod.hs'), p.hs]);
+  if(p.ori) specRows.push([t('prod.origin'), p.ori]);
 
   let status;
   if(p.uni) status = `<div class="status ok">✓ ${t('prod.uni')}</div>`;
@@ -1336,14 +1359,23 @@ function pageProduct(sku){
   const copyIcon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12"/><path d="M5 15V5h10"/></svg>`;
   const chip = (o, alt) => `<button class="copychip${alt?' alt':''}" data-copy="${esc(o)}" title="${t('prod.oe.copy')}">${esc(o)}${copyIcon}</button><a class="oego" href="#/catalogo?oe=${encodeURIComponent(o)}" title="${t('prod.oe.same')}" aria-label="${t('prod.oe.same')}">→</a>`;
 
-  const shots = p.ph ? '' : [1,2,3,4].map(i =>
-    `<figure class="thumb${i===1?' on':''}" data-thumb="${base}${i}" data-code="${c.code}">
-      <span class="ph"><b>${i}</b></span>
-      <img ${imgAttrs(base+i, pname(p)+' '+i, true)}>
-    </figure>`).join('');
+  const shots = gallery.length > 1
+    ? gallery.map((u, i) =>
+      `<figure class="thumb${i===0?' on':''}" data-thumb="${esc(u)}" data-code="${c.code}">
+        <img src="${esc(u)}" alt="${esc(pname(p) + ' ' + (i+1))}" loading="lazy" onerror="this.onerror=null;this.closest('.thumb')?.remove()">
+      </figure>`).join('')
+    : (!p.ph ? [1,2,3,4].map(i =>
+      `<figure class="thumb${i===1?' on':''}" data-thumb="${base}${i}" data-code="${c.code}">
+        <span class="ph"><b>${i}</b></span>
+        <img ${imgAttrs(base+i, pname(p)+' '+i, true)}>
+      </figure>`).join('') : '');
 
   const waText = encodeURIComponent(`Hola, quiero cotizar ${p.sku} (${pname(p)}).`);
-  const related = PRODUCTS.filter(x => x.cat === p.cat && x.sku !== p.sku).slice(0,3);
+  const relatedPool = PRODUCTS.filter(x => x.cat === p.cat && x.sku !== p.sku);
+  const related = [
+    ...relatedPool.filter(x => x.sub === p.sub),
+    ...relatedPool.filter(x => x.sub !== p.sub)
+  ].slice(0,3);
 
   return `<section class="detail">
     <div class="wrap">
@@ -1353,7 +1385,7 @@ function pageProduct(sku){
         <div class="pdp-media">
           <div class="gmain" id="gmain">
             <span class="ph"><b>${c.code}</b><small>${p.sku}</small></span>
-            <img ${imgAttrs(p.ph || (base+'1'), pname(p), false)}>
+            <img ${productImgAttrs(p, false)}>
           </div>
           <div class="thumbs">${shots}</div>
           <p class="gcap">${t('prod.gcap')}</p>
@@ -1364,22 +1396,19 @@ function pageProduct(sku){
           <p class="dmeta">${p.sku} · ${c.code} · ${cname(c)}</p>
           ${status}
 
-          <div class="oe-block">
-            <div class="oe-group">
+          ${(p.oe.length || xref.length) ? `<div class="oe-block">
+            ${p.oe.length ? `<div class="oe-group">
               <span class="oe-label">${t('prod.oe.orig')}</span>
               <div class="oe-chips">${p.oe.map(o=>chip(o,false)).join('')}</div>
-            </div>
+            </div>` : ''}
             ${xref.length ? `<div class="oe-group">
               <span class="oe-label">${t('prod.oe.cross')}</span>
               <div class="oe-chips">${xref.map(o=>chip(o,true)).join('')}</div>
             </div>` : ''}
-          </div>
+          </div>` : ''}
 
           <div class="mini">
-            <div><span>${t('prod.moq')}</span><b>${p.moq} ${state.lang === 'ru' ? 'шт' : 'pcs'}</b></div>
-            <div><span>${t('prod.carton')}</span><b>${p.carton}</b></div>
-            <div><span>${t('prod.weight')}</span><b>${p.w} kg</b></div>
-            <div><span>${t('prod.hs')}</span><b>${p.hs}</b></div>
+            ${miniItems.map(([label, value]) => `<div><span>${label}</span><b>${value}</b></div>`).join('')}
           </div>
 
           <h4 style="font-family:var(--f-m);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:20px 0 6px">${t('prod.price')}</h4>
@@ -1418,12 +1447,7 @@ function pageProduct(sku){
         <h4 class="oe-label">${t('prod.specs')}</h4>
         <table class="spec-table">
           <colgroup><col style="width:30%"><col></colgroup>
-          <tr><td>${t('prod.desc')}</td><td>${pspec(p)}</td></tr>
-            <tr><td>${t('prod.moq')}</td><td>${p.moq} ${state.lang === 'ru' ? 'шт' : 'pcs'}</td></tr>
-            <tr><td>${t('prod.carton')}</td><td>${p.carton}</td></tr>
-            <tr><td>${t('prod.weight')}</td><td>${p.w} kg</td></tr>
-            <tr><td>${t('prod.hs')}</td><td>${p.hs}</td></tr>
-            <tr><td>${t('prod.origin')}</td><td>${p.ori}</td></tr>
+          ${specRows.map(([label, value]) => `<tr><td>${label}</td><td>${value}</td></tr>`).join('')}
             <tr><td>${t('prod.warranty')}</td><td>${t('prod.warranty.v')}</td></tr>
         </table>
       </div>
@@ -1434,7 +1458,7 @@ function pageProduct(sku){
           <colgroup><col style="width:22%"><col style="width:26%"><col style="width:20%"><col style="width:32%"></colgroup>
           <thead><tr><th>${t('veh.make')}</th><th>${t('veh.model')}</th><th>${t('veh.year')}</th><th>${state.lang==='zh'?'位置':'Pos.'}</th></tr></thead>
           <tbody>${p.fits.map(f=>`<tr><td>${f[0]}</td><td class="n">${f[1]}</td><td class="n">${f[2]}–${f[3]}</td><td>${posLabel(f[4])}</td></tr>`).join('')}</tbody>
-        </table></div>` : `<p class="note">${state.lang==='zh'?'请按 OEM 号核对适用车型':state.lang==='en'?'Verify fitment by OE number':'Verifique la aplicación por número OE'}</p>`}
+        </table></div>` : `${p.appText ? `<div style="white-space:pre-line;line-height:1.7;color:var(--ink,#172033);background:#f6f8fc;border:1px solid #e4e9f2;border-radius:12px;padding:14px 16px;margin-bottom:12px;font-size:13.5px">${esc(p.appText)}</div>` : ''}<p class="note">${state.lang==='zh'?'请按 OEM 号核对适用车型':state.lang==='en'?'Verify fitment by OE number':'Verifique la aplicación por número OE'}</p>`}
       </div>
 
       <h2 class="sec-title" style="margin:52px 0 18px">${t('prod.related')}</h2>
@@ -1507,7 +1531,7 @@ function pageAbout(){
       <div class="abtwo-txt">
       <p class="kicker" style="color:#8ea8cf;margin:0 0 14px">${L(['Compañía · Guangzhou, China · desde 2015','Company · Guangzhou, China · since 2015','公司 · 中国广州 · 2015 年至今'])}</p>
       <h2 style="font-family:var(--f-d);font-size:clamp(30px,3.4vw,44px);line-height:1.16;margin:0 0 18px;max-width:24ch;font-weight:600">${L(['No vendemos cajas. Entregamos la referencia que encaja.','We do not sell boxes. We deliver the reference that fits.','我们卖的不是箱子，是装得上的那个型号。'])}</h2>
-      <p style="max-width:62ch;font-size:16px;line-height:1.7;color:#c8d4e6;margin:0">${L(['AULTRA empezó en 2015 como una oficina de exportación en Guangzhou. Hoy operamos seis líneas de producto, 1.834 referencias con número OE cruzado y una célula de prensado con control dimensional por lote, atendiendo distribuidores en 80 países de todo el mundo.','AULTRA started in 2015 as an export desk in Guangzhou. Today we run six product lines, 1,834 references with cross-referenced OE numbers and a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.','AULTRA 2015 年在广州从一间出口办公室起步。今天运营六大类目、1,834 个带 OE 交叉的型号，以及一条逐批管控尺寸的压装线，服务全球 80 个国家的经销商。'])}</p>
+      <p style="max-width:62ch;font-size:16px;line-height:1.7;color:#c8d4e6;margin:0">${L(['AULTRA empezó en 2015 como una oficina de exportación en Guangzhou. Hoy operamos diez líneas de producto, 3.859 referencias con número OE cruzado y una célula de prensado con control dimensional por lote, atendiendo distribuidores en 80 países de todo el mundo.','AULTRA started in 2015 as an export desk in Guangzhou. Today we run six product lines, 3,859 references with cross-referenced OE numbers and a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.','AULTRA 2015 年在广州从一间出口办公室起步。今天运营六大类目、3,859 个带 OE 交叉的型号，以及一条逐批管控尺寸的压装线，服务全球 80 个国家的经销商。'])}</p>
       <div class="btns" style="margin-top:28px"><a class="btn-primary" href="#/catalogo">${t('hero.cta1')}</a><a class="btn-line" href="#/contacto" style="border-color:rgba(255,255,255,.34);color:#fff">${L(['Hablar con ventas','Talk to sales','联系销售'])}</a></div>
       </div>
     </div>
@@ -1520,7 +1544,7 @@ function pageAbout(){
           <h3 class="sec-title" style="font-size:26px;text-align:left;margin:0 0 16px">${L(['De dónde venimos','Where we come from','从哪来'])}</h3>
           ${[
             ['Empezamos con dos líneas y una libreta de números OE. Los primeros clientes eran talleres que necesitaban una pastilla de freno concreta, no un catálogo de 4.000 páginas. Ese hábito se quedó: primero el número, después el producto.','We started with two lines and a notebook of OE numbers. Our first customers were workshops that needed one specific brake pad, not a 4,000-page catalogue. That habit stayed: the number first, the product second.','起步只有两个类目和一本 OE 号码簿。第一批客户是要某一款刹车片的修理厂，不是要 4,000 页目录。这个习惯留到今天：先对号，再谈货。'],
-            ['Hoy son seis líneas y 1.834 referencias, pero la lógica no cambió. Cada producto del sitio lleva su OE original, sus equivalentes y la tabla de aplicación. Si no podemos demostrar que encaja, no lo publicamos.','Today it is six lines and 1,834 references, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.','今天是六大类目、1,834 个型号，逻辑没变。站内每个产品都带原厂 OE、等效号和适配表。证明不了装得上，就不上架。'],
+            ['Hoy son diez líneas y 3.859 referencias, pero la lógica no cambió. Cada producto del sitio lleva su OE original, sus equivalentes y la tabla de aplicación. Si no podemos demostrar que encaja, no lo publicamos.','Today it is ten lines and 3,859 references, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.','今天是十大类目、3,859 个型号，逻辑没变。站内每个产品都带原厂 OE、等效号和适配表。证明不了装得上，就不上架。'],
             ['Lo que nos diferencia de un catálogo de fotos: inspección dimensional por muestreo, prueba funcional en banco y una célula de prensado — la que ves en portada — donde cada lote de soporte de suspensión se mide antes de salir.','What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell — the one on the homepage — where every suspension mount batch is measured before shipping.','和“图片目录”的区别在这里：抽样尺寸检验、台架功能测试，还有首页那条压装线——每批悬架轴承座出货前都要量。']
           ].map(p=>`<p style="margin:0 0 14px;font-size:15px;line-height:1.75;color:#3a3a3c;max-width:52ch">${L(p)}</p>`).join('')}
         </div>
@@ -2183,7 +2207,7 @@ function render(){
 
   const TITLES = {
     '/': ['AULTRA · Repuestos de automóvil para 80 países', 'AULTRA · Auto parts for 80 countries', 'AULTRA · 汽配出口 80 国', 'AULTRA · Автозапчасти для 80 стран'],
-    '/catalogo': ['Catálogo de autopartes · 1.834 referencias · AULTRA', 'Catalogue · 1,834 references · AULTRA', '产品目录 · 1,834 个型号 · AULTRA', 'Каталог автозапчастей · 1 834 позиции · AULTRA'],
+    '/catalogo': ['Catálogo de autopartes · 3.859 referencias · AULTRA', 'Catalogue · 3,859 references · AULTRA', '产品目录 · 3,859 个型号 · AULTRA', 'Каталог автозапчастей · 3 859 позиции · AULTRA'],
     '/vehiculo': ['Selección por vehículo · AULTRA', 'Vehicle finder · AULTRA', '按车型选型 · AULTRA', 'Подбор по автомобилю · AULTRA'],
     '/cotizacion': ['Solicitar cotización FOB · AULTRA', 'Request an FOB quote · AULTRA', '获取 FOB 报价 · AULTRA', 'Запрос цены FOB · AULTRA'],
     '/lista': ['Cotizar lista de referencias · AULTRA', 'Quote a reference list · AULTRA', '清单询价 · AULTRA', 'Просчёт по списку позиций · AULTRA'],
