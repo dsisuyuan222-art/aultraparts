@@ -16,7 +16,7 @@
   var REMOTE_URL = 'https://aultracrm.cn/api/public/products';
   var ENABLED = false; // 已撤回：官网保持本地目录，改为 CRM 侧对齐官网
 
-  // CRM 类目关键词 → 官网六大分类 id（按顺序命中优先）
+  // CRM 类目关键词 → 官网十个分类 id（按顺序命中优先）
   var CAT_MAP = [
     ['brake', ['制动', '刹车', 'brake']],
     ['ign',   ['点火', '预热', '火花塞', 'ignition']],

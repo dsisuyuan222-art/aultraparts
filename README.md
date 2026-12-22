@@ -9,7 +9,8 @@ index.html            入口（由 AULTRA-B2B站-Apple版.html 改名，GitHub P
 .nojekyll             阻止 GitHub 的 Jekyll 处理，避免以下划线开头的路径被忽略
 assets/css/site.css
 assets/js/site.js     全部交互与 6 语言词典
-assets/js/catalog-data.js   6 条产品线 / 1,783 条在售型号 / 适配索引
+productos/            10 条线 / 3,859 个静态产品页（由 CRM 导出生成）
+assets/js/catalog-data.js   10 个系统 / 3,859 条 CRM 目录数据 / 适配索引
 assets/images/        Logo、头像、三张 banner（banner 在 images/banner）
 assets/products/      1,806 张产品图（jpg，按 SKU 命名）
 ```
@@ -26,7 +27,7 @@ python3 -m http.server 8799
 
 ## 路由与参数
 
-- 路由用 hash：`#/catalogo`、`#/producto/BTC-BR-1042`、`#/vehiculo`、`#/lista`、`#/mayoristas`、`#/nosotros`、`#/contacto`、`#/ayuda`
+- 路由用 hash：`#/catalogo`、`#/producto/ALT-002947`、`#/vehiculo`、`#/lista`、`#/mayoristas`、`#/nosotros`、`#/contacto`、`#/ayuda`
 - 语言：`?lang=es|en|zh|fr|ar|ru`，可叠加在任意路由前，如 `?lang=ru#/catalogo`
 - Banner 指定屏（验收用）：`?hs=0|1|2`
 

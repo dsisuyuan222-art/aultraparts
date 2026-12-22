@@ -5,7 +5,7 @@ const I18N = {
     'brand.sub':'AUTOPARTS · EXPORT',
     'nav.home':'Inicio','nav.catalog':'Catálogo','nav.cats':'Categorías','nav.wholesale':'Mayoristas','nav.odm':'Marca privada','nav.about':'Nosotros','nav.contact':'Contacto','nav.help':'Ayuda','nav.quote':'Cotización','nav.vehicle':'Vehículo',
     'mega.title':'Catálogo por sistema','mega.all':'Ver todo el catálogo',
-    'util.login':'Acceso distribuidor','util.logout':'Distribuidor (demo)','util.quote':'Cotización','util.view':'Ver',
+    'util.login':'Acceso distribuidor','util.logout':'Distribuidor','util.quote':'Cotización','util.view':'Ver',
     'veh.label':'Buscar por vehículo','veh.year':'Año','veh.make':'Marca','veh.pickfirst':'Elige marca y modelo','prod.oe.same':'Buscar este OE','veh.model':'Modelo','veh.apply':'Aplicar','veh.clear':'Quitar',
     'veh.search':'Buscar','veh.oe_ph':'Nº OE / código de pieza',
     'hero.kicker':'Catálogo técnico · Temporada 2026',
@@ -13,10 +13,10 @@ const I18N = {
     'hero.sub':'Diez líneas de producto, exportadas a 80 países. Cada referencia sale con número OE cruzado, tabla de aplicación y control dimensional por lote.',
     'hero.cta1':'Ver catálogo','hero.cta2':'Solicitar cotización',
     'hero.cap':'Consolidación de carga · Guangzhou → Manzanillo / Callao / San Antonio',
-    'hero.drag':'Arrastra para girar','hero.cap1':'Almacén Guangzhou · 6 líneas en stock','hero.cap2':'Carga consolidada · Guangzhou → Manzanillo / Callao','hero.cap3':'Control de referencias · OE y códigos cruzados',
+    'hero.drag':'Arrastra para girar','hero.cap1':'Almacén Guangzhou · 10 líneas en stock','hero.cap2':'Carga consolidada · Guangzhou → Manzanillo / Callao','hero.cap3':'Control de referencias · OE y códigos cruzados',
     'home.feat':'Referencias destacadas',
-    'stat.1':'Líneas de producto','path.veh':'Por vehículo','path.veh.sub':'Marca, modelo y año: solo piezas que montan.','path.cat':'Por sistema','path.cat.sub':'Diez líneas, 3.859 referencias con ficha técnica.','path.list':'Tengo una lista','path.list.sub':'Sube Excel o pega números OE y recibe precio FOB.','path.go':'Entrar','q.steps.title':'Cómo funciona','q.steps.1':'Revisamos referencias y cantidades.','q.steps.2':'Confirmamos ajuste, MOQ y precio FOB.','q.steps.3':'Recibes PI y fecha de salida.','q.steps.list':'¿Tienes una lista? Súbela aquí','stat.2':'Referencias cruzadas','stat.3':'Países atendidos','stat.4':'MOQ desde (pzs)',
-    'cat.title':'Líneas de producto','cat.sub':'Diez familias, una sola ficha técnica y un solo interlocutor comercial.','cat.count':'referencias','cat.explore':'Ver categoría',
+    'stat.1':'Líneas de producto','path.veh':'Por vehículo','path.veh.sub':'Marca, modelo y año: busca candidatos y confirma por OE/VIN.','path.cat':'Por sistema','path.cat.sub':'Diez líneas, 3.859 referencias con ficha técnica.','path.list':'Tengo una lista','path.list.sub':'Sube Excel o pega números OE y recibe precio FOB.','path.go':'Entrar','q.steps.title':'Cómo funciona','q.steps.1':'Revisamos referencias y cantidades.','q.steps.2':'Confirmamos ajuste, MOQ y precio FOB.','q.steps.3':'Recibes PI y fecha de salida.','q.steps.list':'¿Tienes una lista? Súbela aquí','stat.2':'Referencias','stat.3':'Países atendidos','stat.4':'MOQ desde (pzs)',
+    'cat.title':'Líneas de producto','cat.sub':'Diez líneas de producto, una sola ficha técnica y un solo interlocutor comercial.','cat.count':'referencias','cat.explore':'Ver categoría',
     'cat.all':'Todas las líneas',
     'proc.title':'Cómo trabajamos','proc.sub':'De la lista de referencias al contenedor, con cuatro puntos de control.','proc.more':'',
     'p1t':'Consulta','p1d':'Recibimos tu lista de referencias o números OE y la cruzamos contra nuestra base de aplicaciones.',
@@ -25,7 +25,7 @@ const I18N = {
     'p4t':'Embarque','p4d':'Consolidamos tu carga con otros compradores y despachamos desde Guangzhou.',
     'trust.title':'Calidad documentada','trust.sub':'La ficha que acompaña cada lote, no el logo en la caja.',
     'wy.title.a':'¿POR QUÉ','wy.title.b':'AULTRA?','wy.sub':'Diez líneas, fichas completas y salida consolidada desde Guangzhou.',
-    'wy1t':'Surtido completo','wy1d':'Diez líneas y más de 8.400 referencias cruzadas: frenos, encendido, sensores, motor, suspensión y dirección con un solo proveedor.',
+    'wy1t':'Surtido completo','wy1d':'Diez líneas y más de 5.300 números OE: frenos, encendido, sensores, motor, suspensión y dirección con un solo proveedor.',
     'wy2t':'Amplia cobertura de vehículos','wy2d':'Tablas de aplicación para Toyota, Ford, Chevrolet, Nissan, Hyundai y las marcas líderes del mercado latinoamericano, verificadas por año y modelo.',
     'wy3t':'Aplicación completa','wy3d':'Equivalencia OE, versión performance y piezas de seguridad: la misma tabla confirma el ajuste antes de embarcar.',
     'wy4t':'Calidad documentada','wy4d':'Ficha técnica y registro de inspección por lote, fabricado bajo IATF 16949 e ISO 9001.',
@@ -44,10 +44,10 @@ const I18N = {
     'split.b1':'Mezcla de referencias por caja y etiquetado con código de barras del cliente.',
     'split.b2':'Documentación: factura, packing list, certificado de origen y BL.',
     'split.b3':'Salida Guangzhou / Shenzhen; destino Manzanillo, Callao, San Antonio, Santos, Buenaventura.',
-    'cta.title':'¿Tienes una lista de referencias?','cta.sub':'Súbela en Excel o foto. Respondemos con cruce OE, precio FOB y plazo en 6 horas laborables.','cta.btn':'Subir lista',
+    'cta.title':'¿Tienes una lista de referencias?','cta.sub':'Súbela en Excel o foto. Respondemos con cruce OE, precio FOB y plazo en 24 horas hábiles.','cta.btn':'Subir lista',
     'foot.blurb':'Mayorista de autopartes con base en Guangzhou. Diez líneas de producto, ficha técnica verificable y consolidación de contenedor hacia 80 países.',
     'foot.lines':'Líneas','foot.company':'Empresa','foot.contact':'Contacto','foot.addr':'Guangzhou, Guangdong · China',
-    'foot.legal':'Prototipo de demostración · datos de producto ilustrativos',
+    'foot.legal':'Catálogo actualizado · AULTRA Auto Parts',
     'catalog.title':'Catálogo','catalog.sub':'Filtra por línea, busca por número OE o limita el resultado a tu vehículo.','catalog.onlyfit':'Solo compatibles con mi vehículo','catalog.strict':'Solo ficha confirmada','catalog.fitn':'compatibles','catalog.oecheckn':'por verificar OE','catalog.oecheck':'VERIFICAR OE','catalog.oematch':'COINCIDENCIA OE',
     'catalog.prev':'Anterior','catalog.next':'Siguiente','catalog.result':'referencias encontradas','catalog.empty':'Ninguna referencia coincide con este filtro. Prueba otro número OE o quita el filtro de vehículo.',
     'catalog.search_ph':'Buscar por número OE, código o nombre',
@@ -58,7 +58,7 @@ const I18N = {
     'prod.ok':'Compatible con tu vehículo','prod.no':'No compatible con tu vehículo','prod.q':'Confirma la aplicación para tu vehículo',
     'prod.check':'Verificar','prod.uni':'Aplicación universal','prod.price_lock':'Precio visible para distribuidores',
     'prod.from':'desde','prod.tier.q':'Cantidad (pzs)','prod.tier.p':'FOB USD / pza','prod.dist.note':'Activa el acceso de distribuidor para ver precios escalonados.',
-    'prod.qty':'Cantidad','prod.sample':'Pedir muestra','prod.cat':'Descargar ficha PDF','prod.no.fits':'Sin aplicaciones registradas para este filtro.',
+    'prod.qty':'Cantidad','prod.sample':'Pedir muestra','prod.cat':'Solicitar ficha técnica','prod.no.fits':'Sin aplicaciones registradas para este filtro.',
     'prod.related.empty':'Sin referencias relacionadas.',
     'q.title':'Cotización','q.sub':'Revisa las referencias y completa los datos: respondemos con precio FOB y plazo.','q.empty':'Tu cotización está vacía.',
     'q.empty_cta':'Ir al catálogo','q.item':'Referencia','q.qty':'Cantidad','q.actions':'','q.remove':'Quitar',
@@ -87,23 +87,23 @@ const I18N = {
     'odm.s4':'Marca y entrega','odm.s4d':'Etiqueta, código de barras, manual de instalación y documentación de origen.',
     'odm.cap':'Capacidades','odm.c1':'Impresión de caja y etiqueta en cuatro colores','odm.c2':'Código de barras GS1 y número interno del cliente','odm.c3':'Manual de instalación en español y portugués','odm.c4':'Certificado de origen y documentación de homologación',
     'ab.title':'Nosotros','ab.sub':'Un solo equipo comercial atiende las diez líneas, con control de calidad en planta y despacho consolidado desde Guangdong.',
-    'ab.stat1':'Años operando','ab.stat2':'Referencias cruzadas','ab.stat3':'Contenedores al año','ab.stat4':'Países',
+    'ab.stat1':'Años operando','ab.stat2':'Referencias','ab.stat3':'Contenedores al año','ab.stat4':'Países',
     'ab.team':'Equipo','ab.team.d':'Un ejecutivo por cuenta, con soporte técnico para aplicación y reclamos.',
     'ab.qc':'Control de calidad','ab.qc.d':'Medición dimensional por muestreo, prueba funcional y reporte fotográfico por caja.',
     'ab.log':'Logística','ab.log.d':'Consolidación en almacén propio, carga mixta y coordinación con agente en destino.',
     'co.title':'Contacto','co.sub':'Cotización, muestra o reclamo técnico: un solo formulario.','co.send':'Enviar mensaje',
     'co.form.title':'Escríbenos','co.info':'Oficina comercial','co.hours':'Horario','co.hours.v':'Lun–Vie · 09:00–18:00 (GMT+8)',
     'co.ok.title':'Mensaje enviado','co.ok.body':'Te responderemos al correo indicado dentro de un día hábil.',
-    'float.items':'ref. en cotización','float.add':'Añadido a la cotización','float.dist':'Acceso de distribuidor activado (demo)','float.distoff':'Acceso de distribuidor desactivado',
+    'float.items':'ref. en cotización','float.add':'Añadido a la cotización','float.dist':'Acceso de distribuidor activado','float.distoff':'Acceso de distribuidor desactivado',
     'veh.toast':'Vehículo aplicado','veh.none':'Selecciona año, marca y modelo',
     'prod.gcap':'Fotos del lote · se reemplazan por SKU',
     'prod.desc':'Descripción técnica',
     'prod.oe.orig':'Número OE original','prod.oe.cross':'Referencias cruzadas','prod.oe.copy':'Copiar número','prod.oe.copied':'Copiado',
     'prod.price':'Precio FOB','prod.quote.price':'Precio bajo consulta','prod.price.note':'Enviamos FOB, plazo y flete el mismo día hábil.',
     'prod.wa':'Cotizar por WhatsApp',
-    'sales.role':'Account executive · Global','sales.note':'Responde en 6 horas laborables · WhatsApp o correo',
+    'sales.role':'Account executive · Global','sales.note':'Responde en 24 horas hábiles · WhatsApp o correo',
     'chat.title':'Chat en línea','chat.greet':'Hola, soy Vivian. Envíame el número OE o el modelo y te paso precio y disponibilidad.',
-    'chat.ph':'Escribe tu mensaje…','chat.send':'Enviar','chat.note':'Demo: respuesta automática simulada.',
+    'chat.ph':'Escribe tu mensaje…','chat.send':'Enviar','chat.note':'Respuesta automática.',
     'chat.reply':'Gracias. Dime cantidad y país de destino y te confirmo FOB y plazo.',
     'hdr.cs.title':'Contacto directo',
     'catnav.title':'Filtrar por sistema','catnav.all':'Ver todo','catnav.more':'Ver más','catnav.less':'Ver menos',
@@ -111,14 +111,14 @@ const I18N = {
     'team.wa':'WhatsApp','team.msg':'Mensaje','team.greet':'Hola, quiero una cotización de repuestos.',
     'hc.wa.s':'Cotización inmediata por WhatsApp','hc.mail.s':'Lista de referencias en Excel o PDF',
     'hc.form':'Formulario de cotización','hc.form.s':'Envía tu lista y recibe FOB + plazo en 24 h',
-    'hc.chat':'Chat en línea','hc.chat.s':'Respuesta automática (demostración)',
+    'hc.chat':'Chat en línea','hc.chat.s':'Respuesta automática',
     'prod.email':'Cotizar por correo','prod.email.body':'Hola, quisiera cotizar las siguientes referencias:'
   },
   en: {
     'brand.sub':'AUTOPARTS · EXPORT',
     'nav.home':'Home','nav.catalog':'Catalogue','nav.cats':'Categories','nav.wholesale':'Wholesale','nav.odm':'Private label','nav.about':'Company','nav.contact':'Contact','nav.help':'Help','nav.quote':'Quote','nav.vehicle':'Vehicle',
     'mega.title':'Catalogue by system','mega.all':'See full catalogue',
-    'util.login':'Distributor login','util.logout':'Distributor (demo)','util.quote':'Quote','util.view':'View',
+    'util.login':'Distributor login','util.logout':'Distributor','util.quote':'Quote','util.view':'View',
     'veh.label':'Shop by vehicle','veh.year':'Year','veh.make':'Make','veh.pickfirst':'Choose make and model','prod.oe.same':'Search this OE','veh.model':'Model','veh.apply':'Apply','veh.clear':'Clear',
     'veh.search':'Search','veh.oe_ph':'OE number / part code',
     'hero.kicker':'Technical catalogue · 2026 season',
@@ -126,10 +126,10 @@ const I18N = {
     'hero.sub':'Ten product lines, shipped to 80 countries. Every reference leaves with its OE cross number, application table and dimensional check per lot.',
     'hero.cta1':'Browse catalogue','hero.cta2':'Request a quote',
     'hero.cap':'Consolidated loading · Guangzhou → Manzanillo / Callao / San Antonio',
-    'hero.drag':'Drag to rotate','hero.cap1':'Guangzhou warehouse · 6 lines in stock','hero.cap2':'Consolidated loading · Guangzhou → Manzanillo / Callao','hero.cap3':'Reference control · OE and cross codes verified',
+    'hero.drag':'Drag to rotate','hero.cap1':'Guangzhou warehouse · 10 lines in stock','hero.cap2':'Consolidated loading · Guangzhou → Manzanillo / Callao','hero.cap3':'Reference control · OE and cross codes verified',
     'home.feat':'Featured references',
-    'stat.1':'Product lines','path.veh':'By vehicle','path.veh.sub':'Make, model, year — only parts that fit.','path.cat':'By system','path.cat.sub':'Ten lines, 3,859 references with data sheets.','path.list':'I have a list','path.list.sub':'Upload Excel or paste OE numbers, get FOB price.','path.go':'Open','q.steps.title':'How it works','q.steps.1':'We review references and quantities.','q.steps.2':'We confirm fitment, MOQ and FOB price.','q.steps.3':'You receive PI and shipping date.','q.steps.list':'Have a list? Upload it here','stat.2':'Cross references','stat.3':'Countries served','stat.4':'MOQ from (pcs)',
-    'cat.title':'Product lines','cat.sub':'Ten families, one data sheet and one commercial contact.','cat.count':'references','cat.explore':'Explore now',
+    'stat.1':'Product lines','path.veh':'By vehicle','path.veh.sub':'Make, model and year: find candidates and confirm by OE/VIN.','path.cat':'By system','path.cat.sub':'Ten lines, 3,859 references with data sheets.','path.list':'I have a list','path.list.sub':'Upload Excel or paste OE numbers, get FOB price.','path.go':'Open','q.steps.title':'How it works','q.steps.1':'We review references and quantities.','q.steps.2':'We confirm fitment, MOQ and FOB price.','q.steps.3':'You receive PI and shipping date.','q.steps.list':'Have a list? Upload it here','stat.2':'References','stat.3':'Countries served','stat.4':'MOQ from (pcs)',
+    'cat.title':'Product lines','cat.sub':'Ten product lines, one data sheet and one commercial contact.','cat.count':'references','cat.explore':'Explore now',
     'cat.all':'All lines',
     'proc.title':'How we work','proc.sub':'From reference list to container, with four control points.','proc.more':'',
     'p1t':'Enquiry','p1d':'We take your reference list or OE numbers and match them against our application database.',
@@ -138,7 +138,7 @@ const I18N = {
     'p4t':'Shipping','p4d':'Your cargo is consolidated with other buyers and dispatched from Guangzhou.',
     'trust.title':'Documented quality','trust.sub':'The data sheet that travels with each lot, not the logo on the box.',
     'wy.title.a':'WHY CHOOSE','wy.title.b':'AULTRA','wy.sub':'Ten lines, complete data sheets and consolidated shipping out of Guangzhou.',
-    'wy1t':'Abundant products','wy1d':'Ten lines and more than 8,400 cross references: brakes, ignition, sensors, engine, suspension and steering from one supplier.',
+    'wy1t':'Abundant products','wy1d':'Ten lines and more than 5,300 OE numbers: brakes, ignition, sensors, engine, suspension and steering from one supplier.',
     'wy2t':'Wide vehicle coverage','wy2d':'Application tables for Toyota, Ford, Chevrolet, Nissan, Hyundai and the leading global models, checked by year and model.',
     'wy3t':'Full applications','wy3d':'OE equivalents, performance versions and safety parts: the same table confirms the fit before shipment.',
     'wy4t':'Documented quality','wy4d':'Data sheet and inspection record for every lot, produced under IATF 16949 and ISO 9001.',
@@ -157,10 +157,10 @@ const I18N = {
     'split.b1':'Mixed references per carton and barcoded with the buyer’s own code.',
     'split.b2':'Documents: invoice, packing list, certificate of origin and B/L.',
     'split.b3':'Load from Guangzhou / Shenzhen; discharge at Manzanillo, Callao, San Antonio, Santos, Buenaventura.',
-    'cta.title':'Do you have a reference list?','cta.sub':'Upload it as Excel or a photo and we come back with OE cross-reference, FOB price and lead time within 6 working hours.','cta.btn':'Upload the list',
+    'cta.title':'Do you have a reference list?','cta.sub':'Upload it as Excel or a photo and we come back with OE cross-reference, FOB price and lead time within 24 working hours.','cta.btn':'Upload the list',
     'foot.blurb':'Auto parts wholesaler based in Guangzhou. Ten product lines, verifiable data sheets and container consolidation to 80 countries.',
     'foot.lines':'Lines','foot.company':'Company','foot.contact':'Contact','foot.addr':'Guangzhou, Guangdong · China',
-    'foot.legal':'Product catalogue synchronized with AULTRA CRM',
+    'foot.legal':'Updated catalogue · AULTRA Auto Parts',
     'catalog.title':'Catalogue','catalog.sub':'Filter by line, search by OE number or narrow the result to your vehicle.','catalog.onlyfit':'Only parts that fit my vehicle','catalog.strict':'Confirmed fitment only','catalog.fitn':'confirmed','catalog.oecheckn':'OE check','catalog.oecheck':'CHECK OE','catalog.oematch':'OE MATCH',
     'catalog.prev':'Previous','catalog.next':'Next','catalog.result':'references found','catalog.empty':'No reference matches this filter. Try another OE number or clear the vehicle filter.',
     'catalog.search_ph':'Search by OE number, code or name',
@@ -171,7 +171,7 @@ const I18N = {
     'prod.ok':'Fits your vehicle','prod.no':'Does not fit your vehicle','prod.q':'Confirm fitment for your vehicle',
     'prod.check':'Check','prod.uni':'Universal application','prod.price_lock':'Price visible to distributors',
     'prod.from':'from','prod.tier.q':'Quantity (pcs)','prod.tier.p':'FOB USD / pc','prod.dist.note':'Enable distributor access to see tier prices.',
-    'prod.qty':'Quantity','prod.sample':'Request sample','prod.cat':'Download PDF sheet','prod.no.fits':'No application recorded for this filter.',
+    'prod.qty':'Quantity','prod.sample':'Request sample','prod.cat':'Request data sheet','prod.no.fits':'No application recorded for this filter.',
     'prod.related.empty':'No related references.',
     'q.title':'Quote request','q.sub':'Review the references and complete your details: we reply with FOB price and lead time.','q.empty':'Your quote is empty.',
     'q.empty_cta':'Go to catalogue','q.item':'Reference','q.qty':'Quantity','q.actions':'','q.remove':'Remove',
@@ -200,23 +200,23 @@ const I18N = {
     'odm.s4':'Branding & delivery','odm.s4d':'Label, barcode, installation manual and origin documents.',
     'odm.cap':'Capabilities','odm.c1':'Four-colour carton and label printing','odm.c2':'GS1 barcode and customer internal number','odm.c3':'Installation manual in Spanish and Portuguese','odm.c4':'Certificate of origin and homologation documents',
     'ab.title':'Company','ab.sub':'One commercial team serves all ten lines, with in-plant quality control and consolidated dispatch from Guangdong.',
-    'ab.stat1':'Years operating','ab.stat2':'Cross references','ab.stat3':'Containers per year','ab.stat4':'Countries',
+    'ab.stat1':'Years operating','ab.stat2':'References','ab.stat3':'Containers per year','ab.stat4':'Countries',
     'ab.team':'Team','ab.team.d':'One executive per account, with technical support for fitment and claims.',
     'ab.qc':'Quality control','ab.qc.d':'Sampling dimensional measurement, functional test and photo report per carton.',
     'ab.log':'Logistics','ab.log.d':'Consolidation in our own warehouse, mixed loading and coordination with the destination agent.',
     'co.title':'Contact','co.sub':'Quote, sample or technical claim: one form.','co.send':'Send message',
     'co.form.title':'Write to us','co.info':'Commercial office','co.hours':'Office hours','co.hours.v':'Mon–Fri · 09:00–18:00 (GMT+8)',
     'co.ok.title':'Message sent','co.ok.body':'We will reply to the email provided within one working day.',
-    'float.items':'ref. in quote','float.add':'Added to your quote','float.dist':'Distributor access enabled (demo)','float.distoff':'Distributor access disabled',
+    'float.items':'ref. in quote','float.add':'Added to your quote','float.dist':'Distributor access enabled','float.distoff':'Distributor access disabled',
     'veh.toast':'Vehicle applied','veh.none':'Select year, make and model',
     'prod.gcap':'Batch photos · replaced per SKU',
     'prod.desc':'Technical description',
     'prod.oe.orig':'Original OE number','prod.oe.cross':'Cross references','prod.oe.copy':'Copy number','prod.oe.copied':'Copied',
     'prod.price':'FOB price','prod.quote.price':'Price on request','prod.price.note':'We send FOB, lead time and freight within the same working day.',
     'prod.wa':'Quote on WhatsApp',
-    'sales.role':'Account executive · Global','sales.note':'Replies within 6 working hours · WhatsApp or email',
+    'sales.role':'Account executive · Global','sales.note':'Replies within 24 working hours · WhatsApp or email',
     'chat.title':'Live chat','chat.greet':'Hi, this is Vivian. Send me the OE number or vehicle model and I will check price and stock.',
-    'chat.ph':'Type your message…','chat.send':'Send','chat.note':'Demo: auto-reply is simulated.',
+    'chat.ph':'Type your message…','chat.send':'Send','chat.note':'Auto-reply.',
     'chat.reply':'Thanks. Tell me quantity and destination country and I will confirm FOB and lead time.',
     'hdr.cs.title':'Direct contact',
     'catnav.title':'Filter by system','catnav.all':'View all','catnav.more':'More','catnav.less':'Less',
@@ -224,14 +224,14 @@ const I18N = {
     'team.wa':'WhatsApp','team.msg':'Message','team.greet':'Hi, I would like a quote for auto parts.',
     'hc.wa.s':'Instant quote on WhatsApp','hc.mail.s':'Send your reference list as Excel or PDF',
     'hc.form':'Quote form','hc.form.s':'Send your list, get FOB + lead time in 24 h',
-    'hc.chat':'Live chat','hc.chat.s':'Auto-reply is a demo',
+    'hc.chat':'Live chat','hc.chat.s':'Auto-reply',
     'prod.email':'Quote by email','prod.email.body':'Hello, I would like a quote on the following references:'
   },
   zh: {
     'brand.sub':'AUTOPARTS · EXPORT',
     'nav.home':'首页','nav.catalog':'产品目录','nav.cats':'产品类目','nav.wholesale':'批发合作','nav.odm':'贴牌定制','nav.about':'关于我们','nav.contact':'联系我们','nav.help':'帮助中心','nav.quote':'报价单','nav.vehicle':'按车型选型',
     'mega.title':'按系统浏览目录','mega.all':'查看全部目录',
-    'util.login':'经销商登录','util.logout':'经销商（演示）','util.quote':'询盘单','util.view':'查看',
+    'util.login':'经销商登录','util.logout':'经销商','util.quote':'询盘单','util.view':'查看',
     'veh.label':'按车型找件','veh.year':'年份','veh.make':'品牌','veh.pickfirst':'请先选择品牌和车型','prod.oe.same':'搜索该 OE','veh.model':'车型','veh.apply':'应用','veh.clear':'清除',
     'veh.search':'搜索','veh.oe_ph':'OE 号 / 零件编码',
     'hero.kicker':'技术目录 · 2026 季',
@@ -241,7 +241,7 @@ const I18N = {
     'hero.cap':'拼柜出运 · 广州 → 曼萨尼约 / 卡亚俄 / 圣安东尼奥',
     'hero.drag':'拖拽旋转','hero.cap1':'广州仓 · 十大产品线常备库存','hero.cap2':'拼柜出运 · 广州 → 曼萨尼约 / 卡亚俄','hero.cap3':'型号核对 · OE 号与交叉号逐条比对',
     'home.feat':'精选型号',
-    'stat.1':'产品线','path.veh':'按车型选件','path.veh.sub':'品牌、车型、年款，只显示装得上的。','path.cat':'按系统浏览','path.cat.sub':'十大产品线，3,859 个型号带技术参数。','path.list':'我有清单','path.list.sub':'上传 Excel 或粘贴 OE 号，直接拿 FOB 价。','path.go':'进入','q.steps.title':'流程','q.steps.1':'核对型号与数量。','q.steps.2':'确认适配、起订量与 FOB 价。','q.steps.3':'收到 PI 与船期。','q.steps.list':'已有清单？直接上传','stat.2':'交叉参考号','stat.3':'服务国家','stat.4':'起订量（件）',
+    'stat.1':'产品线','path.veh':'按车型选件','path.veh.sub':'品牌、车型、年款：查找候选，再用 OE 号或 VIN 确认。','path.cat':'按系统浏览','path.cat.sub':'十大产品线，3,859 个型号带技术参数。','path.list':'我有清单','path.list.sub':'上传 Excel 或粘贴 OE 号，直接拿 FOB 价。','path.go':'进入','q.steps.title':'流程','q.steps.1':'核对型号与数量。','q.steps.2':'确认适配、起订量与 FOB 价。','q.steps.3':'收到 PI 与船期。','q.steps.list':'已有清单？直接上传','stat.2':'型号','stat.3':'服务国家','stat.4':'起订量（件）',
     'cat.title':'产品线','cat.sub':'十大产品线，一份技术参数表，一个对接人。','cat.count':'个型号','cat.explore':'查看类目',
     'cat.all':'全部类目',
     'proc.title':'我们怎么做','proc.sub':'从参考号清单到装柜，四个控制节点。','proc.more':'',
@@ -251,7 +251,7 @@ const I18N = {
     'p4t':'出运','p4d':'与区域内其他客户拼柜，从广州统一发运。',
     'trust.title':'质量有据可查','trust.sub':'随货的是技术参数表，不是印在箱子上的 logo。',
     'wy.title.a':'为什么选择','wy.title.b':'AULTRA','wy.sub':'十大产品线、完整参数表，广州统一拼柜出运。',
-    'wy1t':'品类齐全','wy1d':'十大产品线、8,400 多个交叉号：制动、点火、传感器、发动机、悬挂、转向，一家供应商配齐。',
+    'wy1t':'品类齐全','wy1d':'十大产品线、5,300 多个交叉号：制动、点火、传感器、发动机、悬挂、转向，一家供应商配齐。',
     'wy2t':'车型覆盖广','wy2d':'适配表覆盖 Toyota、Ford、Chevrolet、Nissan、Hyundai 等全球主力车型，按年款与车型逐年核对。',
     'wy3t':'适配完整','wy3d':'原厂替换、性能版与安全件都可用同一份适配表确认，出运前就把错配挡掉。',
     'wy4t':'质量有据可查','wy4d':'每批附技术参数表与检验记录，在 IATF 16949 与 ISO 9001 体系下生产。',
@@ -270,10 +270,10 @@ const I18N = {
     'split.b1':'按型号混装，贴客户自己的条码。',
     'split.b2':'单证：发票、装箱单、原产地证、提单。',
     'split.b3':'起运广州 / 深圳；目的港曼萨尼约、卡亚俄、圣安东尼奥、桑托斯、布埃纳文图拉。',
-    'cta.title':'有参考号清单吗？','cta.sub':'上传 Excel 或照片，6 个工作小时内回复 OE 交叉号、FOB 价格和交期。','cta.btn':'上传清单',
+    'cta.title':'有参考号清单吗？','cta.sub':'上传 Excel 或照片，24 个工作小时内回复 OE 交叉号、FOB 价格和交期。','cta.btn':'上传清单',
     'foot.blurb':'总部位于广州的汽配批发商。十大产品线、可验证的技术参数，面向全球 80 国的拼柜出运。',
     'foot.lines':'产品线','foot.company':'公司','foot.contact':'联系方式','foot.addr':'中国 · 广东广州',
-    'foot.legal':'原型演示页 · 产品数据为示例',
+    'foot.legal':'产品目录已更新 · AULTRA Auto Parts',
     'catalog.title':'产品目录','catalog.sub':'按类目筛选、按 OE 号搜索，或只看适配你的车型。','catalog.onlyfit':'仅看适配我的车型','catalog.strict':'仅看已确认适配','catalog.fitn':'款已适配','catalog.oecheckn':'款待核对','catalog.oecheck':'按OE核对','catalog.oematch':'OE匹配',
     'catalog.prev':'上一页','catalog.next':'下一页','catalog.result':'个型号','catalog.empty':'没有符合当前筛选的型号。换个 OE 号，或取消车型筛选。',
     'catalog.search_ph':'按 OE 号、编码或名称搜索',
@@ -284,12 +284,12 @@ const I18N = {
     'prod.ok':'适配你的车型','prod.no':'不适配你的车型','prod.q':'确认是否适配你的车型',
     'prod.check':'校验','prod.uni':'通用适配','prod.price_lock':'价格仅对经销商可见',
     'prod.from':'起','prod.tier.q':'数量（件）','prod.tier.p':'FOB 美元 / 件','prod.dist.note':'开启经销商权限后可见阶梯价。',
-    'prod.qty':'数量','prod.sample':'索取样品','prod.cat':'下载参数表 PDF','prod.no.fits':'当前筛选下无适配记录。',
+    'prod.qty':'数量','prod.sample':'索取样品','prod.cat':'索取参数表','prod.no.fits':'当前筛选下无适配记录。',
     'prod.related.empty':'暂无相关型号。',
     'q.title':'询盘单','q.sub':'核对型号并填写信息，我们回复 FOB 价格与交期。','q.empty':'询盘单还是空的。',
     'q.empty_cta':'去产品目录','q.item':'型号','q.qty':'数量','q.actions':'','q.remove':'移除',
     'q.form.title':'联系信息','q.name':'姓名','q.company':'公司','q.country':'国家','q.email':'邮箱','q.wa':'WhatsApp',
-    'q.msg':'留言或参考号清单','q.send':'提交询价','q.note':'无需注册。6 个工作小时内回复，WhatsApp 或邮件均可。',
+    'q.msg':'留言或参考号清单','q.send':'提交询价','q.note':'无需注册。24 个工作小时内回复，WhatsApp 或邮件均可。',
     'q.file':'询价清单（Excel）','q.file.cta':'拖入 Excel 文件，或点击选择上传',
     'q.file.hint':'支持 .xlsx / .xls / .csv，单个文件不超过 8 MB','q.file.tpl':'下载模板','q.file.rm':'移除',
     'q.file.attached':'随单附件','q.file.err.type':'只支持 .xls / .xlsx / .csv 文件','q.file.err.size':'文件超过 8 MB，请拆分后再上传',
@@ -313,23 +313,23 @@ const I18N = {
     'odm.s4':'贴标与交付','odm.s4d':'标签、条码、安装说明书与原产地文件。',
     'odm.cap':'可做能力','odm.c1':'纸箱与标签四色印刷','odm.c2':'GS1 条码与客户内部编码','odm.c3':'西班牙语、葡萄牙语安装说明书','odm.c4':'原产地证与认证文件',
     'ab.title':'关于我们','ab.sub':'一个业务团队对接十大产品线，工厂端质控，广东统一拼柜出运。',
-    'ab.stat1':'经营年限','ab.stat2':'交叉参考号','ab.stat3':'年出货柜量','ab.stat4':'服务国家',
+    'ab.stat1':'经营年限','ab.stat2':'型号','ab.stat3':'年出货柜量','ab.stat4':'服务国家',
     'ab.team':'团队','ab.team.d':'一客一业务，配技术支持处理适配问题与索赔。',
     'ab.qc':'质量控制','ab.qc.d':'抽检尺寸、功能测试，逐箱拍照存档。',
     'ab.log':'物流','ab.log.d':'自有仓库拼柜、混装，并与目的港代理协同。',
     'co.title':'联系我们','co.sub':'报价、样品或质量反馈，一个表单搞定。','co.send':'发送',
     'co.form.title':'给我们留言','co.info':'商务办公室','co.hours':'工作时间','co.hours.v':'周一至周五 · 09:00–18:00（GMT+8）',
     'co.ok.title':'已发送','co.ok.body':'我们会在一个工作日内回复到你留的邮箱。',
-    'float.items':'个型号在询盘单','float.add':'已加入询盘单','float.dist':'已开启经销商权限（演示）','float.distoff':'已关闭经销商权限',
+    'float.items':'个型号在询盘单','float.add':'已加入询盘单','float.dist':'已开启经销商权限','float.distoff':'已关闭经销商权限',
     'veh.toast':'已应用车型','veh.none':'请先选择年份、品牌和车型',
     'prod.gcap':'该型号实拍图 · 按 SKU 替换',
     'prod.desc':'规格说明',
     'prod.oe.orig':'原厂 OE 号','prod.oe.cross':'交叉参考号','prod.oe.copy':'复制号码','prod.oe.copied':'已复制',
     'prod.price':'FOB 价格','prod.quote.price':'价格请询','prod.price.note':'FOB 价、交期与运费于同一工作日内回复。',
     'prod.wa':'WhatsApp 询价',
-    'sales.role':'客户经理 · 全球','sales.note':'6 个工作小时内回复 · WhatsApp 或邮件',
+    'sales.role':'客户经理 · 全球','sales.note':'24 个工作小时内回复 · WhatsApp 或邮件',
     'chat.title':'在线咨询','chat.greet':'你好，我是 Vivian。发我 OE 号或车型，我帮你查价格与库存。',
-    'chat.ph':'输入消息…','chat.send':'发送','chat.note':'演示：自动回复为模拟内容。',
+    'chat.ph':'输入消息…','chat.send':'发送','chat.note':'自动回复。',
     'chat.reply':'收到。请告诉我数量和目的国，我确认 FOB 价与交期。',
     'hdr.cs.title':'直接联系',
     'catnav.title':'按系统筛选','catnav.all':'查看全部','catnav.more':'更多','catnav.less':'收起',
@@ -337,7 +337,7 @@ const I18N = {
     'team.wa':'WhatsApp','team.msg':'在线留言','team.greet':'你好，我想询一批汽配的价格。',
     'hc.wa.s':'WhatsApp 即时报价','hc.mail.s':'Excel 或 PDF 型号清单发邮件',
     'hc.form':'询盘表单','hc.form.s':'提交清单，24 小时内给 FOB 与交期',
-    'hc.chat':'在线客服','hc.chat.s':'自动回复为演示内容',
+    'hc.chat':'在线客服','hc.chat.s':'自动回复',
     'prod.email':'邮件询价','prod.email.body':'你好，我想询价以下型号：'
   }
 };
@@ -348,12 +348,12 @@ I18N.fr = Object.assign({}, I18N.en, {
   'util.quote':'Devis','util.cart':'Demande',
   'hero.kicker':'Catalogue technique · Saison 2026',
   'hero.h1a':'Des pièces qui arrivent avec la ','hero.h1em':'bonne fiche','hero.h1b':'.',
-  'hero.sub':'Six lignes de produits, livrées dans 80 pays. Chaque référence sort avec son numéro OE croisé, sa table d’application et un contrôle dimensionnel par lot.',
+  'hero.sub':'Dix lignes de produits, livrées dans 80 pays. Chaque référence sort avec son numéro OE croisé, sa table d’application et un contrôle dimensionnel par lot.',
   'hero.cta1':'Voir le catalogue','hero.cta2':'Demander un devis',
-  'stat.1':'Lignes de produits','stat.2':'Références croisées','stat.3':'Pays desservis','stat.4':'MOQ à partir de (pcs)',
-  'cat.title':'Lignes de produits','cat.sub':'Six familles, une seule fiche technique et un seul interlocuteur commercial.','cat.explore':'Voir la ligne','cat.all':'Toutes les lignes','cat.count':'références',
-  'cta.title':'Vous avez une liste de références ?','cta.sub':'Envoyez-la en Excel ou en photo. Réponse sous 6 heures ouvrées avec équivalences OE, prix FOB et délai.','cta.btn':'Envoyer la liste',
-  'co.title':'Parlons de votre prochaine commande','co.sub':'Écrivez-nous : réponse sous 6 heures ouvrées, par WhatsApp ou e-mail.',
+  'stat.1':'Lignes de produits','stat.2':'Références','stat.3':'Pays desservis','stat.4':'MOQ à partir de (pcs)',
+  'cat.title':'Lignes de produits','cat.sub':'Dix lignes de produit, une seule fiche technique et un seul interlocuteur commercial.','cat.explore':'Voir la ligne','cat.all':'Toutes les lignes','cat.count':'références',
+  'cta.title':'Vous avez une liste de références ?','cta.sub':'Envoyez-la en Excel ou en photo. Réponse sous 24 heures ouvrées avec équivalences OE, prix FOB et délai.','cta.btn':'Envoyer la liste',
+  'co.title':'Parlons de votre prochaine commande','co.sub':'Écrivez-nous : réponse sous 24 heures ouvrées, par WhatsApp ou e-mail.',
   'hdr.cs.title':'Équipe commerciale','veh.search':'Rechercher'
 });
 I18N.ar = Object.assign({}, I18N.en, {
@@ -362,12 +362,12 @@ I18N.ar = Object.assign({}, I18N.en, {
   'util.quote':'طلب عرض سعر','util.cart':'الطلب',
   'hero.kicker':'كتالوج فني · موسم 2026',
   'hero.h1a':'قطع تصل مع ','hero.h1em':'البطاقة الصحيحة','hero.h1b':'.',
-  'hero.sub':'ستّ خطوط منتجات، تُصدَّر إلى 80 دولة. كل مرجع يصدر برقم OE متقاطع وجدول تطبيق وضبط أبعاد لكل دفعة.',
+  'hero.sub':'عشرة خطوط منتجات، تُصدَّر إلى 80 دولة. كل مرجع يصدر برقم OE متقاطع وجدول تطبيق وضبط أبعاد لكل دفعة.',
   'hero.cta1':'تصفح الكتالوج','hero.cta2':'اطلب عرض سعر',
-  'stat.1':'خطوط المنتجات','stat.2':'المراجع المتقاطعة','stat.3':'الدول المخدومة','stat.4':'أقل كمية (قطعة)',
-  'cat.title':'خطوط المنتجات','cat.sub':'ست عائلات، ورقة بيانات واحدة، ومسؤول تجاري واحد.','cat.explore':'تصفح','cat.all':'كل الخطوط','cat.count':'مرجع',
-  'cta.title':'هل لديك قائمة مراجع؟','cta.sub':'أرسلها بصيغة Excel أو صورة. نرد خلال 6 ساعات عمل مع بدائل OE وسعر FOB والمدة.','cta.btn':'أرسل القائمة',
-  'co.title':'لنتحدث عن طلبك القادم','co.sub':'اكتب لنا: نرد خلال 6 ساعات عمل عبر واتساب أو البريد.',
+  'stat.1':'خطوط المنتجات','stat.2':'المراجع','stat.3':'الدول المخدومة','stat.4':'أقل كمية (قطعة)',
+  'cat.title':'خطوط المنتجات','cat.sub':'عشرة خطوط منتجات، ورقة بيانات واحدة، ومسؤول تجاري واحد.','cat.explore':'تصفح','cat.all':'كل الخطوط','cat.count':'مرجع',
+  'cta.title':'هل لديك قائمة مراجع؟','cta.sub':'أرسلها بصيغة Excel أو صورة. نرد خلال 24 ساعة عمل مع بدائل OE وسعر FOB والمدة.','cta.btn':'أرسل القائمة',
+  'co.title':'لنتحدث عن طلبك القادم','co.sub':'اكتب لنا: نرد خلال 24 ساعة عمل عبر واتساب أو البريد.',
   'hdr.cs.title':'فريق المبيعات','veh.search':'بحث'
 });
 /* ================= Русский (ru) ================= */
@@ -375,18 +375,18 @@ I18N.ru = Object.assign({}, I18N.en, {
   'brand.sub':'АВТОЗАПЧАСТИ · ЭКСПОРТ',
   'nav.home':'Главная','nav.catalog':'Каталог','nav.cats':'Категории','nav.wholesale':'Опт','nav.odm':'СТМ','nav.about':'О компании','nav.contact':'Контакты','nav.help':'Помощь','nav.quote':'Запрос цены','nav.vehicle':'Автомобиль',
   'mega.title':'Каталог по системам','mega.all':'Весь каталог',
-  'util.login':'Вход для дистрибьютора','util.logout':'Дистрибьютор (демо)','util.quote':'Запрос цены','util.view':'Смотреть',
+  'util.login':'Вход для дистрибьютора','util.logout':'Дистрибьютор','util.quote':'Запрос цены','util.view':'Смотреть',
   'veh.label':'Подбор по автомобилю','veh.year':'Год','veh.make':'Марка','veh.pickfirst':'Выберите марку и модель','prod.oe.same':'Найти этот OE','veh.model':'Модель','veh.apply':'Применить','veh.clear':'Сбросить',
   'veh.search':'Поиск','veh.oe_ph':'Номер OE / код детали',
   'hero.kicker':'Технический каталог · сезон 2026',
   'hero.h1a':'Запчасти, которые приходят с ','hero.h1em':'точным техлистом','hero.h1b':'.',
-  'hero.sub':'Шесть товарных линеек, поставки в 80 стран. К каждой позиции — кросс-номер OE, таблица применяемости и контроль размеров по партии.',
+  'hero.sub':'Десять товарных линеек, поставки в 80 стран. К каждой позиции — кросс-номер OE, таблица применяемости и контроль размеров по партии.',
   'hero.cta1':'Смотреть каталог','hero.cta2':'Запросить цену',
   'hero.cap':'Консолидация груза · Гуанчжоу → Мансанильо / Кальяо / Сан-Антонио',
-  'hero.drag':'Потяните, чтобы повернуть','hero.cap1':'Склад Гуанчжоу · 6 линеек в наличии','hero.cap2':'Консолидированный груз · Гуанчжоу → Мансанильо / Кальяо','hero.cap3':'Контроль позиций · OE и кросс-коды проверены',
+  'hero.drag':'Потяните, чтобы повернуть','hero.cap1':'Склад Гуанчжоу · 10 линеек в наличии','hero.cap2':'Консолидированный груз · Гуанчжоу → Мансанильо / Кальяо','hero.cap3':'Контроль позиций · OE и кросс-коды проверены',
   'home.feat':'Избранные позиции',
-  'stat.1':'Товарные линейки','path.veh':'По автомобилю','path.veh.sub':'Марка, модель, год — только то, что подходит.','path.cat':'По системе','path.cat.sub':'Десять линеек, 3 859 позиции с техлистом.','path.list':'У меня есть список','path.list.sub':'Загрузите Excel или вставьте номера OE — получите цену FOB.','path.go':'Перейти','q.steps.title':'Как это работает','q.steps.1':'Проверяем позиции и количества.','q.steps.2':'Подтверждаем применяемость, MOQ и цену FOB.','q.steps.3':'Вы получаете PI и дату отгрузки.','q.steps.list':'Есть список? Загрузите здесь','stat.2':'Кросс-номеров','stat.3':'Стран поставок','stat.4':'MOQ от (шт)',
-  'cat.title':'Товарные линейки','cat.sub':'Десять семейств, один техлист и один коммерческий контакт.','cat.count':'позиций','cat.explore':'Перейти в раздел',
+  'stat.1':'Товарные линейки','path.veh':'По автомобилю','path.veh.sub':'Марка, модель, год: подберите кандидатов и подтвердите по OE/VIN.','path.cat':'По системе','path.cat.sub':'Десять линеек, 3 859 позиций с техлистом.','path.list':'У меня есть список','path.list.sub':'Загрузите Excel или вставьте номера OE — получите цену FOB.','path.go':'Перейти','q.steps.title':'Как это работает','q.steps.1':'Проверяем позиции и количества.','q.steps.2':'Подтверждаем применяемость, MOQ и цену FOB.','q.steps.3':'Вы получаете PI и дату отгрузки.','q.steps.list':'Есть список? Загрузите здесь','stat.2':'Позиции','stat.3':'Стран поставок','stat.4':'MOQ от (шт)',
+  'cat.title':'Товарные линейки','cat.sub':'Десять товарных линеек, один техлист и один коммерческий контакт.','cat.count':'позиций','cat.explore':'Перейти в раздел',
   'cat.all':'Все линейки',
   'proc.title':'Как мы работаем','proc.sub':'От списка позиций до контейнера — четыре контрольные точки.','proc.more':'',
   'p1t':'Запрос','p1d':'Принимаем ваш список позиций или номера OE и сверяем с базой применяемости.',
@@ -395,7 +395,7 @@ I18N.ru = Object.assign({}, I18N.en, {
   'p4t':'Отгрузка','p4d':'Консолидируем груз с другими покупателями и отправляем из Гуанчжоу.',
   'trust.title':'Документированное качество','trust.sub':'Техлист, который идёт с каждой партией, а не логотип на коробке.',
   'wy.title.a':'ПОЧЕМУ','wy.title.b':'AULTRA','wy.sub':'Десять линеек, полные техлисты и консолидированная отправка из Гуанчжоу.',
-  'wy1t':'Широкий ассортимент','wy1d':'Десять линеек и более 8 400 кросс-позиций: тормоза, зажигание, датчики, двигатель, подвеска и рулевое — от одного поставщика.',
+  'wy1t':'Широкий ассортимент','wy1d':'Десять линеек и более 5 300 номеров OE: тормоза, зажигание, датчики, двигатель, подвеска и рулевое — от одного поставщика.',
   'wy2t':'Широкий охват автомобилей','wy2d':'Таблицы применяемости для Toyota, Ford, Chevrolet, Nissan, Hyundai и ведущих моделей мирового рынка, проверка по году и модели.',
   'wy3t':'Полная применяемость','wy3d':'OE-эквиваленты, performance-версии и детали безопасности: та же таблица подтверждает посадку до отгрузки.',
   'wy4t':'Документированное качество','wy4d':'Техлист и протокол контроля на каждую партию, производство по IATF 16949 и ISO 9001.',
@@ -410,14 +410,14 @@ I18N.ru = Object.assign({}, I18N.en, {
   't3t':'E-Mark / CE','t3d':'Документы омологации для регулируемых рынков.',
   't4t':'REACH','t4d':'Декларации веществ и паспорта безопасности.',
   'split.title':'Ваш контейнер собирается по позициям, а не по полным паллетам.',
-  'split.body':'Совмещаем шесть линеек в одной отправке: LCL от 8 м³, полный FCL 20′/40′.',
+  'split.body':'Совмещаем десять линеек в одной отправке: LCL от 8 м³, полный FCL 20′/40′.',
   'split.b1':'Смешанные позиции в коробке и маркировка штрихкодом покупателя.',
   'split.b2':'Документы: инвойс, упаковочный лист, сертификат происхождения и B/L.',
   'split.b3':'Отгрузка Гуанчжоу / Шэньчжэнь; выгрузка в Мансанильо, Кальяо, Сан-Антонио, Сантусе, Буэнавентуре.',
-  'cta.title':'Есть список позиций?','cta.sub':'Загрузите Excel или фото — вернёмся с кросс-номерами OE, ценой FOB и сроком в течение 6 рабочих часов.','cta.btn':'Загрузить список',
-  'foot.blurb':'Оптовый поставщик автозапчастей из Гуанчжоу. Шесть товарных линеек, проверяемые техлисты и консолидация контейнеров в 80 стран.',
+  'cta.title':'Есть список позиций?','cta.sub':'Загрузите Excel или фото — вернёмся с кросс-номерами OE, ценой FOB и сроком в течение 24 рабочих часа.','cta.btn':'Загрузить список',
+  'foot.blurb':'Оптовый поставщик автозапчастей из Гуанчжоу. Десять товарных линеек, проверяемые техлисты и консолидация контейнеров в 80 стран.',
   'foot.lines':'Линейки','foot.company':'Компания','foot.contact':'Контакты','foot.addr':'Гуанчжоу, Гуандун · Китай',
-  'foot.legal':'Демо-прототип · иллюстративные данные о товаре',
+  'foot.legal':'Актуальный каталог · AULTRA Auto Parts',
   'catalog.title':'Каталог','catalog.sub':'Фильтр по линейке, поиск по номеру OE или ограничение по вашему автомобилю.','catalog.onlyfit':'Только подходящие к моему автомобилю','catalog.strict':'Только подтверждённая применяемость','catalog.fitn':'подтверждено','catalog.oecheckn':'проверить OE','catalog.oecheck':'ПРОВЕРИТЬ OE','catalog.oematch':'СОВПАДЕНИЕ OE',
   'catalog.prev':'Назад','catalog.next':'Вперёд','catalog.result':'позиций найдено','catalog.empty':'Ни одна позиция не подходит под фильтр. Попробуйте другой номер OE или сбросьте фильтр по автомобилю.',
   'catalog.search_ph':'Поиск по номеру OE, коду или названию',
@@ -428,7 +428,7 @@ I18N.ru = Object.assign({}, I18N.en, {
   'prod.ok':'Подходит к вашему автомобилю','prod.no':'Не подходит к вашему автомобилю','prod.q':'Подтвердите применяемость для вашего автомобиля',
   'prod.check':'Проверить','prod.uni':'Универсальная применяемость','prod.price_lock':'Цена видна дистрибьюторам',
   'prod.from':'от','prod.tier.q':'Количество (шт)','prod.tier.p':'FOB USD / шт','prod.dist.note':'Включите доступ дистрибьютора, чтобы видеть уровневые цены.',
-  'prod.qty':'Количество','prod.sample':'Запросить образец','prod.cat':'Скачать PDF','prod.no.fits':'Для этого фильтра применяемость не записана.',
+  'prod.qty':'Количество','prod.sample':'Запросить образец','prod.cat':'Запросить техлист','prod.no.fits':'Для этого фильтра применяемость не записана.',
   'prod.related.empty':'Похожих позиций нет.',
   'q.title':'Запрос цены','q.sub':'Проверьте позиции и заполните данные: ответим ценой FOB и сроком.','q.empty':'Ваш запрос пуст.',
   'q.empty_cta':'В каталог','q.item':'Позиция','q.qty':'Количество','q.actions':'','q.remove':'Удалить',
@@ -456,24 +456,24 @@ I18N.ru = Object.assign({}, I18N.en, {
   'odm.s3':'Производство','odm.s3d':'Контроль AQL, фотоотчёт и размерный контроль по партии.',
   'odm.s4':'Брендинг и поставка','odm.s4d':'Этикетка, штрихкод, инструкция по установке и документы происхождения.',
   'odm.cap':'Возможности','odm.c1':'Печать коробки и этикетки в 4 краски','odm.c2':'Штрихкод GS1 и внутренний номер клиента','odm.c3':'Инструкция по установке на испанском и португальском','odm.c4':'Сертификат происхождения и документы омологации',
-  'ab.title':'О компании','ab.sub':'Одна коммерческая команда ведёт все шесть линеек, контроль качества на заводе и консолидированная отправка из Гуандуна.',
-  'ab.stat1':'Лет работы','ab.stat2':'Кросс-номеров','ab.stat3':'Контейнеров в год','ab.stat4':'Стран',
+  'ab.title':'О компании','ab.sub':'Одна коммерческая команда ведёт все десять линеек, контроль качества на заводе и консолидированная отправка из Гуандуна.',
+  'ab.stat1':'Лет работы','ab.stat2':'Позиции','ab.stat3':'Контейнеров в год','ab.stat4':'Стран',
   'ab.team':'Команда','ab.team.d':'Один менеджер на клиента, техподдержка по применяемости и рекламациям.',
   'ab.qc':'Контроль качества','ab.qc.d':'Размерные измерения по выборке, функциональный тест и фотоотчёт по коробке.',
   'ab.log':'Логистика','ab.log.d':'Консолидация на своём складе, смешанная загрузка и работа с агентом в порту назначения.',
   'co.title':'Контакты','co.sub':'Цена, образец или техническая рекламация — одна форма.','co.send':'Отправить сообщение',
   'co.form.title':'Напишите нам','co.info':'Коммерческий офис','co.hours':'Часы работы','co.hours.v':'Пн–Пт · 09:00–18:00 (GMT+8)',
   'co.ok.title':'Сообщение отправлено','co.ok.body':'Ответим на указанный email в течение одного рабочего дня.',
-  'float.items':'поз. в запросе','float.add':'Добавлено в запрос','float.dist':'Доступ дистрибьютора включён (демо)','float.distoff':'Доступ дистрибьютора выключен',
+  'float.items':'поз. в запросе','float.add':'Добавлено в запрос','float.dist':'Доступ дистрибьютора включён','float.distoff':'Доступ дистрибьютора выключен',
   'veh.toast':'Автомобиль применён','veh.none':'Выберите год, марку и модель',
   'prod.gcap':'Фото партии · обновляется по SKU',
   'prod.desc':'Техническое описание',
   'prod.oe.orig':'Оригинальный номер OE','prod.oe.cross':'Кросс-номера','prod.oe.copy':'Копировать номер','prod.oe.copied':'Скопировано',
   'prod.price':'Цена FOB','prod.quote.price':'Цена по запросу','prod.price.note':'FOB, срок и фрахт отправляем в тот же рабочий день.',
   'prod.wa':'Запрос в WhatsApp',
-  'sales.role':'Менеджер · Global','sales.note':'Ответ в течение 6 рабочих часов · WhatsApp или email',
+  'sales.role':'Менеджер · Global','sales.note':'Ответ в течение 24 рабочих часа · WhatsApp или email',
   'chat.title':'Онлайн-чат','chat.greet':'Здравствуйте, это Vivian. Пришлите номер OE или модель автомобиля — проверю цену и наличие.',
-  'chat.ph':'Введите сообщение…','chat.send':'Отправить','chat.note':'Демо: автоответ симулируется.',
+  'chat.ph':'Введите сообщение…','chat.send':'Отправить','chat.note':'Автоответ.',
   'chat.reply':'Спасибо. Укажите количество и страну назначения — подтвержу FOB и срок.',
   'hdr.cs.title':'Прямой контакт',
   'catnav.title':'Фильтр по системе','catnav.all':'Все','catnav.more':'Ещё','catnav.less':'Свернуть',
@@ -481,7 +481,7 @@ I18N.ru = Object.assign({}, I18N.en, {
   'team.wa':'WhatsApp','team.msg':'Сообщение','team.greet':'Здравствуйте, нужен просчёт автозапчастей.',
   'hc.wa.s':'Мгновенный расчёт в WhatsApp','hc.mail.s':'Пришлите список в Excel или PDF',
   'hc.form':'Форма запроса','hc.form.s':'Отправьте список — FOB и срок за 24 ч',
-  'hc.chat':'Онлайн-чат','hc.chat.s':'Автоответ — демо',
+  'hc.chat':'Онлайн-чат','hc.chat.s':'Автоответ',
   'prod.email':'Запрос по email','prod.email.body':'Здравствуйте, нужен просчёт по позициям:'
 });
 
@@ -492,10 +492,10 @@ I18N.ru = Object.assign({}, I18N.en, {
     es:{
       'h2.kicker':'Selección · compatibilidad verificada',
       'h2.h1a':'Marca, modelo y año: ','h2.h1em':'sólo lo que monta','h2.h1b':'.',
-      'h2.sub':'32 marcas y 145 modelos cruzados con la tabla de aplicación. Si la pieza no monta, no aparece.',
+      'h2.sub':'Aplicación por marca, modelo y año. Confirma por número OE o VIN antes de cotizar.',
       'h2.cta1':'Elegir vehículo','h2.cta2':'Ver por sistema',
       'h3.kicker':'Cotización · lista en Excel',
-      'h3.h1a':'Sube tu lista, ','h3.h1em':'recibe precio FOB','h3.h1b':' en 6 horas.',
+      'h3.h1a':'Sube tu lista, ','h3.h1em':'recibe precio FOB','h3.h1b':' en 24 horas.',
       'h3.sub':'Cruzamos cada número OE, confirmamos MOQ y armamos el contenedor por referencia, no por pallets completos.',
       'h3.cta1':'Subir lista','h3.cta2':'Hablar con ventas',
       'mega.subs':'Subcategorías','mega.allcat':'Ver toda la línea'
@@ -503,10 +503,10 @@ I18N.ru = Object.assign({}, I18N.en, {
     en:{
       'h2.kicker':'Fitment · verified compatibility',
       'h2.h1a':'Make, model, year — ','h2.h1em':'only what fits','h2.h1b':'.',
-      'h2.sub':'32 makes and 145 models cross-checked against the application table. If a part does not fit, it does not show.',
+      'h2.sub':'Application by make, model and year. Confirm by OE number or VIN before quoting.',
       'h2.cta1':'Pick your vehicle','h2.cta2':'Browse by system',
       'h3.kicker':'Quoting · one Excel list',
-      'h3.h1a':'Send your list, ','h3.h1em':'get FOB pricing','h3.h1b':' in 6 hours.',
+      'h3.h1a':'Send your list, ','h3.h1em':'get FOB pricing','h3.h1b':' in 24 hours.',
       'h3.sub':'We cross every OE number, confirm MOQ and build the container by reference instead of full pallets.',
       'h3.cta1':'Upload list','h3.cta2':'Talk to sales',
       'mega.subs':'Sub-categories','mega.allcat':'View whole line'
@@ -514,10 +514,10 @@ I18N.ru = Object.assign({}, I18N.en, {
     zh:{
       'h2.kicker':'选型 · 适配已核对',
       'h2.h1a':'选到车型，','h2.h1em':'只显示装得上的','h2.h1b':'。',
-      'h2.sub':'32 个品牌、145 个车型与适配表交叉核对过。装不上的件，不会出现在结果里。',
+      'h2.sub':'按品牌、车型、年款查找应用信息；报价前请用 OE 号或 VIN 确认。',
       'h2.cta1':'按车型选件','h2.cta2':'按系统浏览',
       'h3.kicker':'报价 · 一张清单',
-      'h3.h1a':'把清单发过来，','h3.h1em':'6 小时给 FOB 价','h3.h1b':'。',
+      'h3.h1a':'把清单发过来，','h3.h1em':'24 小时给 FOB 价','h3.h1b':'。',
       'h3.sub':'逐条核对 OE 号，确认 MOQ，按型号拼柜，不用整托凑数。',
       'h3.cta1':'上传清单','h3.cta2':'联系销售',
       'mega.subs':'二级类目','mega.allcat':'查看整条产品线'
@@ -525,10 +525,10 @@ I18N.ru = Object.assign({}, I18N.en, {
     fr:{
       'h2.kicker':'Sélection · compatibilité vérifiée',
       'h2.h1a':'Marque, modèle, année — ','h2.h1em':'uniquement ce qui monte','h2.h1b':'.',
-      'h2.sub':'32 marques et 145 modèles recoupés avec la table d’application. Une pièce qui ne monte pas n’apparaît pas.',
+      'h2.sub':'Application par marque, modèle et année. Confirmez par numéro OE ou VIN avant de demander un devis.',
       'h2.cta1':'Choisir le véhicule','h2.cta2':'Parcourir par système',
       'h3.kicker':'Devis · une liste Excel',
-      'h3.h1a':'Envoyez votre liste, ','h3.h1em':'recevez le prix FOB','h3.h1b':' en 6 heures.',
+      'h3.h1a':'Envoyez votre liste, ','h3.h1em':'recevez le prix FOB','h3.h1b':' en 24 heures.',
       'h3.sub':'Nous recoupons chaque numéro OE, confirmons le MOQ et montons le conteneur par référence, pas par palettes complètes.',
       'h3.cta1':'Envoyer la liste','h3.cta2':'Parler aux ventes',
       'mega.subs':'Sous-catégories','mega.allcat':'Voir toute la ligne'
@@ -536,10 +536,10 @@ I18N.ru = Object.assign({}, I18N.en, {
     ar:{
       'h2.kicker':'اختيار · توافق مُتحقَّق',
       'h2.h1a':'الماركة والموديل والسنة — ','h2.h1em':'فقط ما يركب','h2.h1b':'.',
-      'h2.sub':'32 ماركة و145 موديلًا مُقاطعة مع جدول التطبيق. القطعة التي لا تركّب لا تظهر.',
+      'h2.sub':'تطابق حسب الماركة والموديل والسنة. أكّد برقم OE أو VIN قبل طلب عرض السعر.',
       'h2.cta1':'اختر مركبتك','h2.cta2':'تصفح حسب النظام',
       'h3.kicker':'عرض سعر · قائمة Excel',
-      'h3.h1a':'أرسل قائمتك، ','h3.h1em':'واحصل على سعر FOB','h3.h1b':' خلال 6 ساعات.',
+      'h3.h1a':'أرسل قائمتك، ','h3.h1em':'واحصل على سعر FOB','h3.h1b':' خلال 24 ساعة.',
       'h3.sub':'نقاطع كل رقم OE، ونؤكد الحد الأدنى، ونجمع الحاوية حسب المرجع لا حسب منصات كاملة.',
       'h3.cta1':'ارفع القائمة','h3.cta2':'تحدث مع المبيعات',
       'mega.subs':'الفئات الفرعية','mega.allcat':'عرض الخط كاملًا'
@@ -547,10 +547,10 @@ I18N.ru = Object.assign({}, I18N.en, {
     ru:{
       'h2.kicker':'Подбор · проверенная применяемость',
       'h2.h1a':'Марка, модель, год — ','h2.h1em':'только то, что подходит','h2.h1b':'.',
-      'h2.sub':'32 марки и 145 моделей сверены с таблицей применяемости. Деталь, которая не подходит, не показывается.',
+      'h2.sub':'Подбор по марке, модели и году. Подтвердите по номеру OE или VIN перед запросом цены.',
       'h2.cta1':'Выбрать автомобиль','h2.cta2':'Смотреть по системам',
       'h3.kicker':'Запрос · один список Excel',
-      'h3.h1a':'Пришлите список — ','h3.h1em':'цена FOB','h3.h1b':' за 6 часов.',
+      'h3.h1a':'Пришлите список — ','h3.h1em':'цена FOB','h3.h1b':' за 24 часа.',
       'h3.sub':'Сверяем каждый номер OE, подтверждаем MOQ и собираем контейнер по позициям, а не полными паллетами.',
       'h3.cta1':'Загрузить список','h3.cta2':'Связаться с продажами',
       'mega.subs':'Подкатегории','mega.allcat':'Вся линейка'
@@ -561,20 +561,20 @@ I18N.ru = Object.assign({}, I18N.en, {
 
 (function(){
   const C = {
-    es:{'h2.cap':'32 marcas · 145 modelos · tabla de aplicación verificada','h3.cap':'Precio FOB y plazo dentro de 6 horas laborables'},
-    en:{'h2.cap':'32 makes · 145 models · verified application table','h3.cap':'FOB price and lead time within 6 working hours'},
-    zh:{'h2.cap':'32 个品牌 · 145 个车型 · 适配表逐条核对','h3.cap':'FOB 价格与交期，6 个工作小时内回复'},
-    fr:{'h2.cap':'32 marques · 145 modèles · table d’application vérifiée','h3.cap':'Prix FOB et délai en 6 heures ouvrées'},
-    ar:{'h2.cap':'32 ماركة · 145 موديلًا · جدول تطبيق مُتحقَّق','h3.cap':'سعر FOB والمدة خلال 6 ساعات عمل'},
-    ru:{'h2.cap':'32 марки · 145 моделей · проверенная таблица применяемости','h3.cap':'Цена FOB и срок — в течение 6 рабочих часов'}
+    es:{'h2.cap':'Aplicación por marca, modelo y año · tabla verificada','h3.cap':'Precio FOB y plazo dentro de 24 horas hábiles'},
+    en:{'h2.cap':'Fitment by make, model and year · verified application table','h3.cap':'FOB price and lead time within 24 working hours'},
+    zh:{'h2.cap':'按品牌、车型、年款核对适配表','h3.cap':'FOB 价格与交期，24 个工作小时内回复'},
+    fr:{'h2.cap':'Compatibilité par marque, modèle et année · table vérifiée','h3.cap':'Prix FOB et délai en 24 heures ouvrées'},
+    ar:{'h2.cap':'التوافق حسب الماركة والموديل والسنة · جدول تطبيق مُتحقَّق','h3.cap':'سعر FOB والمدة خلال 24 ساعة عمل'},
+    ru:{'h2.cap':'Применяемость по марке, модели и году · проверенная таблица','h3.cap':'Цена FOB и срок — в течение 24 рабочих часа'}
   };
   const P = {
-    es:{'h1.cap':'Celda de prensado 07 · control dimensional por lote'},
-    en:{'h1.cap':'Press cell 07 · dimensional control per batch'},
-    zh:{'h1.cap':'压装线 07 · 逐批尺寸控制'},
-    fr:{'h1.cap':'Cellule de pressage 07 · contrôle dimensionnel par lot'},
-    ar:{'h1.cap':'خلية الكبس 07 · ضبط الأبعاد لكل دفعة'},
-    ru:{'h1.cap':'Участок прессования 07 · контроль размеров по партии'}
+    es:{'h1.cap':'Consolidación de carga en Guangzhou · pallets armados por referencia'},
+    en:{'h1.cap':'Consolidated loading in Guangzhou · pallets built by reference'},
+    zh:{'h1.cap':'广州装柜现场 · 按型号打托'},
+    fr:{'h1.cap':'Chargement consolidé à Guangzhou · palettes par référence'},
+    ar:{'h1.cap':'تحميل مُجمَّع في قوانغتشو · منصات حسب المرجع'},
+    ru:{'h1.cap':'Консолидированная отгрузка в Гуанчжоу · паллеты по позициям'}
   };
   Object.keys(C).forEach(l => { if(I18N[l]) Object.assign(I18N[l], C[l]); });
   Object.keys(P).forEach(l => { if(I18N[l]) Object.assign(I18N[l], P[l]); });
@@ -590,11 +590,11 @@ I18N.ru = Object.assign({}, I18N.en, {
       'hero.cta1':'Ver el catálogo','hero.cta2':'Hablemos de tu pedido',
       'h2.kicker':'Selección · primero que monte',
       'h2.h1a':'Dinos el coche — ','h2.h1em':'nosotros comprobamos','h2.h1b':' el resto.',
-      'h2.sub':'32 marcas y 145 modelos, cotejados línea por línea con la tabla de aplicación. Solo recibes piezas que montan, sin extras añadidos a la cotización.',
+      'h2.sub':'Aplicación por marca, modelo y año. Confirma por número OE o VIN antes de cotizar; sin extras añadidos a la cotización.',
       'h2.cta1':'Buscar por coche','h2.cta2':'Ver por sistema',
       'h3.kicker':'Cotización · basta una lista',
       'h3.h1a':'Mándanos la lista — ','h3.h1em':'precio y fecha juntos.','h3.h1b':'',
-      'h3.sub':'Cada OE revisado, MOQ negociado según tu volumen, contenedor armado por referencia: no compras de más para llenar un pallet. Precio FOB y plazo en 6 horas laborables.',
+      'h3.sub':'Cada OE revisado, MOQ negociado según tu volumen, contenedor armado por referencia: no compras de más para llenar un pallet. Precio FOB y plazo en 24 horas hábiles.',
       'h3.cta1':'Enviar la lista','h3.cta2':'Hablar con alguien'
     },
     en:{
@@ -604,11 +604,11 @@ I18N.ru = Object.assign({}, I18N.en, {
       'hero.cta1':'Browse the catalogue','hero.cta2':'Tell us what you need',
       'h2.kicker':'Fitment · fit comes first',
       'h2.h1a':'Tell us the car — ','h2.h1em':'we check','h2.h1b':' the rest.',
-      'h2.sub':'32 makes and 145 models, checked line by line against the application table. You only get parts that fit, with nothing extra pushed onto the quote.',
+      'h2.sub':'Application by make, model and year. Confirm by OE number or VIN before quoting; with nothing extra pushed onto the quote.',
       'h2.cta1':'Find by vehicle','h2.cta2':'Browse by system',
       'h3.kicker':'Quoting · one list is enough',
       'h3.h1a':'Send the list — ','h3.h1em':'price and date together.','h3.h1b':'',
-      'h3.sub':'OE numbers checked one by one, MOQ agreed around your volume, container built by reference — you never buy extra just to fill a pallet. FOB price and lead time within 6 working hours.',
+      'h3.sub':'OE numbers checked one by one, MOQ agreed around your volume, container built by reference — you never buy extra just to fill a pallet. FOB price and lead time within 24 working hours.',
       'h3.cta1':'Send the list','h3.cta2':'Talk to a person'
     },
     zh:{
@@ -618,39 +618,39 @@ I18N.ru = Object.assign({}, I18N.en, {
       'hero.cta1':'看看产品目录','hero.cta2':'先聊聊你的需求',
       'h2.kicker':'选型 · 先确认装得上',
       'h2.h1a':'车选好，','h2.h1em':'剩下的我们来核','h2.h1b':'。',
-      'h2.sub':'32 个品牌、145 个车型，跟适配表逐条核过。你报车型，我们只给装得上的件，不多推你一件。',
+      'h2.sub':'按品牌、车型、年款查找应用信息；报价前请用 OE 号或 VIN 确认，不多推你一件。',
       'h2.cta1':'按车型找件','h2.cta2':'按系统浏览',
       'h3.kicker':'报价 · 一张清单就好',
       'h3.h1a':'清单发过来，','h3.h1em':'价格和船期一起回你。','h3.h1b':'',
-      'h3.sub':'OE 号逐条核对，MOQ 按你的量谈，按型号拼柜，不用为凑整托多买。6 个工作小时内给你 FOB 价和交期。',
+      'h3.sub':'OE 号逐条核对，MOQ 按你的量谈，按型号拼柜，不用为凑整托多买。24 个工作小时内给你 FOB 价和交期。',
       'h3.cta1':'上传清单','h3.cta2':'找个人聊聊'
     },
     fr:{
       'hero.kicker':'Catalogue technique · saison 2026',
       'hero.h1a':'Chaque pièce ','hero.h1em':'correspond à la voiture','hero.h1b':' commandée.',
-      'hero.sub':'Six lignes, présentes dans 80 pays. Avant l’expédition, chaque référence passe par ses croisements OE, sa table d’application et un contrôle dimensionnel par lot : on ne parie plus au montage.',
+      'hero.sub':'Dix lignes, présentes dans 80 pays. Avant l’expédition, chaque référence passe par ses croisements OE, sa table d’application et un contrôle dimensionnel par lot : on ne parie plus au montage.',
       'hero.cta1':'Voir le catalogue','hero.cta2':'Parlez-nous de votre besoin',
       'h2.kicker':'Sélection · la compatibilité d’abord',
       'h2.h1a':'Donnez-nous la voiture — ','h2.h1em':'on vérifie','h2.h1b':' le reste.',
-      'h2.sub':'32 marques et 145 modèles, vérifiés ligne par ligne avec la table d’application. Vous ne recevez que des pièces qui montent, sans extras ajoutés au devis.',
+      'h2.sub':'Application par marque, modèle et année. Confirmez par numéro OE ou VIN avant de demander un devis ; sans extras ajoutés au devis.',
       'h2.cta1':'Chercher par véhicule','h2.cta2':'Parcourir par système',
       'h3.kicker':'Devis · une liste suffit',
       'h3.h1a':'Envoyez la liste — ','h3.h1em':'prix et date ensemble.','h3.h1b':'',
-      'h3.sub':'Chaque OE vérifié, MOQ discuté selon votre volume, conteneur monté par référence : pas d’achat en plus pour remplir une palette. Prix FOB et délai en 6 heures ouvrées.',
+      'h3.sub':'Chaque OE vérifié, MOQ discuté selon votre volume, conteneur monté par référence : pas d’achat en plus pour remplir une palette. Prix FOB et délai en 24 heures ouvrées.',
       'h3.cta1':'Envoyer la liste','h3.cta2':'Parler à quelqu’un'
     },
     ar:{
       'hero.kicker':'كتالوج فني · موسم 2026',
       'hero.h1a':'كل قطعة ','hero.h1em':'تطابق السيارة','hero.h1b':' التي طُلبت لها.',
-      'hero.sub':'ست خطوط منتجات، مستخدمة في 80 دولة. قبل الشحن تمر كل قطعة على أرقام OE المتقاطعة وجدول التطبيق وضبط أبعاد لكل دفعة — حتى لا تخاطر عند التركيب.',
+      'hero.sub':'عشرة خطوط منتجات، مستخدمة في 80 دولة. قبل الشحن تمر كل قطعة على أرقام OE المتقاطعة وجدول التطبيق وضبط أبعاد لكل دفعة — حتى لا تخاطر عند التركيب.',
       'hero.cta1':'تصفح الكتالوج','hero.cta2':'أخبرنا بما تحتاجه',
       'h2.kicker':'اختيار · التوافق أولًا',
       'h2.h1a':'أخبرنا بالسيارة — ','h2.h1em':'ونتحقق','h2.h1b':' من الباقي.',
-      'h2.sub':'32 ماركة و145 موديلًا، مُقاطعة سطرًا بسطر مع جدول التطبيق. لا تصلك إلا القطع التي تركّب، دون إضافات في العرض.',
+      'h2.sub':'تطابق حسب الماركة والموديل والسنة. أكّد برقم OE أو VIN قبل طلب عرض السعر، دون إضافات في العرض.',
       'h2.cta1':'ابحث حسب المركبة','h2.cta2':'تصفح حسب النظام',
       'h3.kicker':'عرض سعر · قائمة واحدة تكفي',
       'h3.h1a':'أرسل القائمة — ','h3.h1em':'السعر والموعد معًا.','h3.h1b':'',
-      'h3.sub':'كل رقم OE مُراجع، والحد الأدنى يُتفق عليه حسب حجمك، والحاوية تُجمع حسب المرجع — لا تشتري زيادة لملء منصة. سعر FOB والمدة خلال 6 ساعات عمل.',
+      'h3.sub':'كل رقم OE مُراجع، والحد الأدنى يُتفق عليه حسب حجمك، والحاوية تُجمع حسب المرجع — لا تشتري زيادة لملء منصة. سعر FOB والمدة خلال 24 ساعة عمل.',
       'h3.cta1':'أرسل القائمة','h3.cta2':'تحدث إلى شخص'
     },
     ru:{
@@ -660,11 +660,11 @@ I18N.ru = Object.assign({}, I18N.en, {
       'hero.cta1':'Смотреть каталог','hero.cta2':'Расскажите о задаче',
       'h2.kicker':'Подбор · сначала совместимость',
       'h2.h1a':'Скажите автомобиль — ','h2.h1em':'остальное проверим','h2.h1b':' мы.',
-      'h2.sub':'32 марки и 145 моделей, сверенных построчно с таблицей применяемости. В ответ только то, что подходит, без лишних позиций в счёте.',
+      'h2.sub':'Подбор по марке, модели и году. Подтвердите по номеру OE или VIN перед запросом цены, без лишних позиций в счёте.',
       'h2.cta1':'Найти по автомобилю','h2.cta2':'Смотреть по системам',
       'h3.kicker':'Запрос · достаточно одного списка',
       'h3.h1a':'Пришлите список — ','h3.h1em':'цена и дата вместе.','h3.h1b':'',
-      'h3.sub':'Каждый номер OE проверяем, MOQ обсуждаем под ваш объём, контейнер собираем по позициям — не нужно докупать, чтобы закрыть паллету. Цена FOB и срок — в течение 6 рабочих часов.',
+      'h3.sub':'Каждый номер OE проверяем, MOQ обсуждаем под ваш объём, контейнер собираем по позициям — не нужно докупать, чтобы закрыть паллету. Цена FOB и срок — в течение 24 рабочих часа.',
       'h3.cta1':'Отправить список','h3.cta2':'Написать человеку'
     }
   };
@@ -675,7 +675,7 @@ I18N.ru = Object.assign({}, I18N.en, {
 const RU_EN = {
   "Company · Guangzhou, China · since 2015":"Компания · Гуанчжоу, Китай · с 2015 года",
   "We do not sell boxes. We deliver the reference that fits.":"Мы не продаём коробки. Мы поставляем ту позицию, которая подходит.",
-  "AULTRA started in 2015 as an export desk in Guangzhou. Today we run six product lines, 3,859 references with cross-referenced OE numbers and a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.":"AULTRA началась в 2015 году как экспортный офис в Гуанчжоу. Сегодня это шесть товарных линеек, 3 859 позиции с кросс-номерами OE и участок прессования с пооперационным контролем размеров, поставки дистрибьюторам в 80 странах.",
+  "AULTRA started in 2015 as an export desk in Guangzhou. Today we run ten product lines, 3,859 references in the catalogue and more than 5,300 OE numbers, plus a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.":"AULTRA началась в 2015 году как экспортный офис в Гуанчжоу. Сегодня это десять товарных линеек, 3 859 позиций в каталоге и более 5 300 номеров OE, а также участок прессования с пооперационным контролем размеров, поставки дистрибьюторам в 80 странах.",
   "Talk to sales":"Связаться с продажами",
   "Where we come from":"Откуда мы",
   "What we do for you":"Что мы делаем для вас",
@@ -709,7 +709,7 @@ const RU_EN = {
   "One reference per line (or comma separated)":"Одна позиция в строке (или через запятую)",
   "Note (optional)":"Комментарий (необязательно)",
   "Monthly volume, destination, preferred brand":"Месячный объём, порт назначения, предпочтительный бренд",
-  "Add an email or WhatsApp number for a reply. No sign-up; we respond within 6 working hours. For lists over 200 references, we confirm timing first.":"Укажите email или WhatsApp для ответа. Без регистрации; отвечаем в течение 6 рабочих часов. Для списков свыше 200 позиций сначала подтвердим срок.",
+  "Add an email or WhatsApp number for a reply. No sign-up; we respond within 24 working hours. For lists over 200 references, we confirm timing first.":"Укажите email или WhatsApp для ответа. Без регистрации; отвечаем в течение 24 рабочих часа. Для списков свыше 200 позиций сначала подтвердим срок.",
   "Send the list":"Отправить список",
   "Already picked references in the catalogue?":"Уже выбрали позиции в каталоге?",
   "Open the quote":"Перейти к запросу",
@@ -722,12 +722,12 @@ const RU_EN = {
   "Sample if needed, then consolidation out of Guangzhou.":"При необходимости образец, затем консолидация из Гуанчжоу.",
   "Talk to a human":"Связаться с человеком",
   "Let us talk about your next load":"Обсудим вашу следующую поставку",
-  "We reply within 6 working hours. Tell us the references, volume and destination.":"Отвечаем в течение 6 рабочих часов. Укажите позиции, объём и порт назначения.",
+  "We reply within 24 working hours. Tell us the references, volume and destination.":"Отвечаем в течение 24 рабочих часа. Укажите позиции, объём и порт назначения.",
   "OE no. / product line":"Номер OE / линейка",
-  "Add an email or WhatsApp number so we can reply. We respond within 6 working hours; technical questions follow the same SLA.":"Укажите email или WhatsApp, чтобы мы могли ответить. Отвечаем в течение 6 рабочих часов; технические вопросы — в тот же срок.",
+  "Add an email or WhatsApp number so we can reply. We respond within 24 working hours; technical questions follow the same SLA.":"Укажите email или WhatsApp, чтобы мы могли ответить. Отвечаем в течение 24 рабочих часа; технические вопросы — в тот же срок.",
   "Business office · Tianhe, Guangzhou":"Коммерческий офис · Тяньхэ, Гуанчжоу",
   "OE data & fitment":"Данные OE и применяемость",
-  "Every reference ships with its original OE number, cross references and a year/make/model application table. Send us your OE list and we return it cross-matched within 6 working hours.":"К каждой позиции — оригинальный номер OE, кросс-номера и таблица применяемости по году, марке и модели. Пришлите список OE — вернём кросс-таблицу за 6 рабочих часов.",
+  "Every reference ships with its original OE number, cross references and a year/make/model application table. Send us your OE list and we return it cross-matched within 24 working hours.":"К каждой позиции — оригинальный номер OE, кросс-номера и таблица применяемости по году, марке и модели. Пришлите список OE — вернём кросс-таблицу за 24 рабочих часа.",
   "Batch quality control":"Контроль партии",
   "Sampled dimensional measurement, bench functional test and photo report per carton. The AQL report travels with the shipment, not after it.":"Размерные измерения по выборке, функциональный тест на стенде и фотоотчёт по коробкам. Отчёт AQL идёт вместе с грузом, а не после.",
   "Brand & packaging support":"Бренд и упаковка",
@@ -737,11 +737,11 @@ const RU_EN = {
   "Export desk opens":"Открывается экспортный офис",
   "Brakes and ignition for workshops in Central America.":"Тормоза и зажигание для мастерских Центральной Америки.",
   "First global distributor network":"Первая глобальная дилерская сеть",
-  "Colombia, Peru and Chile: six active product lines.":"Колумбия, Перу и Чили: шесть линеек в каталоге.",
+  "Colombia, Peru and Chile: ten active product lines.":"Колумбия, Перу и Чили: десять линеек в каталоге.",
   "AULTRA brand is born":"Появляется бренд AULTRA",
   "Own packaging, bilingual catalogue and documented dimensional control.":"Собственная упаковка, двуязычный каталог и документированный контроль размеров.",
   "Cross-referenced OE base":"База кросс-номеров OE",
-  "8,400 cross references and year/make/model lookup on site.":"8 400 кросс-позиций и поиск по году, марке и модели на сайте.",
+  "5,300+ OE numbers and year/make/model lookup on site.":"5 300+ номеров OE и поиск по году, марке и модели на сайте.",
   "Digital-twin press line":"Линия прессования с цифровым двойником",
   "Every suspension mount batch runs through cell 07 before shipping.":"Каждая партия опор подвески проходит через ячейку 07 перед отгрузкой.",
   "Global sales":"Глобальные продажи",
@@ -759,8 +759,8 @@ const RU_EN = {
   "Factory price":"Заводская цена",
   "From Guangdong, no middle layer in the chain.":"Из Гуандуна, без посредников в цепочке.",
   "We started with two lines and a notebook of OE numbers. Our first customers were workshops that needed one specific brake pad, not a 4,000-page catalogue. That habit stayed: the number first, the product second.":"Начали с двух линеек и блокнота с номерами OE. Первыми клиентами были мастерские, которым нужна была конкретная тормозная колодка, а не каталог на 4 000 страниц. Привычка осталась: сначала номер, потом товар.",
-  "Today it is ten lines and 3,859 references, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.":"Сегодня это шесть линеек и 3 859 позиции, но логика та же. У каждого товара на сайте — оригинальный OE, эквиваленты и таблица применяемости. Если не можем доказать посадку, не публикуем.",
-  "What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell — the one on the homepage — where every suspension mount batch is measured before shipping.":"Отличие от «каталога с фото»: выборочный размерный контроль, функциональные испытания на стенде и участок прессования — тот, что на главной, — где каждая партия опор подвески измеряется перед отгрузкой.",
+  "Today it is ten lines, with 3,859 references in the catalogue and more than 5,300 OE numbers, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.":"Сегодня это десять линеек, 3 859 позиций в каталоге и более 5 300 номеров OE, но логика та же. У каждого товара на сайте — оригинальный OE, эквиваленты и таблица применяемости. Если не можем доказать посадку, не публикуем.",
+  "What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell where every suspension mount batch is measured before shipping.":"Отличие от «каталога с фото»: выборочный размерный контроль, функциональные испытания на стенде и участок прессования, где каждая партия опор подвески измеряется перед отгрузкой.",
 };
 
 
@@ -772,7 +772,7 @@ const store = {
   set(k, v){ try { localStorage.setItem('btc_'+k, JSON.stringify(v)); } catch(e){} }
 };
 const state = {
-  lang: (()=>{ try{ const l=new URLSearchParams(location.search).get('lang'); if(l && I18N[l]) return l; }catch(e){} return store.get('lang','en'); })(),
+  lang: (()=>{ try{ const l=new URLSearchParams(location.search).get('lang'); if(l && I18N[l]) return l; }catch(e){} return store.get('lang','es'); })(),
   veh: store.get('veh', null),
   cart: store.get('cart', []),
   cat: 'all', sub: '', oe: '', onlyFit: false, strictFit: false, page: 1, sort: 'rel'
@@ -794,6 +794,8 @@ const pname = p => p.name[li()] || p.name[1];
 const pspec = p => p.spec[li()] || p.spec[1];
 const catOf = id => CATS.find(c => c.id === id);
 const cname = c => c[state.lang] || c.en;
+const CAT_PAGE = {ign:'encendido', fuel:'combustible', brake:'frenos', sen:'sensores', eng:'motor', cool:'refrigeracion', sus:'suspension', ste:'direccion', elec:'electrico', kit:'kits'};
+const catPageHref = id => CAT_PAGE[id] ? ('/productos/' + CAT_PAGE[id] + '/') : ('#/catalogo?cat=' + id);
 const subOf = p => p.sub || SUBMAP[p.sku] || '';
 const subName = (catId, sid) => { const s = (SUBCATS[catId] || []).find(x => x.id === sid); return s ? (s[state.lang] || s.en) : ''; };
 const catSubs = catId => SUBCATS[catId] || [];
@@ -827,8 +829,8 @@ const INLINE={  'assets/loading.jpg': 'assets/images/44dc5e4d55dbce3b3f3a.jpg',
   'assets/cats/sen.jpg': 'assets/images/a8d94813d81c5948cece.jpg',
   'assets/cats/ste.jpg': 'assets/images/4abf1de728b5835d3215.jpg',
   'assets/cats/sus.jpg': 'assets/images/a0ed60094b3f24766bd2.jpg',
-  'assets/cats/elec.jpg': 'https://aultracrm.cn/product-images/m-ff0c6903a4e588ce157e.jpg',
-  'assets/cats/cool.jpg': 'https://aultracrm.cn/product-images/m-36a54aaf392eeabf3db5.jpg',
+  'assets/cats/elec.jpg': 'assets/images/cat-elec.jpg',
+  'assets/cats/cool.jpg': 'assets/images/cat-cool.jpg',
   'assets/hero/b1-warehouse.jpg': 'assets/images/fa1a2af75d54bacce52b.jpg',
   'assets/hero/b2-port.jpg': 'assets/images/055a75225a5aa88e0dbe.jpg',
   'assets/hero/b3-parts.jpg': 'assets/images/f551983e42fbffa59088.jpg',
@@ -975,7 +977,7 @@ function updateChrome(){
   if(catsBtn) catsBtn.classList.toggle('on', route.indexOf('/catalogo') === 0 || route.indexOf('/producto') === 0);
   // footer cats
   const fc = document.getElementById('footCats');
-  fc.innerHTML = CATS.map(c => `<li><a href="#/catalogo?cat=${c.id}">${cname(c)}</a></li>`).join('');
+  fc.innerHTML = CATS.map(c => `<li><a href="${catPageHref(c.id)}">${cname(c)}</a></li>`).join('');
 }
 
 /* ================= páginas ================= */
@@ -998,17 +1000,17 @@ function pageHome(){
   <section class="hero" id="hero">
     <div class="hero-slides">
       <div class="hslide on" data-hs="0">
-        <img class="hs-img" src="assets/images/banner/b1.jpg" alt="" loading="eager" fetchpriority="high">
+        <img class="hs-img" src="assets/images/banner/b1.jpg" alt="Pallets consolidados por referencia en Guangzhou" loading="eager" fetchpriority="high">
         <div class="hs-veil" aria-hidden="true"></div>
-        ${hsCopy('hero.kicker','hero.h1a','hero.h1em','hero.h1b','hero.sub','hero.cta1','hero.cta2','#/catalogo','#/cotizacion')}
+        ${hsCopy('hero.kicker','hero.h1a','hero.h1em','hero.h1b','hero.sub','hero.cta1','hero.cta2','/catalogo/','#/cotizacion')}
       </div>
       <div class="hslide" data-hs="1">
-        <img class="hs-img" src="assets/images/banner/b2.jpg" alt="" loading="lazy">
+        <img class="hs-img" src="assets/images/banner/b2.jpg" alt="Pastillas de freno, bujías y sensores AULTRA" loading="lazy">
         <div class="hs-veil" aria-hidden="true"></div>
-        ${hsCopy('h2.kicker','h2.h1a','h2.h1em','h2.h1b','h2.sub','h2.cta1','h2.cta2','#/vehiculo','#/catalogo','h2')}
+        ${hsCopy('h2.kicker','h2.h1a','h2.h1em','h2.h1b','h2.sub','h2.cta1','h2.cta2','#/vehiculo','/catalogo/','h2')}
       </div>
       <div class="hslide" data-hs="2">
-        <img class="hs-img" src="assets/images/banner/b3.jpg" alt="" loading="lazy">
+        <img class="hs-img" src="assets/images/banner/b3.jpg" alt="Suspensión, dirección y partes de motor AULTRA" loading="lazy">
         <div class="hs-veil" aria-hidden="true"></div>
         ${hsCopy('h3.kicker','h3.h1a','h3.h1em','h3.h1b','h3.sub','h3.cta1','h3.cta2','#/lista','#/contacto','h2')}
       </div>
@@ -1031,7 +1033,7 @@ function pageHome(){
   <section class="statband">
     <div class="wrap">
       <div class="statrow">
-        ${stat('6', 'stat.1', 0)}${stat('8.400', 'stat.2', 1)}${stat('80', 'stat.3', 2)}${stat('20', 'stat.4', 3)}
+        ${stat('10', 'stat.1', 0)}${stat('3.859', 'stat.2', 1)}${stat('80', 'stat.3', 2)}${stat('30', 'stat.4', 3)}
       </div>
     </div>
   </section>
@@ -1044,7 +1046,7 @@ function pageHome(){
           <p>${t('path.veh.sub')}</p>
           <span class="path-go">${t('path.go')} <i aria-hidden="true">→</i></span>
         </a>
-        <a class="path-card" href="#/catalogo">
+        <a class="path-card" href="/catalogo/">
           <b>${t('path.cat')}</b>
           <p>${t('path.cat.sub')}</p>
           <span class="path-go">${t('path.go')} <i aria-hidden="true">→</i></span>
@@ -1068,11 +1070,11 @@ function pageHome(){
           const n = PRODUCTS.filter(p=>p.cat===c.id).length;
           const subs = (SUBCATS[c.id] || []).map(s => s[state.lang] || s.es).join(', ');
           return `<article class="cblock">
-            <a class="cb-photo" href="#/catalogo?cat=${c.id}"><img ${imgAttrs('assets/cats/'+c.id, cname(c), false)}></a>
-            <h3 class="cb-title"><a href="#/catalogo?cat=${c.id}">${cname(c)}</a></h3>
+            <a class="cb-photo" href="${catPageHref(c.id)}"><img ${imgAttrs('assets/cats/'+c.id, cname(c), false)}></a>
+            <h3 class="cb-title"><a href="${catPageHref(c.id)}">${cname(c)}</a></h3>
             <p class="cb-subs">${subs}</p>
             <div class="cb-foot">
-              <a class="cb-btn" href="#/catalogo?cat=${c.id}">${t('cat.explore')}</a>
+              <a class="cb-btn" href="${catPageHref(c.id)}">${t('cat.explore')}</a>
               <span class="cb-count">${String(n).padStart(2,'0')} ${t('cat.count')}</span>
             </div>
           </article>`;
@@ -1088,9 +1090,9 @@ function pageHome(){
         <p class="sec-sub">${t('wy.sub')}</p>
       </div>
       <div class="why-grid">
-        ${[['assets/images/f551983e42fbffa59088.jpg','1'],['assets/images/f480bacefefcdb8deb59.jpg','2'],['assets/images/f877e1eda6b17a3bc0d9.jpg','3'],['assets/images/7abb7bfcbe6183b4aea8.jpg','4']].map(([src,n])=>`
+        ${[['assets/images/f551983e42fbffa59088.jpg','1','Pastillas de freno, bujías y sensores AULTRA'],['assets/images/f480bacefefcdb8deb59.jpg','2','Pastillas de freno, bujías y sensor de oxígeno AULTRA'],['assets/images/f877e1eda6b17a3bc0d9.jpg','3','Amortiguadores, rótula de dirección y bomba de agua AULTRA'],['assets/images/7abb7bfcbe6183b4aea8.jpg','4','Palés y cajas preparados para embarque en Guangzhou']].map(([src,n,alt])=>`
           <div class="wcard">
-            <figure><img src="${src}" alt="${esc(t('wy'+n+'t'))}" loading="lazy"></figure>
+            <figure><img src="${src}" alt="${esc(alt)}" loading="lazy"></figure>
             <div class="wb"><h3>${t('wy'+n+'t')}</h3><p>${t('wy'+n+'d')}</p></div>
           </div>`).join('')}
       </div>
@@ -1285,8 +1287,70 @@ function pageCatalog(){
 }
 
 
+function normSearchText(s){
+  return String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+function vehicleTextSearch(q){
+  const tokens = normSearchText(q).split(/\s+/).filter(Boolean);
+  if(!tokens.length) return [];
+  return PRODUCTS.filter(p => {
+    const raw = [(p.name || []).join(' '), (p.spec || []).join(' '), p.appText || '', (p.oe || []).join(' '), p.sku].join(' ');
+    const hay = normSearchText(raw);
+    const ranges = [];
+    const re = /(19|20)\d{2}\s*[-–—]\s*(?:(19|20)\d{2})?/g;
+    let m;
+    while((m = re.exec(raw))){
+      const a = parseInt(m[0].slice(0, 4), 10);
+      const bm = m[0].match(/[-–—]\s*(\d{4})/);
+      ranges.push([a, bm ? parseInt(bm[1], 10) : 2026]);
+    }
+    return tokens.every(tk => {
+      if(hay.includes(tk)) return true;
+      if(/^(19|20)\d{2}$/.test(tk)){
+        const y = parseInt(tk, 10);
+        return ranges.some(r => y >= r[0] && y <= r[1]);
+      }
+      return false;
+    });
+  });
+}
+function renderVehTextSearch(q){
+  const out = document.getElementById('vehTextResults');
+  if(!out) return;
+  q = String(q || '').trim();
+  const noQuery = T3('Escribe al menos 2 caracteres (marca, modelo o año).','Type at least 2 characters (make, model or year).','至少输入 2 个字符（品牌、车型或年款）。');
+  if(q.length < 2){ out.innerHTML = `<p class="veh-note" style="border-top:0;padding-top:0">${esc(noQuery)}</p>`; return; }
+  const hits = vehicleTextSearch(q);
+  if(hits.length){
+    const note = T3('Resultados por aplicación registrada en CRM. Confirma por OE o VIN antes de cotizar.','Matches based on the application recorded in the CRM. Confirm by OE or VIN before quoting.','结果来自 CRM 中登记的应用信息；报价前请用 OE 号或 VIN 确认。');
+    out.innerHTML = `<p class="veh-note" style="border-top:0;padding-top:0">${hits.length} · ${esc(note)}</p><div class="prodgrid">${hits.slice(0, 24).map(pCard).join('')}</div>`;
+  } else {
+    const note = T3('Sin coincidencias. Envíanos el OE o el VIN y lo verificamos.','No matches. Send us the OE or VIN and we will verify it.','没有匹配结果。把 OE 号或 VIN 发给我们核实。');
+    out.innerHTML = `<p class="veh-note" style="border-top:0;padding-top:0">${esc(note)} <a href="#/contacto">${esc(T3('Contactar','Contact','联系我们'))} →</a></p>`;
+  }
+}
+
 function pageVehicle(){
   const Lx = T3;
+  if(!FIT_INDEX.makes.length){
+    return `<section class="band" style="padding-top:48px">
+    <div class="wrap">
+      <div class="veh-hero">
+        <p class="kicker">${Lx('Selección por vehículo','Vehicle finder','按车型选型')}</p>
+        <h1 class="veh-title">${Lx('Busca por marca, modelo o año','Search by make, model or year','按品牌、车型或年款查找')}</h1>
+        <p class="veh-sub">${Lx('Escribe marca, modelo y año (por ejemplo: Toyota Hilux 2015). Mostramos referencias cuya aplicación coincide en el catálogo CRM; confirma siempre por número OE o VIN antes de cotizar.','Type make, model and year (for example: Toyota Hilux 2015). We show references whose application matches in the CRM catalogue; always confirm by OE number or VIN before quoting.','输入品牌、车型和年款（如 Toyota Hilux 2015），我们会从 CRM 目录匹配应用文本；报价前请用 OE 号或 VIN 再确认。')}</p>
+        <div class="veh-card">
+          <form id="vehTextForm" role="search" style="display:flex;gap:10px;flex-wrap:wrap">
+            <input id="vehTextQ" type="search" placeholder="${Lx('Ej.: Toyota Hilux 2015','e.g. Toyota Hilux 2015','例如 Toyota Hilux 2015')}" autocomplete="off" style="flex:1 1 280px;min-height:44px;padding:0 14px;border:1px solid #D0D5DD;border-radius:10px;font-size:15px;color:#1D1D1F;background:#fff">
+            <button class="btn-primary" type="submit">${Lx('Buscar','Search','搜索')}</button>
+          </form>
+          <p class="veh-note">${Lx('¿No encuentras tu modelo? Envíanos el OE o el VIN y lo verificamos.','Can’t find your model? Send us the OE or VIN and we will verify it.','找不到车型？把 OE 号或 VIN 发给我们核实。')} <a href="#/contacto">${Lx('Contactar','Contact','联系我们')} →</a></p>
+          <div id="vehTextResults" style="margin-top:18px"></div>
+        </div>
+      </div>
+    </div>
+  </section>`;
+  }
   const totalModels = FIT_INDEX.makes.reduce((a, m) => a + m.models.length, 0);
   const hot = [
     ['Toyota', 'Hilux'], ['Chevrolet', 'Cruze'], ['Nissan', 'Versa'],
@@ -1439,7 +1503,7 @@ function pageProduct(sku){
           </div>
 
           <a class="btn-line" href="#/contacto" style="padding:9px 14px;font-size:13.5px;justify-content:center;margin-top:12px;width:100%">${t('prod.sample')}</a>
-          <button class="note" style="background:none;border:0;text-decoration:underline;padding:10px 0 0;text-align:left" data-alert="pdf">${t('prod.cat')}</button>
+          <button class="note" style="background:none;border:0;text-decoration:underline;padding:10px 0 0;text-align:left" data-alert="pdf" data-sku="${p.sku}">${t('prod.cat')}</button>
         </div>
       </div>
 
@@ -1498,7 +1562,7 @@ function pageAbout(){
   const IMG2 = "assets/images/63288ecebf559328ceae.jpg";
   const cap = [
     {t:['Datos OE y aplicación','OE data & fitment','OE 数据与适配'],
-     d:['Cada referencia sale con número OE original, referencias cruzadas y tabla de aplicación por año, marca y modelo. Envíanos tu lista de OE y te la devolvemos cruzada en 6 horas laborables.','Every reference ships with its original OE number, cross references and a year/make/model application table. Send us your OE list and we return it cross-matched within 6 working hours.','每个型号都带原厂 OE 号、交叉参考和按年/品牌/车型的适配表。把 OE 清单发来，6 个工作小时内回一份交叉表。']},
+     d:['Cada referencia sale con número OE original, referencias cruzadas y tabla de aplicación por año, marca y modelo. Envíanos tu lista de OE y te la devolvemos cruzada en 24 horas hábiles.','Every reference ships with its original OE number, cross references and a year/make/model application table. Send us your OE list and we return it cross-matched within 24 working hours.','每个型号都带原厂 OE 号、交叉参考和按年/品牌/车型的适配表。把 OE 清单发来，24 个工作小时内回一份交叉表。']},
     {t:['Control de calidad por lote','Batch quality control','批次质量控制'],
      d:['Medición dimensional por muestreo, prueba funcional en banco y reporte fotográfico por caja. El informe AQL viaja con la carga, no después.','Sampled dimensional measurement, bench functional test and photo report per carton. The AQL report travels with the shipment, not after it.','抽样尺寸测量、台架功能测试、每箱实拍报告。AQL 报告随货同行，不做事后补。']},
     {t:['Marca y empaque','Brand & packaging support','品牌与包装支持'],
@@ -1508,9 +1572,9 @@ function pageAbout(){
   ];
   const time = [
     ['2015',['Nace la oficina de exportación','Export desk opens','出口部成立'],['Frenos y encendido para talleres de Centroamérica.','Brakes and ignition for workshops in Central America.','中美修理厂，制动与点火起步。']],
-    ['2018',['Primera red de distribuidores global','First global distributor network','全球分销网络成形'],['Colombia, Perú y Chile: seis líneas activas en catálogo.','Colombia, Peru and Chile: six active product lines.','哥伦比亚、秘鲁、智利，六大类目全部上线。']],
+    ['2018',['Primera red de distribuidores global','First global distributor network','全球分销网络成形'],['Colombia, Perú y Chile: diez líneas activas en catálogo.','Colombia, Peru and Chile: ten active product lines.','哥伦比亚、秘鲁、智利，十大产品线全部上线。']],
     ['2021',['Nace la marca AULTRA','AULTRA brand is born','自有品牌 AULTRA 诞生'],['Empaque propio, catálogo bilingüe y control dimensional documentado.','Own packaging, bilingual catalogue and documented dimensional control.','自有包装、双语目录、尺寸管控留档。']],
-    ['2024',['Base OE cruzada','Cross-referenced OE base','OE 交叉数据库'],['8.400 referencias cruzadas y consulta por año, marca y modelo en el sitio.','8,400 cross references and year/make/model lookup on site.','8.400 条交叉参考，站内可按年/品牌/车型查询。']],
+    ['2024',['Base OE cruzada','Cross-referenced OE base','OE 交叉数据库'],['5.300 números OE y consulta por año, marca y modelo en el sitio.','5,300+ OE numbers and year/make/model lookup on site.','5,300 多个 OE 号，站内可按年/品牌/车型查询。']],
     ['2026',['Línea de prensado con gemelo digital','Digital-twin press line','数字孪生压装线'],['Cada lote de soporte de suspensión pasa por la célula 07 antes de salir.','Every suspension mount batch runs through cell 07 before shipping.','每批悬架轴承座出货前过一遍 07 号产线。']]
   ];
   const team = [
@@ -1525,30 +1589,30 @@ function pageAbout(){
     ['FOB',['Precio de fábrica','Factory price','工厂价'],['Desde Guangdong, sin intermediarios en la cadena.','From Guangdong, no middle layer in the chain.','广东直发，链条里没有中间商。']]
   ];
   return `<section class="band dark ab-full" style="background:#05070f;color:#fff">
-    <img class="ab-full-bg" src="${IMG2}" alt="AULTRA pressing cell, Guangzhou">
+    <img class="ab-full-bg" src="${IMG2}" alt="Consolidación de carga en Guangzhou">
     <span class="ab-full-veil" aria-hidden="true"></span>
     <div class="wrap ab-full-in">
       <div class="abtwo-txt">
       <p class="kicker" style="color:#8ea8cf;margin:0 0 14px">${L(['Compañía · Guangzhou, China · desde 2015','Company · Guangzhou, China · since 2015','公司 · 中国广州 · 2015 年至今'])}</p>
       <h2 style="font-family:var(--f-d);font-size:clamp(30px,3.4vw,44px);line-height:1.16;margin:0 0 18px;max-width:24ch;font-weight:600">${L(['No vendemos cajas. Entregamos la referencia que encaja.','We do not sell boxes. We deliver the reference that fits.','我们卖的不是箱子，是装得上的那个型号。'])}</h2>
-      <p style="max-width:62ch;font-size:16px;line-height:1.7;color:#c8d4e6;margin:0">${L(['AULTRA empezó en 2015 como una oficina de exportación en Guangzhou. Hoy operamos diez líneas de producto, 3.859 referencias con número OE cruzado y una célula de prensado con control dimensional por lote, atendiendo distribuidores en 80 países de todo el mundo.','AULTRA started in 2015 as an export desk in Guangzhou. Today we run six product lines, 3,859 references with cross-referenced OE numbers and a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.','AULTRA 2015 年在广州从一间出口办公室起步。今天运营六大类目、3,859 个带 OE 交叉的型号，以及一条逐批管控尺寸的压装线，服务全球 80 个国家的经销商。'])}</p>
+      <p style="max-width:62ch;font-size:16px;line-height:1.7;color:#c8d4e6;margin:0">${L(['AULTRA empezó en 2015 como una oficina de exportación en Guangzhou. Hoy operamos diez líneas de producto, 3.859 referencias en catálogo y más de 5.300 números OE, con una célula de prensado con control dimensional por lote, atendiendo distribuidores en 80 países de todo el mundo.','AULTRA started in 2015 as an export desk in Guangzhou. Today we run ten product lines, 3,859 references in the catalogue and more than 5,300 OE numbers, plus a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.','AULTRA 2015 年在广州从一间出口办公室起步。今天运营十大产品线、3,859 个目录型号和 5,300 多个 OE 交叉号，以及一条逐批管控尺寸的压装线，服务全球 80 个国家的经销商。'])}</p>
       <div class="btns" style="margin-top:28px"><a class="btn-primary" href="#/catalogo">${t('hero.cta1')}</a><a class="btn-line" href="#/contacto" style="border-color:rgba(255,255,255,.34);color:#fff">${L(['Hablar con ventas','Talk to sales','联系销售'])}</a></div>
       </div>
     </div>
   </section>
   <section class="band" style="padding-top:0">
     <div class="wrap">
-      <div class="statrow" style="margin-top:34px">${s2('11','ab.stat1')}${s2('8.400','ab.stat2')}${s2('180','ab.stat3')}${s2('80','ab.stat4')}</div>
+      <div class="statrow" style="margin-top:34px">${s2('11','ab.stat1')}${s2('3.859','ab.stat2')}${s2('180','ab.stat3')}${s2('80','ab.stat4')}</div>
       <div class="two-col" style="margin-top:44px;align-items:start">
         <div>
           <h3 class="sec-title" style="font-size:26px;text-align:left;margin:0 0 16px">${L(['De dónde venimos','Where we come from','从哪来'])}</h3>
           ${[
             ['Empezamos con dos líneas y una libreta de números OE. Los primeros clientes eran talleres que necesitaban una pastilla de freno concreta, no un catálogo de 4.000 páginas. Ese hábito se quedó: primero el número, después el producto.','We started with two lines and a notebook of OE numbers. Our first customers were workshops that needed one specific brake pad, not a 4,000-page catalogue. That habit stayed: the number first, the product second.','起步只有两个类目和一本 OE 号码簿。第一批客户是要某一款刹车片的修理厂，不是要 4,000 页目录。这个习惯留到今天：先对号，再谈货。'],
-            ['Hoy son diez líneas y 3.859 referencias, pero la lógica no cambió. Cada producto del sitio lleva su OE original, sus equivalentes y la tabla de aplicación. Si no podemos demostrar que encaja, no lo publicamos.','Today it is ten lines and 3,859 references, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.','今天是十大类目、3,859 个型号，逻辑没变。站内每个产品都带原厂 OE、等效号和适配表。证明不了装得上，就不上架。'],
-            ['Lo que nos diferencia de un catálogo de fotos: inspección dimensional por muestreo, prueba funcional en banco y una célula de prensado — la que ves en portada — donde cada lote de soporte de suspensión se mide antes de salir.','What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell — the one on the homepage — where every suspension mount batch is measured before shipping.','和“图片目录”的区别在这里：抽样尺寸检验、台架功能测试，还有首页那条压装线——每批悬架轴承座出货前都要量。']
+            ['Hoy son diez líneas, con 3.859 referencias en catálogo y más de 5.300 números OE, pero la lógica no cambió. Cada producto del sitio lleva su OE original, sus equivalentes y la tabla de aplicación. Si no podemos demostrar que encaja, no lo publicamos.','Today it is ten lines, with 3,859 references in the catalogue and more than 5,300 OE numbers, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.','今天是十大产品线、3,859 个目录型号和 5,300 多个 OE 交叉号，逻辑没变。站内每个产品都带原厂 OE、等效号和适配表。证明不了装得上，就不上架。'],
+            ['Lo que nos diferencia de un catálogo de fotos: inspección dimensional por muestreo, prueba funcional en banco y una célula de prensado donde cada lote de soporte de suspensión se mide antes de salir.','What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell where every suspension mount batch is measured before shipping.','和“图片目录”的区别在这里：抽样尺寸检验、台架功能测试，还有那条压装线——每批悬架轴承座出货前都要量。']
           ].map(p=>`<p style="margin:0 0 14px;font-size:15px;line-height:1.75;color:#3a3a3c;max-width:52ch">${L(p)}</p>`).join('')}
         </div>
-        <figure style="margin:0;border:1px solid var(--line);border-radius:18px;aspect-ratio:16/10;overflow:hidden"><img src="${IMG}" alt="Planta AULTRA en Guangdong" style="width:100%;height:100%;object-fit:cover"></figure>
+        <figure style="margin:0;border:1px solid var(--line);border-radius:18px;aspect-ratio:16/10;overflow:hidden"><img src="${IMG}" alt="Almacén y consolidación de carga en Guangzhou" style="width:100%;height:100%;object-fit:cover"></figure>
       </div>
     </div>
   </section>
@@ -1772,7 +1836,7 @@ const HELP_ITEMS = [
   a:['Cruza tres datos: número OE, tabla de aplicación (marca, modelo, año y motor) y medidas clave. Si sigues con duda, envíanos el VIN y una foto de la pieza original y lo verificamos por ti.','Cross-check three things: the OE number, the application table (make, model, year, engine) and key dimensions. If doubt remains, send the VIN and a photo of the original part and we verify it for you.','三重核对：OEM 号、适配表（品牌/车型/年份/发动机）、关键尺寸。仍有疑问就把 VIN 和原车件照片发来，我们代为核对。']},
  {g:'fit',
   q:['¿Qué hago si mi referencia no aparece en el catálogo?','What if my part number is not in the catalogue?','目录里没有我的型号怎么办？'],
-  a:['Envíanos el OEM o la foto con medidas y lo buscamos en la base de 8.400 referencias cruzadas. Respondemos en 24–48 horas con equivalente, precio y MOQ.','Send us the OEM or a photo with dimensions and we search our 8,400 cross-reference base. You get an equivalent, price and MOQ within 24–48 hours.','把 OEM 号或带尺寸的照片发来，我们在 8,400 条交叉参照库里查。24–48 小时回复替代型号、价格与起订量。']},
+  a:['Envíanos el OEM o la foto con medidas y lo buscamos en la base de 5.300 números OE. Respondemos en 24–48 horas con equivalente, precio y MOQ.','Send us the OEM or a photo with dimensions and we search our 5,300+ OE number base. You get an equivalent, price and MOQ within 24–48 hours.','把 OEM 号或带尺寸的照片发来，我们在 5,300 条交叉参照库里查。24–48 小时回复替代型号、价格与起订量。']},
  {g:'fit',
   q:['¿Manejan versión performance además del equivalente OE?','Do you offer performance versions besides OE equivalents?','除原厂同等件，有性能版吗？'],
   a:['Sí. Cada ficha indica si la referencia es equivalente OE o versión reforzada, y la tabla confirma el ajuste antes de embarcar.','Yes. Each data sheet states whether the reference is an OE equivalent or a reinforced version, and the table confirms fitment before shipment.','有。每个型号页会标明是原厂同等件还是强化版，适配表在发货前确认匹配。']},
@@ -1907,7 +1971,7 @@ const HELP_RU_A = {
 "Yes. We send the packing list and loading photos three days before ETD and work with the forwarder you appoint, with no coordination surcharge.":"Да. За три дня до ETD отправляем упаковочный лист и фото загрузки, работаем с указанным вами форвардером без доплаты за координацию.",
 "Reference transit from Guangzhou: Manzanillo 28–33 days, Callao 32–38, Santos 30–36, Valparaíso 35–42. Actual times vary by carrier, routing and peak season.":"Ориентир из Гуанчжоу: Мансанильо 28–33 дня, Кальяо 32–38, Сантус 30–36, Вальпараисо 35–42. Сроки зависят от линии, маршрута и сезона.",
 "Cross-check three things: the OE number, the application table (make, model, year, engine) and key dimensions. If doubt remains, send the VIN and a photo of the original part and we verify it for you.":"Сверяйте три параметра: номер OE, таблицу применяемости (марка, модель, год, двигатель) и ключевые размеры. Если сомнения остались — пришлите VIN и фото оригинальной детали, проверим за вас.",
-"Send us the OEM or a photo with dimensions and we search our 8,400 cross-reference base. You get an equivalent, price and MOQ within 24–48 hours.":"Пришлите OEM или фото с размерами — ищем в базе 8 400 кросс-позиций. Ответ с эквивалентом, ценой и MOQ придёт в течение 24–48 часов.",
+"Send us the OEM or a photo with dimensions and we search our 5,300+ OE number base. You get an equivalent, price and MOQ within 24–48 hours.":"Пришлите OEM или фото с размерами — ищем в базе 5 300+ номеров OE. Ответ с эквивалентом, ценой и MOQ придёт в течение 24–48 часов.",
 "Yes. Each data sheet states whether the reference is an OE equivalent or a reinforced version, and the table confirms fitment before shipment.":"Да. В карточке указано, это OE-эквивалент или усиленная версия, а таблица подтверждает посадку до отгрузки.",
 "When you filter by your vehicle, green means the table confirms fitment for that model and year; red means it does not apply. With no tag, the reference is universal and needs verification.":"При фильтре по вашему автомобилю зелёная метка означает, что таблица подтверждает посадку для этой модели и года; красная — не подходит. Без метки позиция универсальная и требует проверки.",
 "Suppliers operate under IATF 16949 and ISO 9001. Depending on the destination market we issue E-Mark / CE files and REACH declarations.":"Поставщики работают по IATF 16949 и ISO 9001. В зависимости от рынка назначения выдаём файлы E-Mark / CE и декларации REACH.",
@@ -2077,7 +2141,7 @@ function pageList(){
 
           <h3 class="sec-title" style="font-size:22px;margin:26px 0 12px;text-align:left">${L3('…o pega los números OE','…or paste the OE numbers','……也可以直接粘贴 OE 号')}</h3>
           <div class="formgrid">
-            <div class="field full"><label for="listOE">${L3('Una referencia por línea (o separadas por coma)','One reference per line (or comma separated)','一行一个型号，或用逗号分隔')}</label><textarea id="listOE" name="oe" rows="6" placeholder="04465-0K290&#10;04495-08030&#10;90919-02258"></textarea></div>
+            <div class="field full"><label for="listOE">${L3('Una referencia por línea (o separadas por coma)','One reference per line (or comma separated)','一行一个型号，或用逗号分隔')}</label><textarea id="listOE" name="oe" rows="6" placeholder="04465-47050&#10;90919-01253&#10;2516 2753"></textarea></div>
             <div class="field"><label for="listName">${t('q.name')} <span class="req">*</span></label><input id="listName" required name="name" autocomplete="name"></div>
             <div class="field"><label for="listCompany">${t('q.company')}</label><input id="listCompany" name="company" autocomplete="organization"></div>
             <div class="field"><label for="listCountry">${t('q.country')} <span class="req">*</span></label><input id="listCountry" required name="country" autocomplete="country-name"></div>
@@ -2085,7 +2149,7 @@ function pageList(){
             <div class="field full"><label for="listEmail">${t('q.email')}</label><input id="listEmail" type="email" name="email" autocomplete="email"></div>
             <div class="field full"><label for="listMessage">${L3('Comentario (opcional)','Note (optional)','备注（选填）')}</label><input id="listMessage" name="msg" placeholder="${L3('Volumen mensual, destino, marca preferida','Monthly volume, destination, preferred brand','月用量、目的港、偏好品牌')}"></div>
           </div>
-          <p class="co-sla">${L3('Indica correo o WhatsApp para recibir respuesta. Sin registro; respondemos en 6 horas laborables. Si la lista tiene más de 200 referencias, confirmamos el plazo antes de empezar.','Add an email or WhatsApp number for a reply. No sign-up; we respond within 6 working hours. For lists over 200 references, we confirm timing first.','邮箱或 WhatsApp 至少填写一项，便于销售回复。无需注册，6 个工作小时内联系；超过 200 条会先确认回复时间。')}</p>
+          <p class="co-sla">${L3('Indica correo o WhatsApp para recibir respuesta. Sin registro; respondemos en 24 horas hábiles. Si la lista tiene más de 200 referencias, confirmamos el plazo antes de empezar.','Add an email or WhatsApp number for a reply. No sign-up; we respond within 24 working hours. For lists over 200 references, we confirm timing first.','邮箱或 WhatsApp 至少填写一项，便于销售回复。无需注册，24 个工作小时内联系；超过 200 条会先确认回复时间。')}</p>
           <div class="submit-row">
             <button class="btn-primary" type="submit">${L3('Enviar la lista','Send the list','提交清单')} <span aria-hidden="true">→</span></button>
           </div>
@@ -2126,9 +2190,9 @@ function pageContact(){
       <div class="page-intro">
         <p class="kicker">${L3('Contacto','Contact','联系我们')}</p>
         <h1 class="page-h1">${L3('Hablemos de tu próxima carga','Let us talk about your next load','聊聊你下一批货')}</h1>
-        <p class="page-sub">${L3('Respondemos en menos de 6 horas hábiles. Cuéntanos referencias, volumen y destino.',
-          'We reply within 6 working hours. Tell us the references, volume and destination.',
-          '6 个工作小时内回复。告诉我们型号、数量和目的港即可。')}</p>
+        <p class="page-sub">${L3('Respondemos en menos de 24 horas hábiles. Cuéntanos referencias, volumen y destino.',
+          'We reply within 24 working hours. Tell us the references, volume and destination.',
+          '24 个工作小时内回复。告诉我们型号、数量和目的港即可。')}</p>
       </div>
       <div class="two-col" style="margin-top:0">
         <form id="contactForm">
@@ -2142,7 +2206,7 @@ function pageContact(){
             <div class="field"><label for="contactOE">${L3('Nº OE / línea','OE no. / product line','OE 号 / 产品线')}</label><input id="contactOE" name="oe" placeholder="04465-0K290"></div>
             <div class="field full"><label for="contactMessage">${t('q.msg')}</label><textarea id="contactMessage" name="msg"></textarea></div>
           </div>
-          <p class="co-sla">${L3('Indica correo o WhatsApp para que podamos responderte. Respondemos en 6 horas laborables; las consultas técnicas siguen el mismo plazo.','Add an email or WhatsApp number so we can reply. We respond within 6 working hours; technical questions follow the same SLA.','邮箱或 WhatsApp 至少填写一项，销售才能回复。6 个工作小时内联系；技术问题同样按此时效处理。')}</p>
+          <p class="co-sla">${L3('Indica correo o WhatsApp para que podamos responderte. Respondemos en 24 horas hábiles; las consultas técnicas siguen el mismo plazo.','Add an email or WhatsApp number so we can reply. We respond within 24 working hours; technical questions follow the same SLA.','邮箱或 WhatsApp 至少填写一项，销售才能回复。24 个工作小时内联系；技术问题同样按此时效处理。')}</p>
           <div class="submit-row"><button class="btn-primary" type="submit">${t('co.send')}</button></div>
         </form>
 
@@ -2362,6 +2426,12 @@ function bindView(){
   const sf = document.getElementById('strictFit');
   if(sf) sf.addEventListener('change', e => { state.strictFit = e.target.checked; render(); });
 
+  const vtf = document.getElementById('vehTextForm');
+  if(vtf) vtf.addEventListener('submit', e => {
+    e.preventDefault();
+    const qi = document.getElementById('vehTextQ');
+    renderVehTextSearch(qi ? qi.value : '');
+  });
   const lf = document.getElementById('listForm');
   if(lf){
     const drop = document.getElementById('listDrop'), fi = document.getElementById('listFile'), fn = document.getElementById('listFileName');
@@ -2458,7 +2528,12 @@ document.addEventListener('click', e => {
   const scrollVeh = e.target.closest('[data-scroll-veh]');
   if(scrollVeh){ window.scrollTo({top:0,behavior:'smooth'}); document.getElementById('selYear').focus(); return; }
   const al = e.target.closest('[data-alert]');
-  if(al){ toast('PDF · demo'); return; }
+  if(al){
+    const sku = al.dataset.sku || '';
+    const subject = encodeURIComponent('Solicitud de ficha técnica · ' + sku + ' · AULTRA Auto Parts');
+    window.location.href = 'mailto:' + SALES.email + '?subject=' + subject;
+    return;
+  }
 });
 
 /* 询价清单：上传 Excel / 下载模板 */
@@ -2507,13 +2582,13 @@ function bindQuoteFile(){
 function downloadQuoteTpl(){
   const rows = [
     'SKU,OE number,Qty,Note',
-    'BTC-BR-1042,04465-0K290,50,',
-    'BTC-IG-1080,90919-01253,120,'
+    'ALT-002947,04465-47050,50,',
+    'ALT-002782,90919-01253,120,'
   ].join('\r\n');
   const blob = new Blob(['\ufeff' + rows], {type:'text/csv;charset=utf-8'});
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = 'BTC-inquiry-template.csv';
+  a.download = 'AULTRA-inquiry-template.csv';
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
@@ -2618,7 +2693,7 @@ function copyText(text){
   });
   const sl = document.getElementById('selLang');
   if(sl) sl.addEventListener('change', () => { state.lang = sl.value; document.documentElement.lang = state.lang; document.documentElement.dir = state.lang==='ar'?'rtl':'ltr'; saveAll(); render(); });
-  document.documentElement.lang = state.lang || 'en';
+  document.documentElement.lang = state.lang || 'es';
   document.documentElement.dir = state.lang==='ar'?'rtl':'ltr';
 
   // restaurar selects si hay vehículo guardado
@@ -2649,7 +2724,7 @@ function buildMega(){
   if(!lines || !subs) return;
   lines.innerHTML = CATS.map((c, i) => {
     const n = PRODUCTS.filter(p => p.cat === c.id).length;
-    return `<a class="mega-line${i === 0 ? ' on' : ''}" href="#/catalogo?cat=${c.id}" data-cat="${c.id}">
+    return `<a class="mega-line${i === 0 ? ' on' : ''}" href="${catPageHref(c.id)}" data-cat="${c.id}">
       <img class="mt" ${imgAttrs('assets/cats/'+c.id, cname(c), true)}>
       <span class="mn"><b>${cname(c)}</b><span>${n} ${t('cat.count')}</span></span>
     </a>`;

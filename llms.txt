@@ -1,6 +1,6 @@
 # AULTRA Auto Parts
 
-> Mayorista y exportador de repuestos de automóvil con base en Guangzhou, China. Seis líneas de producto, más de 8.400 referencias cruzadas y exportación a 80 países. Cada referencia sale con número OE verificable, tabla de aplicación y control dimensional por lote.
+> Mayorista y exportador de repuestos de automóvil con base en Guangzhou, China. Diez líneas de producto, 3.859 referencias y más de 5.300 números OE, con exportación a 80 países. Cada referencia publicada incluye ficha con número OE, aplicación y condiciones comerciales.
 
 ## Empresa
 - [Nosotros](https://aultraparts.com/nosotros/): historia, calidad y forma de trabajo
@@ -8,13 +8,17 @@
 - [Programa mayorista](https://aultraparts.com/mayoristas/): MOQ, pago, plazos y consolidación
 
 ## Líneas de producto
-- [Encendido y Precalentamiento](https://aultraparts.com/productos/encendido/): AULTRA Auto Parts exporta componentes de encendido desde Guangzhou a 80 países: bujías, bobinas, cables, bujías de precalentamiento y distribuidores, con número OE verificado y tabla de aplicación por vehículo.
-- [Sistema de Frenos](https://aultraparts.com/productos/frenos/): AULTRA Auto Parts exporta frenos desde Guangzhou a 80 países. La línea incluye pastillas, zapatas, discos, cilindro maestro y servofreno, con número OE verificable y tabla de aplicación por marca, modelo y año.
-- [Sensores, Relés y Unidades de Control](https://aultraparts.com/productos/sensores/): AULTRA Auto Parts exporta sensores, relés y unidades de control desde Guangzhou a 80 países. Cada referencia sale con número OE, tabla de aplicación y control dimensional antes de embarcar.
-- [Partes de Motor](https://aultraparts.com/productos/motor/): AULTRA Auto Parts exporta partes de motor desde Guangzhou a 80 países: juntas, distribución variable, poleas, retenes, correas, bombas, inyectores, pistones y turbocompresores.
-- [Suspensión y Brazos](https://aultraparts.com/productos/suspension/): AULTRA Auto Parts exporta suspensión desde Guangzhou a 80 países: amortiguadores, bieletas, brazos de control, rótulas, soportes de motor y bujes, con aplicación verificada por modelo y año.
-- [Sistema de Dirección](https://aultraparts.com/productos/direccion/): AULTRA Auto Parts exporta componentes de dirección desde Guangzhou a 80 países, con número OE verificable, tabla de aplicación y control de calidad por lote.
-- [Catálogo completo](https://aultraparts.com/catalogo/): 1.834 referencias por sistema
+- [Encendido y precalentamiento](https://aultraparts.com/productos/encendido/): 1.054 referencias — Bobinas de encendido, Bujías, Cables de bujía, Distribuidores, Bujías de precalentamiento, Otros.
+- [Sistema de combustible](https://aultraparts.com/productos/combustible/): 284 referencias — Conjunto de bomba de combustible, Inyectores de combustible, Sensor de nivel de combustible, Bomba de combustible.
+- [Sistema de frenos](https://aultraparts.com/productos/frenos/): 269 referencias — Pastillas de freno, Zapatas de freno, Cilindro maestro de freno, Manguera de freno, Sensor de desgaste de pastillas, Cilindro de rueda de freno, Discos de freno, Caliper de freno.
+- [Sensores, relés y unidades de control](https://aultraparts.com/productos/sensores/): 643 referencias — Sensor de posición del cigüeñal, Sensor de oxígeno, Sensor de velocidad de rueda ABS, Sensor de posición del árbol de levas, Sensor de temperatura del refrigerante, Otros, Sensor de posición de mariposa, Caudalímetro, Sensor MAP, Válvula de control de ralentí.
+- [Partes de motor](https://aultraparts.com/productos/motor/): 544 referencias — Polea tensora, Junta de tapa de válvulas, Correa de transmisión, Soporte de motor, Correa de distribución, Correa poli-V, Tapa de válvulas, Distribución variable VVT, Cadena de caja de transferencia, Pistones.
+- [Sistema de refrigeración](https://aultraparts.com/productos/refrigeracion/): 36 referencias — Bomba de agua.
+- [Suspensión y brazos](https://aultraparts.com/productos/suspension/): 549 referencias — Brazos de control, Bieletas estabilizadoras, Rótulas, Amortiguadores, Bujes, Bases de amortiguador, Bujes de barra estabilizadora, Barra estabilizadora, Otros.
+- [Sistema de dirección](https://aultraparts.com/productos/direccion/): 102 referencias — Terminales de dirección, Barras axiales, Depósito de dirección hidráulica, Otros.
+- [Sistema eléctrico](https://aultraparts.com/productos/electrico/): 143 referencias — Espiral de airbag, Sensores TPMS, Sensores de aparcamiento.
+- [Kits de reparación y juntas](https://aultraparts.com/productos/kits/): 235 referencias — Juego completo de juntas.
+- [Catálogo completo](https://aultraparts.com/catalogo/): 10 líneas · 3.859 referencias publicadas
 - [Preguntas frecuentes](https://aultraparts.com/ayuda/): MOQ, FOB, muestras, plazos, certificaciones
 
 ## Condiciones comerciales
@@ -26,6 +30,6 @@
 - Calidad: proveedores IATF 16949 e ISO 9001; E-Mark / CE y REACH según destino.
 
 ## Fichas de producto
-- Cada referencia tiene ficha estática en /productos/{línea}/{SKU}/ con número OE, aplicación, MOQ, caja, HS y peso.
-- Ejemplo: https://aultraparts.com/productos/frenos/btc-br-1042/
+- Cada referencia publicada tiene ficha estática en /productos/{línea}/{SKU}/ con número OE, aplicación, MOQ, caja, HS y peso.
+- Ejemplo: https://aultraparts.com/productos/frenos/alt-002947/
 - Buscar por OE en el catálogo interactivo: https://aultraparts.com/#/catalogo
