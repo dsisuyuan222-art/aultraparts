@@ -12,13 +12,12 @@ assets/js/site.js     全部交互与 6 语言词典
 productos/            10 条线 / 3,859 个静态产品页（由 CRM 导出生成）
 assets/js/catalog-data.js   10 个系统 / 3,859 条 CRM 目录数据 / 适配索引
 assets/images/        Logo、头像、三张 banner（banner 在 images/banner）
-assets/products/      1,806 张产品图（jpg，按 SKU 命名）
 ```
 
 ## 本地预览
 
 ```bash
-cd dist
+cd aultraparts-site
 python3 -m http.server 8799
 # 打开 http://127.0.0.1:8799/
 ```

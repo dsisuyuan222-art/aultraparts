@@ -841,6 +841,19 @@ const INLINE={  'assets/loading.jpg': 'assets/images/44dc5e4d55dbce3b3f3a.jpg',
   'assets/team/tracy.jpg': 'assets/images/af7797803d73f47ae3bb.jpg',
   'assets/team/vivian.jpg': 'assets/images/d2b61690ca7da049b95c.jpg'};
 function inlineUrl(base){return INLINE[base+'.jpg']||INLINE[base+'.png']||INLINE[base+'.webp']||'';}
+const CAT_IMG = {
+  ign:  'assets/images/68343eeca47727a1c50e.jpg',
+  fuel: 'assets/images/ec23f43ebf4b9a20d9ac.jpg',
+  brake:'assets/images/cb982d710e9e8ca61736.jpg',
+  sen:  'assets/images/a8d94813d81c5948cece.jpg',
+  eng:  'assets/images/ae8f1edb347b905ce586.jpg',
+  cool: 'assets/images/cat-cool.jpg',
+  sus:  'assets/images/a0ed60094b3f24766bd2.jpg',
+  ste:  'assets/images/4abf1de728b5835d3215.jpg',
+  elec: 'assets/images/cat-elec.jpg',
+  kit:  'assets/images/d097584950c24fc90831.jpg'
+};
+function catImg(cat){return CAT_IMG[cat]||CAT_IMG.ign;}
 function imgAttrs(base, alt, lazy){
   const u = inlineUrl(base);
   if(u) return `src="${u}" alt="${esc(alt||'')}"${lazy?' loading="lazy"':''}`;
@@ -849,7 +862,7 @@ function imgAttrs(base, alt, lazy){
 function productImgAttrs(p, lazy){
   const alt = pname(p);
   if(p.ph) return `src="${esc(p.ph)}" alt="${esc(alt)}"${lazy?' loading="lazy"':''} onerror="this.onerror=null;this.remove()"`;
-  return imgAttrs('assets/products/' + p.sku + '-1', alt, lazy);
+  return `src="${catImg(p.cat)}" alt="${esc(alt)}"${lazy?' loading="lazy"':''}`;
 }
 
 function fitMatch(p, veh){
@@ -1395,8 +1408,7 @@ function pageProduct(sku){
   if(!p) return `<section class="band"><div class="wrap"><div class="empty">404</div></div></section>`;
   const c = catOf(p.cat);
   const fit = fitMatch(p, state.veh);
-  const xref = (typeof XREF !== 'undefined' && XREF[p.sku]) ? XREF[p.sku] : [];
-  const base = `assets/products/${p.sku}-`;
+  const xref = [];
   const gallery = Array.isArray(p.gallery) && p.gallery.length ? p.gallery : (p.ph ? [p.ph] : []);
   const miniItems = [
     [t('prod.moq'), `${p.moq} ${state.lang === 'ru' ? 'шт' : 'pcs'}`]
@@ -1428,11 +1440,7 @@ function pageProduct(sku){
       `<figure class="thumb${i===0?' on':''}" data-thumb="${esc(u)}" data-code="${c.code}">
         <img src="${esc(u)}" alt="${esc(pname(p) + ' ' + (i+1))}" loading="lazy" onerror="this.onerror=null;this.closest('.thumb')?.remove()">
       </figure>`).join('')
-    : (!p.ph ? [1,2,3,4].map(i =>
-      `<figure class="thumb${i===1?' on':''}" data-thumb="${base}${i}" data-code="${c.code}">
-        <span class="ph"><b>${i}</b></span>
-        <img ${imgAttrs(base+i, pname(p)+' '+i, true)}>
-      </figure>`).join('') : '');
+    : '';
 
   const waText = encodeURIComponent(`Hola, quiero cotizar ${p.sku} (${pname(p)}).`);
   const relatedPool = PRODUCTS.filter(x => x.cat === p.cat && x.sku !== p.sku);

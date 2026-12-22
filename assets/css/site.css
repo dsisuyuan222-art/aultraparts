@@ -1094,12 +1094,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #FF8A45;outline-offset:3p
 .gmain{border:1px solid #E0E0E0;border-radius:18px;background:#fff}
 .searchbox input{min-width:250px}
 
-/* ---------- 移动端导航：单行横滑 ---------- */
+/* ---------- 移动端导航：换行显示全部入口，避免横向裁切 ---------- */
 @media (max-width:760px){
-  .nav{flex-wrap:nowrap;overflow-x:auto;gap:18px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
-  .nav::-webkit-scrollbar{display:none}
+  .nav{flex-wrap:wrap;overflow-x:visible;gap:10px 16px;line-height:1.45}
   .nav a,.nav .navdrop-btn{font-size:13px;white-space:nowrap}
 }
+
+/* 长产品名/连续 OE 号在列表里允许折行，避免移动端横向裁切 */
+.band .wrap ul li{overflow-wrap:anywhere;word-break:break-word}
 
 /* ---------- .kv 键值行（原站未定义，此处补 Apple 规格） ---------- */
 .kv{display:grid;grid-template-columns:150px 1fr;gap:16px;align-items:baseline;
