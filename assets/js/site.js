@@ -3,7 +3,7 @@
 const I18N = {
   es: {
     'brand.sub':'AUTOPARTS · EXPORT',
-    'nav.home':'Inicio','nav.catalog':'Catálogo','nav.cats':'Categorías','nav.wholesale':'Mayoristas','nav.odm':'Marca privada','nav.about':'Nosotros','nav.contact':'Contacto','nav.help':'Ayuda','nav.quote':'Cotización','nav.vehicle':'Vehículo',
+    'nav.home':'Inicio','nav.catalog':'Catálogo','nav.cats':'Categorías','nav.wholesale':'Mayoristas','nav.odm':'Marca privada','nav.about':'Nosotros','nav.contact':'Contacto','nav.help':'Ayuda','nav.guides':'Guías técnicas','nav.quote':'Cotización','nav.vehicle':'Vehículo',
     'mega.title':'Catálogo por sistema','mega.all':'Ver todo el catálogo',
     'util.login':'Acceso distribuidor','util.logout':'Distribuidor','util.quote':'Cotización','util.view':'Ver',
     'veh.label':'Buscar por vehículo','veh.year':'Año','veh.make':'Marca','veh.pickfirst':'Elige marca y modelo','prod.oe.same':'Buscar este OE','veh.model':'Modelo','veh.apply':'Aplicar','veh.clear':'Quitar',
@@ -116,7 +116,7 @@ const I18N = {
   },
   en: {
     'brand.sub':'AUTOPARTS · EXPORT',
-    'nav.home':'Home','nav.catalog':'Catalogue','nav.cats':'Categories','nav.wholesale':'Wholesale','nav.odm':'Private label','nav.about':'Company','nav.contact':'Contact','nav.help':'Help','nav.quote':'Quote','nav.vehicle':'Vehicle',
+    'nav.home':'Home','nav.catalog':'Catalogue','nav.cats':'Categories','nav.wholesale':'Wholesale','nav.odm':'Private label','nav.about':'Company','nav.contact':'Contact','nav.help':'Help','nav.guides':'Technical guides','nav.quote':'Quote','nav.vehicle':'Vehicle',
     'mega.title':'Catalogue by system','mega.all':'See full catalogue',
     'util.login':'Distributor login','util.logout':'Distributor','util.quote':'Quote','util.view':'View',
     'veh.label':'Shop by vehicle','veh.year':'Year','veh.make':'Make','veh.pickfirst':'Choose make and model','prod.oe.same':'Search this OE','veh.model':'Model','veh.apply':'Apply','veh.clear':'Clear',
@@ -229,7 +229,7 @@ const I18N = {
   },
   zh: {
     'brand.sub':'AUTOPARTS · EXPORT',
-    'nav.home':'首页','nav.catalog':'产品目录','nav.cats':'产品类目','nav.wholesale':'批发合作','nav.odm':'贴牌定制','nav.about':'关于我们','nav.contact':'联系我们','nav.help':'帮助中心','nav.quote':'报价单','nav.vehicle':'按车型选型',
+    'nav.home':'首页','nav.catalog':'产品目录','nav.cats':'产品类目','nav.wholesale':'批发合作','nav.odm':'贴牌定制','nav.about':'关于我们','nav.contact':'联系我们','nav.help':'帮助中心','nav.guides':'技术指南','nav.quote':'报价单','nav.vehicle':'按车型选型',
     'mega.title':'按系统浏览目录','mega.all':'查看全部目录',
     'util.login':'经销商登录','util.logout':'经销商','util.quote':'询盘单','util.view':'查看',
     'veh.label':'按车型找件','veh.year':'年份','veh.make':'品牌','veh.pickfirst':'请先选择品牌和车型','prod.oe.same':'搜索该 OE','veh.model':'车型','veh.apply':'应用','veh.clear':'清除',
@@ -343,7 +343,7 @@ const I18N = {
 };
 /* 2026: FR / AR dictionaries (core interface keys; falls back to EN) */
 I18N.fr = Object.assign({}, I18N.en, {
-  'nav.home':'Accueil','nav.cats':'Catégories','nav.wholesale':'Grossistes','nav.about':'À propos','nav.contact':'Contact','nav.help':'Aide','nav.quote':'Devis','nav.vehicle':'Véhicule',
+  'nav.home':'Accueil','nav.cats':'Catégories','nav.wholesale':'Grossistes','nav.about':'À propos','nav.contact':'Contact','nav.help':'Aide','nav.guides':'Guides techniques','nav.quote':'Devis','nav.vehicle':'Véhicule',
   'mega.title':'Catalogue par système','mega.all':'Voir tout le catalogue',
   'util.quote':'Devis','util.cart':'Demande',
   'hero.kicker':'Catalogue technique · Saison 2026',
@@ -357,7 +357,7 @@ I18N.fr = Object.assign({}, I18N.en, {
   'hdr.cs.title':'Équipe commerciale','veh.search':'Rechercher'
 });
 I18N.ar = Object.assign({}, I18N.en, {
-  'nav.home':'الرئيسية','nav.cats':'الفئات','nav.wholesale':'تجار الجملة','nav.about':'من نحن','nav.contact':'اتصل بنا','nav.help':'مساعدة','nav.quote':'عرض سعر','nav.vehicle':'اختر المركبة',
+  'nav.home':'الرئيسية','nav.cats':'الفئات','nav.wholesale':'تجار الجملة','nav.about':'من نحن','nav.contact':'اتصل بنا','nav.help':'مساعدة','nav.guides':'أدلة فنية','nav.quote':'عرض سعر','nav.vehicle':'اختر المركبة',
   'mega.title':'الكتالوج حسب النظام','mega.all':'كل الكتالوج',
   'util.quote':'طلب عرض سعر','util.cart':'الطلب',
   'hero.kicker':'كتالوج فني · موسم 2026',
@@ -373,7 +373,7 @@ I18N.ar = Object.assign({}, I18N.en, {
 /* ================= Русский (ru) ================= */
 I18N.ru = Object.assign({}, I18N.en, {
   'brand.sub':'АВТОЗАПЧАСТИ · ЭКСПОРТ',
-  'nav.home':'Главная','nav.catalog':'Каталог','nav.cats':'Категории','nav.wholesale':'Опт','nav.odm':'СТМ','nav.about':'О компании','nav.contact':'Контакты','nav.help':'Помощь','nav.quote':'Запрос цены','nav.vehicle':'Автомобиль',
+  'nav.home':'Главная','nav.catalog':'Каталог','nav.cats':'Категории','nav.wholesale':'Опт','nav.odm':'СТМ','nav.about':'О компании','nav.contact':'Контакты','nav.help':'Помощь','nav.guides':'Технические руководства','nav.quote':'Запрос цены','nav.vehicle':'Автомобиль',
   'mega.title':'Каталог по системам','mega.all':'Весь каталог',
   'util.login':'Вход для дистрибьютора','util.logout':'Дистрибьютор','util.quote':'Запрос цены','util.view':'Смотреть',
   'veh.label':'Подбор по автомобилю','veh.year':'Год','veh.make':'Марка','veh.pickfirst':'Выберите марку и модель','prod.oe.same':'Найти этот OE','veh.model':'Модель','veh.apply':'Применить','veh.clear':'Сбросить',
