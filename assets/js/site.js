@@ -795,7 +795,7 @@ const pspec = p => p.spec[li()] || p.spec[1];
 const catOf = id => CATS.find(c => c.id === id);
 const cname = c => c[state.lang] || c.en;
 const CAT_PAGE = {ign:'encendido', fuel:'combustible', brake:'frenos', sen:'sensores', eng:'motor', cool:'refrigeracion', sus:'suspension', ste:'direccion', elec:'electrico', kit:'kits'};
-const catPageHref = id => CAT_PAGE[id] ? ('/productos/' + CAT_PAGE[id] + '/') : ('#/catalogo?cat=' + id);
+const catPageHref = id => ('#/catalogo?cat=' + id);
 const subOf = p => p.sub || SUBMAP[p.sku] || '';
 const subName = (catId, sid) => { const s = (SUBCATS[catId] || []).find(x => x.id === sid); return s ? (s[state.lang] || s.en) : ''; };
 const catSubs = catId => SUBCATS[catId] || [];
@@ -1015,12 +1015,12 @@ function pageHome(){
       <div class="hslide on" data-hs="0">
         <img class="hs-img" src="assets/images/banner/b1-factory-20261223.jpg" alt="Planta de producción AULTRA en Guangzhou" loading="eager" fetchpriority="high">
         <div class="hs-veil" aria-hidden="true"></div>
-        ${hsCopy('hero.kicker','hero.h1a','hero.h1em','hero.h1b','hero.sub','hero.cta1','hero.cta2','/catalogo/','#/cotizacion')}
+        ${hsCopy('hero.kicker','hero.h1a','hero.h1em','hero.h1b','hero.sub','hero.cta1','hero.cta2','#/catalogo','#/cotizacion')}
       </div>
       <div class="hslide" data-hs="1">
         <img class="hs-img" src="assets/images/banner/b2.jpg" alt="Pastillas de freno, bujías y sensores AULTRA" loading="lazy">
         <div class="hs-veil" aria-hidden="true"></div>
-        ${hsCopy('h2.kicker','h2.h1a','h2.h1em','h2.h1b','h2.sub','h2.cta1','h2.cta2','#/vehiculo','/catalogo/','h2')}
+        ${hsCopy('h2.kicker','h2.h1a','h2.h1em','h2.h1b','h2.sub','h2.cta1','h2.cta2','#/vehiculo','#/catalogo','h2')}
       </div>
       <div class="hslide" data-hs="2">
         <img class="hs-img" src="assets/images/banner/b3-loading-20261223.jpg" alt="Carga consolidada de palés en Guangzhou" loading="lazy">
@@ -1059,7 +1059,7 @@ function pageHome(){
           <p>${t('path.veh.sub')}</p>
           <span class="path-go">${t('path.go')} <i aria-hidden="true">→</i></span>
         </a>
-        <a class="path-card" href="/catalogo/">
+        <a class="path-card" href="#/catalogo">
           <b>${t('path.cat')}</b>
           <p>${t('path.cat.sub')}</p>
           <span class="path-go">${t('path.go')} <i aria-hidden="true">→</i></span>
