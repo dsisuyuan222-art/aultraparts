@@ -795,7 +795,8 @@ const pspec = p => p.spec[li()] || p.spec[1];
 const catOf = id => CATS.find(c => c.id === id);
 const cname = c => c[state.lang] || c.en;
 const CAT_PAGE = {ign:'encendido', fuel:'combustible', brake:'frenos', sen:'sensores', eng:'motor', cool:'refrigeracion', sus:'suspension', ste:'direccion', elec:'electrico', kit:'kits'};
-const catPageHref = id => ('#/catalogo?cat=' + id);
+const catPageHref = id => CAT_PAGE[id] ? ('/productos/' + CAT_PAGE[id] + '/') : ('#/catalogo?cat=' + id);
+const productHref = p => CAT_PAGE[p.cat] ? ('/productos/' + CAT_PAGE[p.cat] + '/' + String(p.sku).toLowerCase() + '/') : ('#/producto/' + p.sku);
 const subOf = p => p.sub || SUBMAP[p.sku] || '';
 const subName = (catId, sid) => { const s = (SUBCATS[catId] || []).find(x => x.id === sid); return s ? (s[state.lang] || s.en) : ''; };
 const catSubs = catId => SUBCATS[catId] || [];
@@ -1015,12 +1016,12 @@ function pageHome(){
       <div class="hslide on" data-hs="0">
         <img class="hs-img" src="assets/images/banner/b1-factory-20261223.jpg" alt="Planta de producción AULTRA en Guangzhou" loading="eager" fetchpriority="high">
         <div class="hs-veil" aria-hidden="true"></div>
-        ${hsCopy('hero.kicker','hero.h1a','hero.h1em','hero.h1b','hero.sub','hero.cta1','hero.cta2','#/catalogo','#/cotizacion')}
+        ${hsCopy('hero.kicker','hero.h1a','hero.h1em','hero.h1b','hero.sub','hero.cta1','hero.cta2','/catalogo/','#/cotizacion')}
       </div>
       <div class="hslide" data-hs="1">
         <img class="hs-img" src="assets/images/banner/b2.jpg" alt="Pastillas de freno, bujías y sensores AULTRA" loading="lazy">
         <div class="hs-veil" aria-hidden="true"></div>
-        ${hsCopy('h2.kicker','h2.h1a','h2.h1em','h2.h1b','h2.sub','h2.cta1','h2.cta2','#/vehiculo','#/catalogo','h2')}
+        ${hsCopy('h2.kicker','h2.h1a','h2.h1em','h2.h1b','h2.sub','h2.cta1','h2.cta2','#/vehiculo','/catalogo/','h2')}
       </div>
       <div class="hslide" data-hs="2">
         <img class="hs-img" src="assets/images/banner/b3-loading-20261223.jpg" alt="Carga consolidada de palés en Guangzhou" loading="lazy">
@@ -1059,7 +1060,7 @@ function pageHome(){
           <p>${t('path.veh.sub')}</p>
           <span class="path-go">${t('path.go')} <i aria-hidden="true">→</i></span>
         </a>
-        <a class="path-card" href="#/catalogo">
+        <a class="path-card" href="/catalogo/">
           <b>${t('path.cat')}</b>
           <p>${t('path.cat.sub')}</p>
           <span class="path-go">${t('path.go')} <i aria-hidden="true">→</i></span>
@@ -1169,11 +1170,11 @@ function pCard(p){
               : (state.onlyFit && state.veh ? `<span class="fit-tag chk">${t('catalog.oecheck')}</span>` : '');
   const dispName = (x) => pname(x).replace(/([A-Za-z])-([A-Za-z])/g, '$1\u2011$2');
   return `<article class="pcard ${fit===false?'no':''}" data-sku="${p.sku}">
-    <a class="pcard-media" href="#/producto/${p.sku}"><div class="cplate" aria-hidden="true"><b>${(CATS.find(c=>c.id===p.cat)||{code:''}).code}</b><p>${p.sku}</p></div><img ${productImgAttrs(p, true)}></a>
+    <a class="pcard-media" href="${productHref(p)}"><div class="cplate" aria-hidden="true"><b>${(CATS.find(c=>c.id===p.cat)||{code:''}).code}</b><p>${p.sku}</p></div><img ${productImgAttrs(p, true)}></a>
     <div class="pcard-top">
       <span class="pcode">${catOf(p.cat).code} · ${p.sku}</span>${badge}
     </div>
-    <a href="#/producto/${p.sku}"><h3 class="pcard-name" title="${pname(p)}">${dispName(p)}</h3></a>
+    <a href="${productHref(p)}"><h3 class="pcard-name" title="${pname(p)}">${dispName(p)}</h3></a>
     <p class="pcard-spec">${pspec(p)}</p>
     ${p.oe.length ? `<p class="oe-line" title="${esc(p.oe.join(' · '))}"><b>OE</b> ${p.oe.join(' · ')}</p>` : ''}
     <div class="pcard-foot">
@@ -1720,7 +1721,7 @@ function pageQuote(){
   const rows = state.cart.map(i => {
     const p = PRODUCTS.find(x=>x.sku===i.sku); if(!p) return '';
     return `<tr>
-      <td><a href="#/producto/${p.sku}" style="font-weight:500">${pname(p)}</a><div class="pcode" style="margin-top:3px">${p.sku} · OE ${p.oe[0]}</div></td>
+      <td><a href="${productHref(p)}" style="font-weight:500">${pname(p)}</a><div class="pcode" style="margin-top:3px">${p.sku} · OE ${p.oe[0]}</div></td>
       <td class="n">${p.moq}</td>
       <td><input type="number" min="${p.moq}" step="1" value="${Math.max(p.moq, i.qty)}" data-qty="${p.sku}" aria-label="${t('q.qty')} · ${p.sku}"></td>
       <td><button class="rm" data-rm="${p.sku}">${t('q.remove')}</button></td>
@@ -2837,4 +2838,42 @@ function initContact(){
   };
   document.addEventListener('pointerup', end);
   document.addEventListener('pointercancel', end);
+})();
+
+/* static URLs stay crawlable; left clicks inside the SPA keep the SPA experience */
+(function initSpaLinkInterceptor(){
+  const catBySlug = Object.fromEntries(Object.entries(CAT_PAGE).map(([id, slug]) => [slug, id]));
+  const topRoutes = {
+    '/': '#/',
+    '/mayoristas': '#/mayoristas',
+    '/nosotros': '#/nosotros',
+    '/ayuda': '#/ayuda',
+    '/contacto': '#/contacto'
+  };
+  const routeFor = url => {
+    const path = url.pathname.replace(/\/+$/, '') || '/';
+    if(path === '/catalogo') return '#/catalogo' + url.search;
+    if(path === '/productos') return '#/catalogo';
+    if(topRoutes[path]) return topRoutes[path];
+    let m = path.match(/^\/productos\/([^/]+)\/([^/]+)$/);
+    if(m && catBySlug[m[1]]) return '#/producto/' + decodeURIComponent(m[2]).toUpperCase();
+    m = path.match(/^\/productos\/([^/]+)$/);
+    if(m && catBySlug[m[1]]) return '#/catalogo?cat=' + encodeURIComponent(catBySlug[m[1]]);
+    return null;
+  };
+  document.addEventListener('click', e => {
+    if(e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest && e.target.closest('a[href]');
+    if(!a || a.target === '_blank' || a.hasAttribute('download') || a.hasAttribute('data-no-spa')) return;
+    const raw = a.getAttribute('href') || '';
+    if(!raw || raw.startsWith('#')) return;
+    let url;
+    try { url = new URL(raw, location.href); } catch(_) { return; }
+    if(url.origin !== location.origin) return;
+    const route = routeFor(url);
+    if(!route) return;
+    e.preventDefault();
+    if(location.hash === route){ window.scrollTo({top: 0}); return; }
+    location.hash = route;
+  });
 })();
