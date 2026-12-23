@@ -561,20 +561,20 @@ I18N.ru = Object.assign({}, I18N.en, {
 
 (function(){
   const C = {
-    es:{'h2.cap':'Aplicación por marca, modelo y año · tabla verificada','h3.cap':'Precio FOB y plazo dentro de 24 horas hábiles'},
-    en:{'h2.cap':'Fitment by make, model and year · verified application table','h3.cap':'FOB price and lead time within 24 working hours'},
-    zh:{'h2.cap':'按品牌、车型、年款核对适配表','h3.cap':'FOB 价格与交期，24 个工作小时内回复'},
-    fr:{'h2.cap':'Compatibilité par marque, modèle et année · table vérifiée','h3.cap':'Prix FOB et délai en 24 heures ouvrées'},
-    ar:{'h2.cap':'التوافق حسب الماركة والموديل والسنة · جدول تطبيق مُتحقَّق','h3.cap':'سعر FOB والمدة خلال 24 ساعة عمل'},
-    ru:{'h2.cap':'Применяемость по марке, модели и году · проверенная таблица','h3.cap':'Цена FOB и срок — в течение 24 рабочих часа'}
+    es:{'h2.cap':'Aplicación por marca, modelo y año · tabla verificada','h3.cap':'Consolidación de carga en Guangzhou · pallets armados por referencia'},
+    en:{'h2.cap':'Fitment by make, model and year · verified application table','h3.cap':'Consolidated loading in Guangzhou · pallets built by reference'},
+    zh:{'h2.cap':'按品牌、车型、年款核对适配表','h3.cap':'广州装柜现场 · 按型号打托'},
+    fr:{'h2.cap':'Compatibilité par marque, modèle et année · table vérifiée','h3.cap':'Chargement consolidé à Guangzhou · palettes par référence'},
+    ar:{'h2.cap':'التوافق حسب الماركة والموديل والسنة · جدول تطبيق مُتحقَّق','h3.cap':'تحميل مُجمَّع في قوانغتشو · منصات حسب المرجع'},
+    ru:{'h2.cap':'Применяемость по марке, модели и году · проверенная таблица','h3.cap':'Консолидированная отгрузка в Гуанчжоу · паллеты по позициям'}
   };
   const P = {
-    es:{'h1.cap':'Consolidación de carga en Guangzhou · pallets armados por referencia'},
-    en:{'h1.cap':'Consolidated loading in Guangzhou · pallets built by reference'},
-    zh:{'h1.cap':'广州装柜现场 · 按型号打托'},
-    fr:{'h1.cap':'Chargement consolidé à Guangzhou · palettes par référence'},
-    ar:{'h1.cap':'تحميل مُجمَّع في قوانغتشو · منصات حسب المرجع'},
-    ru:{'h1.cap':'Консолидированная отгрузка в Гуанчжоу · паллеты по позициям'}
+    es:{'h1.cap':'Planta de producción en Guangzhou · control por lote'},
+    en:{'h1.cap':'Guangzhou production floor · batch control'},
+    zh:{'h1.cap':'广州生产现场 · 逐批管控'},
+    fr:{'h1.cap':'Site de production à Guangzhou · contrôle par lot'},
+    ar:{'h1.cap':'موقع الإنتاج في قوانغتشو · مراقبة لكل دفعة'},
+    ru:{'h1.cap':'Производственная площадка в Гуанчжоу · контроль по партиям'}
   };
   Object.keys(C).forEach(l => { if(I18N[l]) Object.assign(I18N[l], C[l]); });
   Object.keys(P).forEach(l => { if(I18N[l]) Object.assign(I18N[l], P[l]); });
@@ -1013,7 +1013,7 @@ function pageHome(){
   <section class="hero" id="hero">
     <div class="hero-slides">
       <div class="hslide on" data-hs="0">
-        <img class="hs-img" src="assets/images/banner/b1.jpg" alt="Pallets consolidados por referencia en Guangzhou" loading="eager" fetchpriority="high">
+        <img class="hs-img" src="assets/images/banner/b1-factory-20261223.jpg" alt="Planta de producción AULTRA en Guangzhou" loading="eager" fetchpriority="high">
         <div class="hs-veil" aria-hidden="true"></div>
         ${hsCopy('hero.kicker','hero.h1a','hero.h1em','hero.h1b','hero.sub','hero.cta1','hero.cta2','/catalogo/','#/cotizacion')}
       </div>
@@ -1023,7 +1023,7 @@ function pageHome(){
         ${hsCopy('h2.kicker','h2.h1a','h2.h1em','h2.h1b','h2.sub','h2.cta1','h2.cta2','#/vehiculo','/catalogo/','h2')}
       </div>
       <div class="hslide" data-hs="2">
-        <img class="hs-img" src="assets/images/banner/b3.jpg" alt="Suspensión, dirección y partes de motor AULTRA" loading="lazy">
+        <img class="hs-img" src="assets/images/banner/b3-loading-20261223.jpg" alt="Carga consolidada de palés en Guangzhou" loading="lazy">
         <div class="hs-veil" aria-hidden="true"></div>
         ${hsCopy('h3.kicker','h3.h1a','h3.h1em','h3.h1b','h3.sub','h3.cta1','h3.cta2','#/lista','#/contacto','h2')}
       </div>
@@ -1103,7 +1103,7 @@ function pageHome(){
         <p class="sec-sub">${t('wy.sub')}</p>
       </div>
       <div class="why-grid">
-        ${[['assets/images/f551983e42fbffa59088.jpg','1','Pastillas de freno, bujías y sensores AULTRA'],['assets/images/f480bacefefcdb8deb59.jpg','2','Pastillas de freno, bujías y sensor de oxígeno AULTRA'],['assets/images/f877e1eda6b17a3bc0d9.jpg','3','Amortiguadores, rótula de dirección y bomba de agua AULTRA'],['assets/images/7abb7bfcbe6183b4aea8.jpg','4','Palés y cajas preparados para embarque en Guangzhou']].map(([src,n,alt])=>`
+        ${[['assets/images/why-parts-display-20261223.jpg','1','Exhibición de discos, campanas y mazas de freno AULTRA'],['assets/images/f480bacefefcdb8deb59.jpg','2','Pastillas de freno, bujías y sensor de oxígeno AULTRA'],['assets/images/f877e1eda6b17a3bc0d9.jpg','3','Amortiguadores, rótula de dirección y bomba de agua AULTRA'],['assets/images/why-press-control-20261223.jpg','4','Operario de prensa con control dimensional por lote']].map(([src,n,alt])=>`
           <div class="wcard">
             <figure><img src="${src}" alt="${esc(alt)}" loading="lazy"></figure>
             <div class="wb"><h3>${t('wy'+n+'t')}</h3><p>${t('wy'+n+'d')}</p></div>
@@ -1125,7 +1125,7 @@ function pageHome(){
     <div class="wrap">
       <div class="sec-head"><div><h2 class="sec-title">${t('qx.title')}</h2><p class="sec-sub">${t('qx.sub')}</p></div></div>
       <div class="qx-grid">
-        <figure><img src="assets/images/container-consolidation-20261221.jpg" alt="Pallets consolidated by reference at the AULTRA Guangzhou warehouse" loading="lazy"></figure>
+        <figure><img src="assets/images/qx-container-loading-20261223.jpg" alt="Carga de contenedor consolidado en Guangzhou" loading="lazy"></figure>
         <div class="qx-points">
           ${[['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>'],['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="M4 7l8 4 8-4M12 11v10"/></svg>'],['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v2.4M12 18.6V21M3 12h2.4M18.6 12H21M5.6 5.6l1.7 1.7M16.7 16.7l1.7 1.7M18.4 5.6l-1.7 1.7M7.3 16.7l-1.7 1.7"/></svg>'],['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 16h16l-2 4H6z"/><path d="M6 16V8h12v8M9 8V5h6v3"/></svg>']].map((ic,i)=>`<div class="qx-p"><span class="qx-ic" aria-hidden="true">${ic[0]}</span><h4>${t('qx'+(i+1)+'t')}</h4><b>${t('qx'+(i+1)+'v')}</b><p>${t('qx'+(i+1)+'d')}</p></div>`).join('')}
         </div>
@@ -1551,7 +1551,7 @@ function pageWholesale(){
         <tbody>${rows.map(i=>`<tr><td>${t('wh.k'+i)}</td><td>${t('wh.v'+i)}</td></tr>`).join('')}</tbody>
       </table></div>
       <div class="split" style="margin-top:40px">
-        <figure><img src="assets/images/7abb7bfcbe6183b4aea8.jpg" alt="Control dimensional"></figure>
+        <figure><img src="assets/images/wholesale-production-line-20261223.jpg" alt="Línea de producción y control de calidad" loading="lazy"></figure>
         <div class="txt">
           <h2 class="sec-title">${t('trust.title')}</h2>
           <div style="margin-top:16px">
@@ -1566,8 +1566,8 @@ function pageWholesale(){
 function pageAbout(){
   const s2 = (n,k)=>`<div class="stat"><b>${n}</b><span>${t(k)}</span></div>`;
   const L = L4;
-  const IMG = "assets/images/fe23a1dbc12f93ef1404.jpg";
-  const IMG2 = "assets/images/63288ecebf559328ceae.jpg";
+  const IMG = "assets/images/about-assembly-line-20261223.jpg";
+  const IMG2 = "assets/images/about-production-line-20261223.jpg";
   const cap = [
     {t:['Datos OE y aplicación','OE data & fitment','OE 数据与适配'],
      d:['Cada referencia sale con número OE original, referencias cruzadas y tabla de aplicación por año, marca y modelo. Envíanos tu lista de OE y te la devolvemos cruzada en 24 horas hábiles.','Every reference ships with its original OE number, cross references and a year/make/model application table. Send us your OE list and we return it cross-matched within 24 working hours.','每个型号都带原厂 OE 号、交叉参考和按年/品牌/车型的适配表。把 OE 清单发来，24 个工作小时内回一份交叉表。']},
@@ -1597,7 +1597,7 @@ function pageAbout(){
     ['FOB',['Precio de fábrica','Factory price','工厂价'],['Desde Guangdong, sin intermediarios en la cadena.','From Guangdong, no middle layer in the chain.','广东直发，链条里没有中间商。']]
   ];
   return `<section class="band dark ab-full" style="background:#05070f;color:#fff">
-    <img class="ab-full-bg" src="${IMG2}" alt="Consolidación de carga en Guangzhou">
+    <img class="ab-full-bg" src="${IMG2}" alt="Línea de producción en Guangdong">
     <span class="ab-full-veil" aria-hidden="true"></span>
     <div class="wrap ab-full-in">
       <div class="abtwo-txt">
@@ -1620,7 +1620,7 @@ function pageAbout(){
             ['Lo que nos diferencia de un catálogo de fotos: inspección dimensional por muestreo, prueba funcional en banco y una célula de prensado donde cada lote de soporte de suspensión se mide antes de salir.','What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell where every suspension mount batch is measured before shipping.','和“图片目录”的区别在这里：抽样尺寸检验、台架功能测试，还有那条压装线——每批悬架轴承座出货前都要量。']
           ].map(p=>`<p style="margin:0 0 14px;font-size:15px;line-height:1.75;color:#3a3a3c;max-width:52ch">${L(p)}</p>`).join('')}
         </div>
-        <figure style="margin:0;border:1px solid var(--line);border-radius:18px;aspect-ratio:16/10;overflow:hidden"><img src="${IMG}" alt="Almacén y consolidación de carga en Guangzhou" style="width:100%;height:100%;object-fit:cover"></figure>
+        <figure style="margin:0;border:1px solid var(--line);border-radius:18px;aspect-ratio:16/10;overflow:hidden"><img src="${IMG}" alt="Línea de montaje y producción AULTRA" style="width:100%;height:100%;object-fit:cover"></figure>
       </div>
     </div>
   </section>
