@@ -2279,7 +2279,7 @@ function render(){
   if(hash !== window.__lastHash){ window.__lastHash = hash; window.scrollTo({top:0}); }
 
   const TITLES = {
-    '/': ['AULTRA · Repuestos de automóvil para 80 países', 'AULTRA · Auto parts for 80 countries', 'AULTRA · 汽配出口 80 国', 'AULTRA · Автозапчасти для 80 стран'],
+    '/': ['AULTRA · Autopartes y repuestos para 80 países', 'AULTRA · Auto parts and spares for 80 countries', 'AULTRA · 汽配出口 80 国', 'AULTRA · Автозапчасти для 80 стран'],
     '/catalogo': ['Catálogo de autopartes · 3.859 referencias · AULTRA', 'Catalogue · 3,859 references · AULTRA', '产品目录 · 3,859 个型号 · AULTRA', 'Каталог автозапчастей · 3 859 позиции · AULTRA'],
     '/vehiculo': ['Selección por vehículo · AULTRA', 'Vehicle finder · AULTRA', '按车型选型 · AULTRA', 'Подбор по автомобилю · AULTRA'],
     '/cotizacion': ['Solicitar cotización FOB · AULTRA', 'Request an FOB quote · AULTRA', '获取 FOB 报价 · AULTRA', 'Запрос цены FOB · AULTRA'],
