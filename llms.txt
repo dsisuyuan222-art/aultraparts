@@ -21,6 +21,17 @@
 - [Catálogo completo](https://aultraparts.com/catalogo/): 10 líneas · 3.859 referencias publicadas
 - [Preguntas frecuentes](https://aultraparts.com/ayuda/): MOQ, FOB, muestras, plazos, certificaciones
 
+## Guías técnicas
+- [Guías técnicas para comprar autopartes](https://aultraparts.com/guias/)
+- [Cómo leer y cruzar un número OE](https://aultraparts.com/guias/como-leer-numero-oe/)
+- [Cómo identificar pastillas de freno](https://aultraparts.com/guias/pastillas-de-freno-como-identificar/)
+- [Cómo verificar sensores automotrices](https://aultraparts.com/guias/sensores-automotrices-verificar/)
+- [Suspensión y amortiguadores: medidas y anclajes](https://aultraparts.com/guias/suspension-amortiguadores-medidas/)
+- [Importar autopartes desde Guangzhou](https://aultraparts.com/guias/importar-autopartes-guangzhou/)
+- [Control de calidad por lote](https://aultraparts.com/guias/control-calidad-por-lote/)
+- [Lista de compra para taller o distribuidor](https://aultraparts.com/guias/lista-de-compra-autopartes/)
+- [Bujías y bobinas: códigos y aplicación](https://aultraparts.com/guias/bujias-bobinas-como-comparar/)
+
 ## Condiciones comerciales
 - MOQ: 30–300 piezas por referencia según la línea.
 - Consolidación: LCL desde 8 m³; FCL 20′/40′.
@@ -32,4 +43,4 @@
 ## Fichas de producto
 - Cada referencia publicada tiene ficha estática en /productos/{línea}/{SKU}/ con número OE, aplicación, MOQ, caja, HS y peso.
 - Ejemplo: https://aultraparts.com/productos/frenos/alt-002947/
-- Buscar por OE en el catálogo interactivo: https://aultraparts.com/#/catalogo
+- Buscar por OE en el catálogo interactivo: https://aultraparts.com/catalogo/
