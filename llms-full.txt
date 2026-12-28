@@ -11,9 +11,9 @@ AULTRA Auto Parts (广州讴纳科技有限公司) es un mayorista y exportador 
 - Cobertura publicada: 80 países.
 - Enfoque comercial: América Latina y Sudamérica; prioridad a mercados de habla hispana. Brasil requiere contenido en portugués.
 - Líneas de producto: 10.
-- Referencias en catálogo: 3.859 SKUs.
-- Números OE únicos: 5.325.
-- Referencias con número OE: 3.604.
+- Referencias en catálogo: 3.583 SKUs.
+- Números OE únicos: 5.304.
+- Referencias con número OE: 3,583.
 - Atención: español, inglés y chino.
 - Página de empresa: https://aultraparts.com/nosotros/
 - Programa mayorista: https://aultraparts.com/mayoristas/

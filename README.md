@@ -9,8 +9,8 @@ index.html            入口（由 AULTRA-B2B站-Apple版.html 改名，GitHub P
 .nojekyll             阻止 GitHub 的 Jekyll 处理，避免以下划线开头的路径被忽略
 assets/css/site.css
 assets/js/site.js     全部交互与 6 语言词典
-productos/            10 条线 / 3,859 个静态产品页（由 CRM 导出生成）
-assets/js/catalog-data.js   10 个系统 / 3,859 条 CRM 目录数据 / 适配索引
+productos/            10 条线 / 3,583 个静态产品页（由 CRM 导出生成）
+assets/js/catalog-data.js   10 个系统 / 3,583 条 CRM 目录数据 / 适配索引
 assets/images/        Logo、头像、三张 banner（banner 在 images/banner）
 ```
 

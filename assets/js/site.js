@@ -15,7 +15,7 @@ const I18N = {
     'hero.cap':'Consolidación de carga · Guangzhou → Manzanillo / Callao / San Antonio',
     'hero.drag':'Arrastra para girar','hero.cap1':'Almacén Guangzhou · 10 líneas en stock','hero.cap2':'Carga consolidada · Guangzhou → Manzanillo / Callao','hero.cap3':'Control de referencias · OE y códigos cruzados',
     'home.feat':'Referencias destacadas',
-    'stat.1':'Líneas de producto','path.veh':'Por vehículo','path.veh.sub':'Marca, modelo y año: busca candidatos y confirma por OE/VIN.','path.cat':'Por sistema','path.cat.sub':'Diez líneas, 3.859 referencias con ficha técnica.','path.list':'Tengo una lista','path.list.sub':'Sube Excel o pega números OE y recibe precio FOB.','path.go':'Entrar','q.steps.title':'Cómo funciona','q.steps.1':'Revisamos referencias y cantidades.','q.steps.2':'Confirmamos ajuste, MOQ y precio FOB.','q.steps.3':'Recibes PI y fecha de salida.','q.steps.list':'¿Tienes una lista? Súbela aquí','stat.2':'Referencias','stat.3':'Países atendidos','stat.4':'MOQ desde (pzs)',
+    'stat.1':'Líneas de producto','path.veh':'Por vehículo','path.veh.sub':'Marca, modelo y año: busca candidatos y confirma por OE/VIN.','path.cat':'Por sistema','path.cat.sub':'Diez líneas, 3.583 referencias con ficha técnica.','path.list':'Tengo una lista','path.list.sub':'Sube Excel o pega números OE y recibe precio FOB.','path.go':'Entrar','q.steps.title':'Cómo funciona','q.steps.1':'Revisamos referencias y cantidades.','q.steps.2':'Confirmamos ajuste, MOQ y precio FOB.','q.steps.3':'Recibes PI y fecha de salida.','q.steps.list':'¿Tienes una lista? Súbela aquí','stat.2':'Referencias','stat.3':'Países atendidos','stat.4':'MOQ desde (pzs)',
     'cat.title':'Líneas de producto','cat.sub':'Diez líneas de producto, una sola ficha técnica y un solo interlocutor comercial.','cat.count':'referencias','cat.explore':'Ver categoría',
     'cat.all':'Todas las líneas',
     'proc.title':'Cómo trabajamos','proc.sub':'De la lista de referencias al contenedor, con cuatro puntos de control.','proc.more':'',
@@ -128,7 +128,7 @@ const I18N = {
     'hero.cap':'Consolidated loading · Guangzhou → Manzanillo / Callao / San Antonio',
     'hero.drag':'Drag to rotate','hero.cap1':'Guangzhou warehouse · 10 lines in stock','hero.cap2':'Consolidated loading · Guangzhou → Manzanillo / Callao','hero.cap3':'Reference control · OE and cross codes verified',
     'home.feat':'Featured references',
-    'stat.1':'Product lines','path.veh':'By vehicle','path.veh.sub':'Make, model and year: find candidates and confirm by OE/VIN.','path.cat':'By system','path.cat.sub':'Ten lines, 3,859 references with data sheets.','path.list':'I have a list','path.list.sub':'Upload Excel or paste OE numbers, get FOB price.','path.go':'Open','q.steps.title':'How it works','q.steps.1':'We review references and quantities.','q.steps.2':'We confirm fitment, MOQ and FOB price.','q.steps.3':'You receive PI and shipping date.','q.steps.list':'Have a list? Upload it here','stat.2':'References','stat.3':'Countries served','stat.4':'MOQ from (pcs)',
+    'stat.1':'Product lines','path.veh':'By vehicle','path.veh.sub':'Make, model and year: find candidates and confirm by OE/VIN.','path.cat':'By system','path.cat.sub':'Ten lines, 3,583 references with data sheets.','path.list':'I have a list','path.list.sub':'Upload Excel or paste OE numbers, get FOB price.','path.go':'Open','q.steps.title':'How it works','q.steps.1':'We review references and quantities.','q.steps.2':'We confirm fitment, MOQ and FOB price.','q.steps.3':'You receive PI and shipping date.','q.steps.list':'Have a list? Upload it here','stat.2':'References','stat.3':'Countries served','stat.4':'MOQ from (pcs)',
     'cat.title':'Product lines','cat.sub':'Ten product lines, one data sheet and one commercial contact.','cat.count':'references','cat.explore':'Explore now',
     'cat.all':'All lines',
     'proc.title':'How we work','proc.sub':'From reference list to container, with four control points.','proc.more':'',
@@ -241,7 +241,7 @@ const I18N = {
     'hero.cap':'拼柜出运 · 广州 → 曼萨尼约 / 卡亚俄 / 圣安东尼奥',
     'hero.drag':'拖拽旋转','hero.cap1':'广州仓 · 十大产品线常备库存','hero.cap2':'拼柜出运 · 广州 → 曼萨尼约 / 卡亚俄','hero.cap3':'型号核对 · OE 号与交叉号逐条比对',
     'home.feat':'精选型号',
-    'stat.1':'产品线','path.veh':'按车型选件','path.veh.sub':'品牌、车型、年款：查找候选，再用 OE 号或 VIN 确认。','path.cat':'按系统浏览','path.cat.sub':'十大产品线，3,859 个型号带技术参数。','path.list':'我有清单','path.list.sub':'上传 Excel 或粘贴 OE 号，直接拿 FOB 价。','path.go':'进入','q.steps.title':'流程','q.steps.1':'核对型号与数量。','q.steps.2':'确认适配、起订量与 FOB 价。','q.steps.3':'收到 PI 与船期。','q.steps.list':'已有清单？直接上传','stat.2':'型号','stat.3':'服务国家','stat.4':'起订量（件）',
+    'stat.1':'产品线','path.veh':'按车型选件','path.veh.sub':'品牌、车型、年款：查找候选，再用 OE 号或 VIN 确认。','path.cat':'按系统浏览','path.cat.sub':'十大产品线，3,583 个型号带技术参数。','path.list':'我有清单','path.list.sub':'上传 Excel 或粘贴 OE 号，直接拿 FOB 价。','path.go':'进入','q.steps.title':'流程','q.steps.1':'核对型号与数量。','q.steps.2':'确认适配、起订量与 FOB 价。','q.steps.3':'收到 PI 与船期。','q.steps.list':'已有清单？直接上传','stat.2':'型号','stat.3':'服务国家','stat.4':'起订量（件）',
     'cat.title':'产品线','cat.sub':'十大产品线，一份技术参数表，一个对接人。','cat.count':'个型号','cat.explore':'查看类目',
     'cat.all':'全部类目',
     'proc.title':'我们怎么做','proc.sub':'从参考号清单到装柜，四个控制节点。','proc.more':'',
@@ -675,7 +675,7 @@ I18N.ru = Object.assign({}, I18N.en, {
 const RU_EN = {
   "Company · Guangzhou, China · since 2015":"Компания · Гуанчжоу, Китай · с 2015 года",
   "We do not sell boxes. We deliver the reference that fits.":"Мы не продаём коробки. Мы поставляем ту позицию, которая подходит.",
-  "AULTRA started in 2015 as an export desk in Guangzhou. Today we run ten product lines, 3,859 references in the catalogue and more than 5,300 OE numbers, plus a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.":"AULTRA началась в 2015 году как экспортный офис в Гуанчжоу. Сегодня это десять товарных линеек, 3 859 позиций в каталоге и более 5 300 номеров OE, а также участок прессования с пооперационным контролем размеров, поставки дистрибьюторам в 80 странах.",
+  "AULTRA started in 2015 as an export desk in Guangzhou. Today we run ten product lines, 3,583 references in the catalogue and more than 5,300 OE numbers, plus a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.":"AULTRA началась в 2015 году как экспортный офис в Гуанчжоу. Сегодня это десять товарных линеек, 3 859 позиций в каталоге и более 5 300 номеров OE, а также участок прессования с пооперационным контролем размеров, поставки дистрибьюторам в 80 странах.",
   "Talk to sales":"Связаться с продажами",
   "Where we come from":"Откуда мы",
   "What we do for you":"Что мы делаем для вас",
@@ -759,7 +759,7 @@ const RU_EN = {
   "Factory price":"Заводская цена",
   "From Guangdong, no middle layer in the chain.":"Из Гуандуна, без посредников в цепочке.",
   "We started with two lines and a notebook of OE numbers. Our first customers were workshops that needed one specific brake pad, not a 4,000-page catalogue. That habit stayed: the number first, the product second.":"Начали с двух линеек и блокнота с номерами OE. Первыми клиентами были мастерские, которым нужна была конкретная тормозная колодка, а не каталог на 4 000 страниц. Привычка осталась: сначала номер, потом товар.",
-  "Today it is ten lines, with 3,859 references in the catalogue and more than 5,300 OE numbers, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.":"Сегодня это десять линеек, 3 859 позиций в каталоге и более 5 300 номеров OE, но логика та же. У каждого товара на сайте — оригинальный OE, эквиваленты и таблица применяемости. Если не можем доказать посадку, не публикуем.",
+  "Today it is ten lines, with 3,583 references in the catalogue and more than 5,300 OE numbers, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.":"Сегодня это десять линеек, 3 859 позиций в каталоге и более 5 300 номеров OE, но логика та же. У каждого товара на сайте — оригинальный OE, эквиваленты и таблица применяемости. Если не можем доказать посадку, не публикуем.",
   "What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell where every suspension mount batch is measured before shipping.":"Отличие от «каталога с фото»: выборочный размерный контроль, функциональные испытания на стенде и участок прессования, где каждая партия опор подвески измеряется перед отгрузкой.",
 };
 
@@ -1047,7 +1047,7 @@ function pageHome(){
   <section class="statband">
     <div class="wrap">
       <div class="statrow">
-        ${stat('10', 'stat.1', 0)}${stat('3.859', 'stat.2', 1)}${stat('80', 'stat.3', 2)}${stat('30', 'stat.4', 3)}
+        ${stat('10', 'stat.1', 0)}${stat('3.583', 'stat.2', 1)}${stat('80', 'stat.3', 2)}${stat('30', 'stat.4', 3)}
       </div>
     </div>
   </section>
@@ -1604,20 +1604,20 @@ function pageAbout(){
       <div class="abtwo-txt">
       <p class="kicker" style="color:#8ea8cf;margin:0 0 14px">${L(['Compañía · Guangzhou, China · desde 2015','Company · Guangzhou, China · since 2015','公司 · 中国广州 · 2015 年至今'])}</p>
       <h2 style="font-family:var(--f-d);font-size:clamp(30px,3.4vw,44px);line-height:1.16;margin:0 0 18px;max-width:24ch;font-weight:600">${L(['No vendemos cajas. Entregamos la referencia que encaja.','We do not sell boxes. We deliver the reference that fits.','我们卖的不是箱子，是装得上的那个型号。'])}</h2>
-      <p style="max-width:62ch;font-size:16px;line-height:1.7;color:#c8d4e6;margin:0">${L(['AULTRA empezó en 2015 como una oficina de exportación en Guangzhou. Hoy operamos diez líneas de producto, 3.859 referencias en catálogo y más de 5.300 números OE, con una célula de prensado con control dimensional por lote, atendiendo distribuidores en 80 países de todo el mundo.','AULTRA started in 2015 as an export desk in Guangzhou. Today we run ten product lines, 3,859 references in the catalogue and more than 5,300 OE numbers, plus a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.','AULTRA 2015 年在广州从一间出口办公室起步。今天运营十大产品线、3,859 个目录型号和 5,300 多个 OE 交叉号，以及一条逐批管控尺寸的压装线，服务全球 80 个国家的经销商。'])}</p>
+      <p style="max-width:62ch;font-size:16px;line-height:1.7;color:#c8d4e6;margin:0">${L(['AULTRA empezó en 2015 como una oficina de exportación en Guangzhou. Hoy operamos diez líneas de producto, 3.583 referencias en catálogo y más de 5.300 números OE, con una célula de prensado con control dimensional por lote, atendiendo distribuidores en 80 países de todo el mundo.','AULTRA started in 2015 as an export desk in Guangzhou. Today we run ten product lines, 3,583 references in the catalogue and more than 5,300 OE numbers, plus a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.','AULTRA 2015 年在广州从一间出口办公室起步。今天运营十大产品线、3,583 个目录型号和 5,300 多个 OE 交叉号，以及一条逐批管控尺寸的压装线，服务全球 80 个国家的经销商。'])}</p>
       <div class="btns" style="margin-top:28px"><a class="btn-primary" href="#/catalogo">${t('hero.cta1')}</a><a class="btn-line" href="#/contacto" style="border-color:rgba(255,255,255,.34);color:#fff">${L(['Hablar con ventas','Talk to sales','联系销售'])}</a></div>
       </div>
     </div>
   </section>
   <section class="band" style="padding-top:0">
     <div class="wrap">
-      <div class="statrow" style="margin-top:34px">${s2('11','ab.stat1')}${s2('3.859','ab.stat2')}${s2('180','ab.stat3')}${s2('80','ab.stat4')}</div>
+      <div class="statrow" style="margin-top:34px">${s2('11','ab.stat1')}${s2('3.583','ab.stat2')}${s2('180','ab.stat3')}${s2('80','ab.stat4')}</div>
       <div class="two-col" style="margin-top:44px;align-items:start">
         <div>
           <h3 class="sec-title" style="font-size:26px;text-align:left;margin:0 0 16px">${L(['De dónde venimos','Where we come from','从哪来'])}</h3>
           ${[
             ['Empezamos con dos líneas y una libreta de números OE. Los primeros clientes eran talleres que necesitaban una pastilla de freno concreta, no un catálogo de 4.000 páginas. Ese hábito se quedó: primero el número, después el producto.','We started with two lines and a notebook of OE numbers. Our first customers were workshops that needed one specific brake pad, not a 4,000-page catalogue. That habit stayed: the number first, the product second.','起步只有两个类目和一本 OE 号码簿。第一批客户是要某一款刹车片的修理厂，不是要 4,000 页目录。这个习惯留到今天：先对号，再谈货。'],
-            ['Hoy son diez líneas, con 3.859 referencias en catálogo y más de 5.300 números OE, pero la lógica no cambió. Cada producto del sitio lleva su OE original, sus equivalentes y la tabla de aplicación. Si no podemos demostrar que encaja, no lo publicamos.','Today it is ten lines, with 3,859 references in the catalogue and more than 5,300 OE numbers, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.','今天是十大产品线、3,859 个目录型号和 5,300 多个 OE 交叉号，逻辑没变。站内每个产品都带原厂 OE、等效号和适配表。证明不了装得上，就不上架。'],
+            ['Hoy son diez líneas, con 3.583 referencias en catálogo y más de 5.300 números OE, pero la lógica no cambió. Cada producto del sitio lleva su OE original, sus equivalentes y la tabla de aplicación. Si no podemos demostrar que encaja, no lo publicamos.','Today it is ten lines, with 3,583 references in the catalogue and more than 5,300 OE numbers, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.','今天是十大产品线、3,583 个目录型号和 5,300 多个 OE 交叉号，逻辑没变。站内每个产品都带原厂 OE、等效号和适配表。证明不了装得上，就不上架。'],
             ['Lo que nos diferencia de un catálogo de fotos: inspección dimensional por muestreo, prueba funcional en banco y una célula de prensado donde cada lote de soporte de suspensión se mide antes de salir.','What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell where every suspension mount batch is measured before shipping.','和“图片目录”的区别在这里：抽样尺寸检验、台架功能测试，还有那条压装线——每批悬架轴承座出货前都要量。']
           ].map(p=>`<p style="margin:0 0 14px;font-size:15px;line-height:1.75;color:#3a3a3c;max-width:52ch">${L(p)}</p>`).join('')}
         </div>
@@ -2280,7 +2280,7 @@ function render(){
 
   const TITLES = {
     '/': ['AULTRA · Autopartes y repuestos para 80 países', 'AULTRA · Auto parts and spares for 80 countries', 'AULTRA · 汽配出口 80 国', 'AULTRA · Автозапчасти для 80 стран'],
-    '/catalogo': ['Catálogo de autopartes · 3.859 referencias · AULTRA', 'Catalogue · 3,859 references · AULTRA', '产品目录 · 3,859 个型号 · AULTRA', 'Каталог автозапчастей · 3 859 позиции · AULTRA'],
+    '/catalogo': ['Catálogo de autopartes · 3.583 referencias · AULTRA', 'Catalogue · 3,583 references · AULTRA', '产品目录 · 3,583 个型号 · AULTRA', 'Каталог автозапчастей · 3 859 позиции · AULTRA'],
     '/vehiculo': ['Selección por vehículo · AULTRA', 'Vehicle finder · AULTRA', '按车型选型 · AULTRA', 'Подбор по автомобилю · AULTRA'],
     '/cotizacion': ['Solicitar cotización FOB · AULTRA', 'Request an FOB quote · AULTRA', '获取 FOB 报价 · AULTRA', 'Запрос цены FOB · AULTRA'],
     '/lista': ['Cotizar lista de referencias · AULTRA', 'Quote a reference list · AULTRA', '清单询价 · AULTRA', 'Просчёт по списку позиций · AULTRA'],

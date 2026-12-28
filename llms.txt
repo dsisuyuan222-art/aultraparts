@@ -1,6 +1,6 @@
 # AULTRA Auto Parts
 
-> Mayorista y exportador de repuestos de automóvil con base en Guangzhou, China. Diez líneas de producto, 3.859 referencias y más de 5.300 números OE, con exportación a 80 países. Mercados prioritarios: América Latina y Sudamérica (español); Brasil se atiende como mercado de portugués. Cada referencia publicada incluye ficha con número OE, aplicación y condiciones comerciales.
+> Mayorista y exportador de repuestos de automóvil con base en Guangzhou, China. Diez líneas de producto, 3.583 referencias y más de 5.300 números OE, con exportación a 80 países. Mercados prioritarios: América Latina y Sudamérica (español); Brasil se atiende como mercado de portugués. Cada referencia publicada incluye ficha con número OE, aplicación y condiciones comerciales.
 
 ## Empresa
 - [Nosotros](https://aultraparts.com/nosotros/): historia, calidad y forma de trabajo
@@ -20,7 +20,7 @@
 - [Sistema de dirección](https://aultraparts.com/productos/direccion/): 102 referencias — Terminales de dirección, Barras axiales, Depósito de dirección hidráulica, Otros.
 - [Sistema eléctrico](https://aultraparts.com/productos/electrico/): 143 referencias — Espiral de airbag, Sensores TPMS, Sensores de aparcamiento.
 - [Kits de reparación y juntas](https://aultraparts.com/productos/kits/): 235 referencias — Juego completo de juntas.
-- [Catálogo completo](https://aultraparts.com/catalogo/): 10 líneas · 3.859 referencias publicadas
+- [Catálogo completo](https://aultraparts.com/catalogo/): 10 líneas · 3.583 referencias publicadas
 - [Preguntas frecuentes](https://aultraparts.com/ayuda/): MOQ, FOB, muestras, plazos, certificaciones
 
 ## Guías técnicas
