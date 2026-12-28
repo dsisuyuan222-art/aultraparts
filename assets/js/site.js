@@ -1014,7 +1014,7 @@ function pageHome(){
   <section class="hero" id="hero">
     <div class="hero-slides">
       <div class="hslide on" data-hs="0">
-        <img class="hs-img" src="assets/images/banner/b1-factory-20261223.jpg" alt="Planta de producción AULTRA en Guangzhou" loading="eager" fetchpriority="high">
+        <img class="hs-img" src="assets/images/banner/b1-factory-20261228.webp" alt="Planta de producción AULTRA en Guangzhou" loading="eager" fetchpriority="high">
         <div class="hs-veil" aria-hidden="true"></div>
         ${hsCopy('hero.kicker','hero.h1a','hero.h1em','hero.h1b','hero.sub','hero.cta1','hero.cta2','/catalogo/','#/cotizacion')}
       </div>
