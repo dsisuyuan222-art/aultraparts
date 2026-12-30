@@ -564,7 +564,7 @@ const SALES = {
   name:'Vivian', wa:'+86 191 2053 0458', waRaw:'8619120530458', email:'david@aultra-parts.com',
   team:[
     { id:'vivian', name:'Vivian', wa:'+86 191 2053 0458', waRaw:'8619120530458', mail:'vivian@aultra-parts.com', photo:'assets/images/7017f74daec09a6ee9a4.jpg' },
-    { id:'david', name:'David', wa:'+86 159 9249 7917', waRaw:'8615992497917', mail:'david@aultra-parts.com', photo:'assets/images/david-avatar.jpg' }
+    { id:'david', name:'David', wa:'+86 131 4376 0763', waRaw:'8613143760763', mail:'david@aultra-parts.com', photo:'assets/images/david-avatar.jpg' }
   ]
 };
 
@@ -574,7 +574,7 @@ const TEAM = [
     role:{ es:'Cuentas internacionales. Suspensión, frenos y verificación de referencias cruzadas.',
            en:'International accounts. Suspension, brakes and cross-reference checking.',
            ru:'Международные клиенты. Подвеска, тормоза и сверка кросс-номеров.' } },
-  { id:'david', name:'David', photo:'assets/images/david-avatar.jpg', waRaw:'8615992497917',
+  { id:'david', name:'David', photo:'assets/images/david-avatar.jpg', waRaw:'8613143760763',
     role:{ es:'Cotizaciones y listas de referencias. Motor, encendido y sensores.',
            en:'Quotes and reference lists. Engine, ignition and sensors.',
            ru:'Просчёты и списки позиций. Двигатель, зажигание и датчики.' } }
