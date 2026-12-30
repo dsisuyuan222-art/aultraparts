@@ -1104,7 +1104,7 @@ function pageHome(){
         <p class="sec-sub">${t('wy.sub')}</p>
       </div>
       <div class="why-grid">
-        ${[['assets/images/why-parts-display-20261223.jpg','1','Exhibición de discos, campanas y mazas de freno AULTRA'],['assets/images/why-coverage-20261230.jpg','2','Cables de encendido, pastillas de freno, sensor de oxígeno e inyector AULTRA'],['assets/images/why-fitment-20261230.jpg','3','Brazo de control, rótula, enlace estabilizador y terminal de dirección AULTRA'],['assets/images/why-press-control-20261223.jpg','4','Operario de prensa con control dimensional por lote']].map(([src,n,alt])=>`
+        ${[['assets/images/why-parts-display-20261223.jpg','1','Exhibición de discos, campanas y mazas de freno AULTRA'],['assets/images/why-company-office-20261230.jpg','2','Oficina y recepción de Guangzhou Honor Technology Co., Ltd. en Guangzhou'],['assets/images/why-company-facade-20261230.jpg','3','Fachada de Guangzhou Honor Technology Co., Ltd. en Guangzhou'],['assets/images/why-press-control-20261223.jpg','4','Operario de prensa con control dimensional por lote']].map(([src,n,alt])=>`
           <div class="wcard">
             <figure><img src="${src}" alt="${esc(alt)}" loading="lazy"></figure>
             <div class="wb"><h3>${t('wy'+n+'t')}</h3><p>${t('wy'+n+'d')}</p></div>
