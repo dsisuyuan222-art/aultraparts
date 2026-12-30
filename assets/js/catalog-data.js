@@ -563,18 +563,20 @@ const VEH = (function(){
 const SALES = {
   name:'Vivian', wa:'+86 191 2053 0458', waRaw:'8619120530458', email:'david@aultra-parts.com',
   team:[
-    { id:'vivian', name:'Vivian', wa:'+86 191 2053 0458', waRaw:'8619120530458', mail:'vivian@aultra-parts.com', photo:'assets/images/7017f74daec09a6ee9a4.jpg' },
-    { id:'david', name:'David', wa:'+86 131 4376 0763', waRaw:'8613143760763', mail:'david@aultra-parts.com', photo:'assets/images/david-avatar.jpg' }
+    { id:'vivian', name:'Vivian', title:{es:'Gerente de ventas',en:'Sales Manager',zh:'销售经理',ru:'Менеджер по продажам',fr:'Responsable des ventes',ar:'مديرة المبيعات'}, wa:'+86 191 2053 0458', waRaw:'8619120530458', mail:'vivian@aultra-parts.com', photo:'assets/images/7017f74daec09a6ee9a4.jpg' },
+    { id:'david', name:'David', title:{es:'CEO',en:'CEO',zh:'CEO',ru:'CEO',fr:'CEO',ar:'الرئيس التنفيذي'}, wa:'+86 131 4376 0763', waRaw:'8613143760763', mail:'david@aultra-parts.com', photo:'assets/images/david-avatar.jpg' }
   ]
 };
 
 /* 销售团队（占位，姓名/头像/号码按实际替换；assets/team 下同名图替换即可） */
 const TEAM = [
   { id:'vivian', name:'Vivian', photo:'assets/images/7017f74daec09a6ee9a4.jpg', waRaw:'8619120530458',
+    title:{ es:'Gerente de ventas', en:'Sales Manager', zh:'销售经理', ru:'Менеджер по продажам', fr:'Responsable des ventes', ar:'مديرة المبيعات' },
     role:{ es:'Cuentas internacionales. Suspensión, frenos y verificación de referencias cruzadas.',
            en:'International accounts. Suspension, brakes and cross-reference checking.',
            ru:'Международные клиенты. Подвеска, тормоза и сверка кросс-номеров.' } },
   { id:'david', name:'David', photo:'assets/images/david-avatar.jpg', waRaw:'8613143760763',
+    title:{ es:'CEO', en:'CEO', zh:'CEO', ru:'CEO', fr:'CEO', ar:'الرئيس التنفيذي' },
     role:{ es:'Cotizaciones y listas de referencias. Motor, encendido y sensores.',
            en:'Quotes and reference lists. Engine, ignition and sensors.',
            ru:'Просчёты и списки позиций. Двигатель, зажигание и датчики.' } }

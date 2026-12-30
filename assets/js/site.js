@@ -1142,7 +1142,7 @@ function pageHome(){
         <div class="tm">
           <div class="tm-ph"><span class="tm-in">${m.name.split(' ').map(w=>w[0]).join('')}</span><img src="${m.photo}" alt="${esc(m.name)}" loading="lazy" onerror="imgFallback(this)"></div>
           <div class="tm-info">
-          <div class="tm-name">${esc(m.name)}</div>
+          <div class="tm-name">${esc(m.name)}<span style="font-size:12px;font-weight:600;color:var(--brand);margin-left:8px;letter-spacing:0">${esc((m.title||{})[state.lang] || (m.title||{}).es || "")}</span></div>
           <div class="tm-role">${esc(m.role[state.lang] || m.role.es)}</div>
           <div class="tm-btns">
             <a class="tm-a tm-wa" href="https://wa.me/${m.waRaw}?text=${encodeURIComponent(t('team.greet'))}" target="_blank" rel="noopener">
@@ -2179,7 +2179,7 @@ function pageList(){
             <h4>${L3('Contacto directo','Talk to a human','直接找人')}</h4>
             ${SALES.team.map(a=>`<a class="pc-card" href="https://wa.me/${a.waRaw}" target="_blank" rel="noopener">
               <img src="${a.photo}" alt="${a.name}">
-              <div><b>${a.name}</b><span>${t('sales.role')}</span><em>WhatsApp ${a.wa}</em></div></a>`).join('')}
+              <div><b>${a.name}</b><span>${esc((a.title||{})[state.lang] || (a.title||{}).es || t('sales.role'))}</span><em>WhatsApp ${a.wa}</em></div></a>`).join('')}
             <a class="sec-link" href="mailto:david@aultra-parts.com" style="display:inline-block;margin-top:12px">david@aultra-parts.com</a>
           </div>
         </div>
@@ -2192,7 +2192,7 @@ function pageContact(){
   const L3 = T3;
   const card = (a) => `<a class="pc-card" href="https://wa.me/${a.waRaw}" target="_blank" rel="noopener">
       <img src="${a.photo}" alt="${a.name}">
-      <div><b>${a.name}</b><span>${t('sales.role')}</span><em>WhatsApp ${a.wa}</em></div>
+      <div><b>${a.name}</b><span>${esc((a.title||{})[state.lang] || (a.title||{}).es || t('sales.role'))}</span><em>WhatsApp ${a.wa}</em></div>
     </a>`;
   return `<section class="band" style="padding-top:40px">
     <div class="wrap">
