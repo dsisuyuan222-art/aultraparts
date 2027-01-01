@@ -385,7 +385,7 @@ I18N.ru = Object.assign({}, I18N.en, {
   'hero.cap':'Консолидация груза · Гуанчжоу → Мансанильо / Кальяо / Сан-Антонио',
   'hero.drag':'Потяните, чтобы повернуть','hero.cap1':'Склад Гуанчжоу · 10 линеек в наличии','hero.cap2':'Консолидированный груз · Гуанчжоу → Мансанильо / Кальяо','hero.cap3':'Контроль позиций · OE и кросс-коды проверены',
   'home.feat':'Избранные позиции',
-  'stat.1':'Товарные линейки','path.veh':'По автомобилю','path.veh.sub':'Марка, модель, год: подберите кандидатов и подтвердите по OE/VIN.','path.cat':'По системе','path.cat.sub':'Десять линеек, 3 859 позиций с техлистом.','path.list':'У меня есть список','path.list.sub':'Загрузите Excel или вставьте номера OE — получите цену FOB.','path.go':'Перейти','q.steps.title':'Как это работает','q.steps.1':'Проверяем позиции и количества.','q.steps.2':'Подтверждаем применяемость, MOQ и цену FOB.','q.steps.3':'Вы получаете PI и дату отгрузки.','q.steps.list':'Есть список? Загрузите здесь','stat.2':'Позиции','stat.3':'Стран поставок','stat.4':'MOQ от (шт)',
+  'stat.1':'Товарные линейки','path.veh':'По автомобилю','path.veh.sub':'Марка, модель, год: подберите кандидатов и подтвердите по OE/VIN.','path.cat':'По системе','path.cat.sub':'Десять линеек, 3 583 позиций с техлистом.','path.list':'У меня есть список','path.list.sub':'Загрузите Excel или вставьте номера OE — получите цену FOB.','path.go':'Перейти','q.steps.title':'Как это работает','q.steps.1':'Проверяем позиции и количества.','q.steps.2':'Подтверждаем применяемость, MOQ и цену FOB.','q.steps.3':'Вы получаете PI и дату отгрузки.','q.steps.list':'Есть список? Загрузите здесь','stat.2':'Позиции','stat.3':'Стран поставок','stat.4':'MOQ от (шт)',
   'cat.title':'Товарные линейки','cat.sub':'Десять товарных линеек, один техлист и один коммерческий контакт.','cat.count':'позиций','cat.explore':'Перейти в раздел',
   'cat.all':'Все линейки',
   'proc.title':'Как мы работаем','proc.sub':'От списка позиций до контейнера — четыре контрольные точки.','proc.more':'',
@@ -675,7 +675,7 @@ I18N.ru = Object.assign({}, I18N.en, {
 const RU_EN = {
   "Company · Guangzhou, China · since 2015":"Компания · Гуанчжоу, Китай · с 2015 года",
   "We do not sell boxes. We deliver the reference that fits.":"Мы не продаём коробки. Мы поставляем ту позицию, которая подходит.",
-  "AULTRA started in 2015 as an export desk in Guangzhou. Today we run ten product lines, 3,583 references in the catalogue and more than 5,300 OE numbers, plus a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.":"AULTRA началась в 2015 году как экспортный офис в Гуанчжоу. Сегодня это десять товарных линеек, 3 859 позиций в каталоге и более 5 300 номеров OE, а также участок прессования с пооперационным контролем размеров, поставки дистрибьюторам в 80 странах.",
+  "AULTRA started in 2015 as an export desk in Guangzhou. Today we run ten product lines, 3,583 references in the catalogue and more than 5,300 OE numbers, plus a press cell with per-batch dimensional control, serving distributors in 80 countries worldwide.":"AULTRA началась в 2015 году как экспортный офис в Гуанчжоу. Сегодня это десять товарных линеек, 3 583 позиций в каталоге и более 5 300 номеров OE, а также участок прессования с пооперационным контролем размеров, поставки дистрибьюторам в 80 странах.",
   "Talk to sales":"Связаться с продажами",
   "Where we come from":"Откуда мы",
   "What we do for you":"Что мы делаем для вас",
@@ -759,7 +759,7 @@ const RU_EN = {
   "Factory price":"Заводская цена",
   "From Guangdong, no middle layer in the chain.":"Из Гуандуна, без посредников в цепочке.",
   "We started with two lines and a notebook of OE numbers. Our first customers were workshops that needed one specific brake pad, not a 4,000-page catalogue. That habit stayed: the number first, the product second.":"Начали с двух линеек и блокнота с номерами OE. Первыми клиентами были мастерские, которым нужна была конкретная тормозная колодка, а не каталог на 4 000 страниц. Привычка осталась: сначала номер, потом товар.",
-  "Today it is ten lines, with 3,583 references in the catalogue and more than 5,300 OE numbers, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.":"Сегодня это десять линеек, 3 859 позиций в каталоге и более 5 300 номеров OE, но логика та же. У каждого товара на сайте — оригинальный OE, эквиваленты и таблица применяемости. Если не можем доказать посадку, не публикуем.",
+  "Today it is ten lines, with 3,583 references in the catalogue and more than 5,300 OE numbers, but the logic has not changed. Every product on the site carries its original OE, its equivalents and the application table. If we cannot prove it fits, we do not publish it.":"Сегодня это десять линеек, 3 583 позиций в каталоге и более 5 300 номеров OE, но логика та же. У каждого товара на сайте — оригинальный OE, эквиваленты и таблица применяемости. Если не можем доказать посадку, не публикуем.",
   "What sets us apart from a photo catalogue: sampled dimensional inspection, bench functional testing and a press cell where every suspension mount batch is measured before shipping.":"Отличие от «каталога с фото»: выборочный размерный контроль, функциональные испытания на стенде и участок прессования, где каждая партия опор подвески измеряется перед отгрузкой.",
 };
 
@@ -880,7 +880,10 @@ function fitMatch(p, veh){
 }
 
 /* 适配索引：从 PRODUCTS 汇总 品牌 → 车型 → 年款区间（仅统计真实适配记录） */
-const FIT_INDEX = (() => {
+let FIT_INDEX = { makes: [] };
+/* 适配索引：从 PRODUCTS 汇总 品牌 → 车型 → 年款区间（仅统计真实适配记录），产品数据按需加载后构建 */
+function buildFitIndex(){
+
   const map = new Map();
   PRODUCTS.forEach(p => (p.fits || []).forEach(f => {
     if(!f || !f[0] || !f[1] || /^oe/i.test(f[1])) return;
@@ -899,8 +902,8 @@ const FIT_INDEX = (() => {
     models: [...mm.entries()].map(([m, v]) => ({ name: m, y0: v.y0 === 9999 ? 0 : v.y0, y1: v.y1, n: v.n }))
       .sort((a, b) => a.name.localeCompare(b.name))
   })).sort((a, b) => a.name.localeCompare(b.name));
-  return { makes };
-})();
+  FIT_INDEX = { makes };
+}
 
 function yearRange(mk, md){
   const m = FIT_INDEX.makes.find(x => x.name === mk);
@@ -1081,7 +1084,7 @@ function pageHome(){
       </div>
       <div class="catlist">
         ${CATS.map(c => {
-          const n = PRODUCTS.filter(p=>p.cat===c.id).length;
+          const n = CAT_COUNTS[c.id] || 0;
           const subs = (SUBCATS[c.id] || []).map(s => s[state.lang] || s.es).join(', ');
           return `<article class="cblock">
             <a class="cb-photo" href="${catPageHref(c.id)}"><img ${imgAttrs('assets/cats/'+c.id, cname(c), false)}></a>
@@ -2272,15 +2275,48 @@ function emptySuccess(){
 }
 
 /* ================= router ================= */
+/* Product-level dataset is fetched only for routes that actually need it. */
+let catalogProductsPromise = null;
+function loadCatalogProducts(){
+  if(window.__catalogProductsReady) return Promise.resolve();
+  if(catalogProductsPromise) return catalogProductsPromise;
+  catalogProductsPromise = new Promise(function(resolve, reject){
+    const script = document.createElement('script');
+    script.src = '/assets/js/catalog-products.js?v=20270101';
+    script.async = true;
+    script.onload = function(){
+      window.__catalogProductsReady = true;
+      buildFitIndex();
+      resolve();
+    };
+    script.onerror = function(){
+      catalogProductsPromise = null;
+      script.remove();
+      reject(new Error('catalog-products load failed'));
+    };
+    document.head.appendChild(script);
+  });
+  return catalogProductsPromise;
+}
+
 function render(){
   const hash = location.hash.replace('#','') || '/';
   const [path, qs] = hash.split('?');
+  const needsCatalog = path === '/catalogo' || path.startsWith('/producto/') || path === '/vehiculo' || path === '/cotizacion';
+  if(needsCatalog && !window.__catalogProductsReady){
+    loadCatalogProducts().then(render).catch(function(err){
+      console.error(err);
+      const v = document.getElementById('view');
+      if(v) v.innerHTML = '<section class="band"><div class="wrap"><div class="empty">No se pudo cargar el catálogo. Recarga la página.</div></div></section>';
+    });
+    return;
+  }
   const view = document.getElementById('view');
   if(hash !== window.__lastHash){ window.__lastHash = hash; window.scrollTo({top:0}); }
 
   const TITLES = {
     '/': ['AULTRA · Autopartes y repuestos para 80 países', 'AULTRA · Auto parts and spares for 80 countries', 'AULTRA · 汽配出口 80 国', 'AULTRA · Автозапчасти для 80 стран'],
-    '/catalogo': ['Catálogo de autopartes · 3.583 referencias · AULTRA', 'Catalogue · 3,583 references · AULTRA', '产品目录 · 3,583 个型号 · AULTRA', 'Каталог автозапчастей · 3 859 позиции · AULTRA'],
+    '/catalogo': ['Catálogo de autopartes · 3.583 referencias · AULTRA', 'Catalogue · 3,583 references · AULTRA', '产品目录 · 3,583 个型号 · AULTRA', 'Каталог автозапчастей · 3 583 позиции · AULTRA'],
     '/vehiculo': ['Selección por vehículo · AULTRA', 'Vehicle finder · AULTRA', '按车型选型 · AULTRA', 'Подбор по автомобилю · AULTRA'],
     '/cotizacion': ['Solicitar cotización FOB · AULTRA', 'Request an FOB quote · AULTRA', '获取 FOB 报价 · AULTRA', 'Запрос цены FOB · AULTRA'],
     '/lista': ['Cotizar lista de referencias · AULTRA', 'Quote a reference list · AULTRA', '清单询价 · AULTRA', 'Просчёт по списку позиций · AULTRA'],
@@ -2732,7 +2768,7 @@ function buildMega(){
   const subs = document.getElementById('megaSubs');
   if(!lines || !subs) return;
   lines.innerHTML = CATS.map((c, i) => {
-    const n = PRODUCTS.filter(p => p.cat === c.id).length;
+    const n = CAT_COUNTS[c.id] || 0;
     return `<a class="mega-line${i === 0 ? ' on' : ''}" href="${catPageHref(c.id)}" data-cat="${c.id}">
       <img class="mt" ${imgAttrs('assets/cats/'+c.id, cname(c), true)}>
       <span class="mn"><b>${cname(c)}</b><span>${n} ${t('cat.count')}</span></span>
